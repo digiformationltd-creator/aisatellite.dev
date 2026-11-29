@@ -14,9 +14,7 @@
   "evidenceUrls": [
     "https://github.com/we-promise/sure"
   ],
-  "status": "verified",
-  "discoveredAt": "2026-11-28T08:35:21.381Z",
-  "updatedAt": "2026-11-28T08:35:21.381Z",
-  "lastVerified": "2026-11-28T10:12:10.265Z",
-  "qualityScore": 55
+  "status": "discovered",
+  "discoveredAt": "2026-11-29T08:09:11.029Z",
+  "updatedAt": "2026-11-29T08:09:11.029Z"
 }

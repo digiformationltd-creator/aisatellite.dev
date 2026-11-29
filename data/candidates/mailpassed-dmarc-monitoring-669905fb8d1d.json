@@ -1,0 +1,20 @@
+{
+  "id": "mailpassed-dmarc-monitoring-669905fb8d1d",
+  "canonicalUrl": "https://mailpassed.com/monitor",
+  "name": "Mailpassed DMARC monitoring",
+  "description": "A dashboard that explains DMARC reports in plain English. Free forever for one domain with a 30-day view and 13 months of report history, no credit card required",
+  "category": "free-tools",
+  "tags": [
+    "free-tools",
+    "free-for-dev"
+  ],
+  "officialUrl": "https://mailpassed.com/monitor",
+  "freeClassification": "unknown",
+  "freeTierLimitations": [],
+  "evidenceUrls": [
+    "https://mailpassed.com/monitor"
+  ],
+  "status": "discovered",
+  "discoveredAt": "2026-11-29T08:09:10.943Z",
+  "updatedAt": "2026-11-29T08:09:10.943Z"
+}

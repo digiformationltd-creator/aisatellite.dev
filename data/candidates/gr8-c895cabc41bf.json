@@ -1,0 +1,32 @@
+{
+  "id": "gr8-c895cabc41bf",
+  "canonicalUrl": "https://github.com/kindlingai/gr8",
+  "name": "gr8",
+  "description": "A from-scratch CUDA inference engine for local AI on consumer hardware",
+  "category": "local-llm",
+  "tags": [
+    "cuda",
+    "deepseek",
+    "dgx-spark",
+    "gb10",
+    "glm",
+    "inference-engine",
+    "llm-inference",
+    "rdma",
+    "tensor-parallel"
+  ],
+  "repositoryUrl": "https://github.com/kindlingai/gr8",
+  "licenseSpdx": "MIT",
+  "licenseEvidenceUrl": "https://github.com/kindlingai/gr8/blob/main/LICENSE",
+  "freeClassification": "open_source",
+  "freeTierLimitations": [],
+  "githubStars": 91,
+  "githubForks": 18,
+  "lastRepositoryUpdate": "2026-11-29T07:54:05Z",
+  "evidenceUrls": [
+    "https://github.com/kindlingai/gr8"
+  ],
+  "status": "discovered",
+  "discoveredAt": "2026-11-29T08:09:11.980Z",
+  "updatedAt": "2026-11-29T08:09:11.980Z"
+}

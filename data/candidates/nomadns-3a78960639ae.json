@@ -1,0 +1,20 @@
+{
+  "id": "nomadns-3a78960639ae",
+  "canonicalUrl": "https://nomadns.net/",
+  "name": "Nomadns",
+  "description": "Free and open-source DDNS service. 3 subdomains per account, up to 10 device hostnames per subdomain, IPv4/IPv6, HTTPS updates, DNSSEC and ACME DNS-01.",
+  "category": "free-tools",
+  "tags": [
+    "free-tools",
+    "free-for-dev"
+  ],
+  "officialUrl": "https://nomadns.net",
+  "freeClassification": "unknown",
+  "freeTierLimitations": [],
+  "evidenceUrls": [
+    "https://nomadns.net"
+  ],
+  "status": "discovered",
+  "discoveredAt": "2026-11-29T08:09:10.945Z",
+  "updatedAt": "2026-11-29T08:09:10.945Z"
+}

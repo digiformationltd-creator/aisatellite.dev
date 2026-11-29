@@ -14,9 +14,7 @@
   "evidenceUrls": [
     "https://github.com/huginn/huginn"
   ],
-  "status": "verified",
-  "discoveredAt": "2026-11-28T08:35:21.376Z",
-  "updatedAt": "2026-11-28T08:35:21.376Z",
-  "lastVerified": "2026-11-28T10:02:51.733Z",
-  "qualityScore": 55
+  "status": "discovered",
+  "discoveredAt": "2026-11-29T08:09:11.021Z",
+  "updatedAt": "2026-11-29T08:09:11.021Z"
 }
