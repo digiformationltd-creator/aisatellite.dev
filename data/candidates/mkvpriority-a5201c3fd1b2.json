@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://github.com/kennethsible/mkvpriority"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-11-29T08:09:11.027Z",
-  "updatedAt": "2026-11-29T08:09:11.027Z"
+  "updatedAt": "2026-11-29T08:09:11.027Z",
+  "lastVerified": "2026-11-29T10:10:04.089Z",
+  "qualityScore": 55
 }

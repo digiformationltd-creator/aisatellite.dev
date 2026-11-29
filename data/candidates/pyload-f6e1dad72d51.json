@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://pyload.net/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-11-29T08:09:11.021Z",
-  "updatedAt": "2026-11-29T08:09:11.021Z"
+  "updatedAt": "2026-11-29T08:09:11.021Z",
+  "lastVerified": "2026-11-29T10:13:51.781Z",
+  "qualityScore": 52
 }

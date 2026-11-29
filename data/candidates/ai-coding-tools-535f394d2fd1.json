@@ -23,7 +23,9 @@
   "evidenceUrls": [
     "https://github.com/aixisstudio/ai-coding-tools"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-11-29T08:09:12.410Z",
-  "updatedAt": "2026-11-29T08:09:12.410Z"
+  "updatedAt": "2026-11-29T08:09:12.410Z",
+  "lastVerified": "2026-11-29T09:57:47.299Z",
+  "qualityScore": 78
 }

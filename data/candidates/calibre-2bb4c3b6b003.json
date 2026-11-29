@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://calibre-ebook.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-11-29T08:09:11.024Z",
-  "updatedAt": "2026-11-29T08:09:11.024Z"
+  "updatedAt": "2026-11-29T08:09:11.024Z",
+  "lastVerified": "2026-11-29T09:59:43.703Z",
+  "qualityScore": 52
 }

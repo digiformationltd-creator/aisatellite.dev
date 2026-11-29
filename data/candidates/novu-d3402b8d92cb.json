@@ -16,8 +16,10 @@
     "https://novu.co",
     "https://novu.co/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-11-29T08:09:11.021Z",
   "updatedAt": "2026-11-29T08:09:12.413Z",
-  "githubStars": 0
+  "githubStars": 0,
+  "lastVerified": "2026-11-29T10:10:52.049Z",
+  "qualityScore": 57
 }

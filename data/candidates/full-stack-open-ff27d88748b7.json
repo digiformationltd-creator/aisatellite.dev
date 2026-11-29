@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://fullstackopen.com/en/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-11-29T08:09:10.942Z",
-  "updatedAt": "2026-11-29T08:09:10.942Z"
+  "updatedAt": "2026-11-29T08:09:10.942Z",
+  "lastVerified": "2026-11-29T10:04:36.959Z",
+  "qualityScore": 52
 }

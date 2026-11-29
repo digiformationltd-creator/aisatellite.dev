@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.timecamp.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-11-29T08:09:10.936Z",
-  "updatedAt": "2026-11-29T08:09:10.936Z"
+  "updatedAt": "2026-11-29T08:09:10.936Z",
+  "lastVerified": "2026-11-29T10:18:39.653Z",
+  "qualityScore": 52
 }

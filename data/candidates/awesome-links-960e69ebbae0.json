@@ -37,7 +37,9 @@
   "evidenceUrls": [
     "https://github.com/nikomarinovic/awesome-links"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-11-29T08:09:11.601Z",
-  "updatedAt": "2026-11-29T08:09:11.601Z"
+  "updatedAt": "2026-11-29T08:09:11.601Z",
+  "lastVerified": "2026-11-29T09:58:47.240Z",
+  "qualityScore": 78
 }

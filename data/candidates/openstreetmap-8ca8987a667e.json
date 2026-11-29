@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.openstreetmap.org/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-11-29T08:09:11.027Z",
-  "updatedAt": "2026-11-29T08:09:11.027Z"
+  "updatedAt": "2026-11-29T08:09:11.027Z",
+  "lastVerified": "2026-11-29T10:11:51.124Z",
+  "qualityScore": 52
 }

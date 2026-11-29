@@ -1,0 +1,39 @@
+{
+  "id": "genie-d0018aadf1e8",
+  "canonicalUrl": "https://github.com/gpustack/genie",
+  "name": "genie",
+  "description": "Ultra-fast, single-binary local LLM & VLM inference engine built natively for Apple Silicon.",
+  "category": "local-llm",
+  "tags": [
+    "anthropic-api",
+    "apple-silicon",
+    "llm",
+    "llm-inference",
+    "local-ai",
+    "macos",
+    "metal",
+    "metal4",
+    "mlx",
+    "moe",
+    "openai-api",
+    "rust",
+    "speculative-decoding",
+    "vlm"
+  ],
+  "repositoryUrl": "https://github.com/gpustack/genie",
+  "licenseSpdx": "MIT",
+  "licenseEvidenceUrl": "https://github.com/gpustack/genie/blob/main/LICENSE",
+  "freeClassification": "open_source",
+  "freeTierLimitations": [],
+  "githubStars": 0,
+  "githubForks": 0,
+  "lastRepositoryUpdate": "2026-11-29T06:03:15Z",
+  "evidenceUrls": [
+    "https://github.com/gpustack/genie"
+  ],
+  "status": "verified",
+  "discoveredAt": "2026-11-29T08:09:11.980Z",
+  "updatedAt": "2026-11-29T08:09:11.980Z",
+  "lastVerified": "2026-11-29T10:04:54.267Z",
+  "qualityScore": 78
+}

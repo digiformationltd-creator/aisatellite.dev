@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://bylinecv.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-11-29T08:09:10.942Z",
-  "updatedAt": "2026-11-29T08:09:10.942Z"
+  "updatedAt": "2026-11-29T08:09:10.942Z",
+  "lastVerified": "2026-11-29T09:59:39.392Z",
+  "qualityScore": 52
 }

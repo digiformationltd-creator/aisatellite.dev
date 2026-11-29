@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.scrumfast.com"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-11-29T08:09:10.947Z",
-  "updatedAt": "2026-11-29T08:09:10.947Z"
+  "updatedAt": "2026-11-29T08:09:10.947Z",
+  "lastVerified": "2026-11-29T10:15:37.305Z",
+  "qualityScore": 52
 }

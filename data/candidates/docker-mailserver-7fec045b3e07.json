@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://docker-mailserver.github.io/docker-mailserver/edge/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-11-29T08:09:11.022Z",
-  "updatedAt": "2026-11-29T08:09:11.022Z"
+  "updatedAt": "2026-11-29T08:09:11.022Z",
+  "lastVerified": "2026-11-29T10:02:27.356Z",
+  "qualityScore": 52
 }

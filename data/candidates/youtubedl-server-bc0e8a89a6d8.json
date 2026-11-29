@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://github.com/nbr23/youtube-dl-server"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-11-29T08:09:11.028Z",
-  "updatedAt": "2026-11-29T08:09:11.028Z"
+  "updatedAt": "2026-11-29T08:09:11.028Z",
+  "lastVerified": "2026-11-29T10:21:04.281Z",
+  "qualityScore": 55
 }

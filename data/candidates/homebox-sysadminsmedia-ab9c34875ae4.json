@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://homebox.software/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-11-29T08:09:11.027Z",
-  "updatedAt": "2026-11-29T08:09:11.027Z"
+  "updatedAt": "2026-11-29T08:09:11.027Z",
+  "lastVerified": "2026-11-29T10:06:15.416Z",
+  "qualityScore": 52
 }

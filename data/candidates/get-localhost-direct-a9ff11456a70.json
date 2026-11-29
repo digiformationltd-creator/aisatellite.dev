@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://get.localhost.direct"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-11-29T08:09:10.952Z",
-  "updatedAt": "2026-11-29T08:09:10.952Z"
+  "updatedAt": "2026-11-29T08:09:10.952Z",
+  "lastVerified": "2026-11-29T10:05:05.677Z",
+  "qualityScore": 52
 }

@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://centrifugal.dev/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-11-29T08:09:11.021Z",
-  "updatedAt": "2026-11-29T08:09:11.021Z"
+  "updatedAt": "2026-11-29T08:09:11.021Z",
+  "lastVerified": "2026-11-29T09:59:59.240Z",
+  "qualityScore": 52
 }

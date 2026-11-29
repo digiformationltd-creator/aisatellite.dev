@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.nuclino.com"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-11-29T08:09:10.935Z",
-  "updatedAt": "2026-11-29T08:09:10.935Z"
+  "updatedAt": "2026-11-29T08:09:10.935Z",
+  "lastVerified": "2026-11-29T10:11:00.390Z",
+  "qualityScore": 52
 }

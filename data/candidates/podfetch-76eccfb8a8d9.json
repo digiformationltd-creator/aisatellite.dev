@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://samtv12345.github.io/PodFetch"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-11-29T08:09:11.027Z",
-  "updatedAt": "2026-11-29T08:09:11.027Z"
+  "updatedAt": "2026-11-29T08:09:11.027Z",
+  "lastVerified": "2026-11-29T10:13:11.425Z",
+  "qualityScore": 52
 }

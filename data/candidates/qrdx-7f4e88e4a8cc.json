@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://qrdx.dev"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-11-29T08:09:10.948Z",
-  "updatedAt": "2026-11-29T08:09:10.948Z"
+  "updatedAt": "2026-11-29T08:09:10.948Z",
+  "lastVerified": "2026-11-29T10:13:56.514Z",
+  "qualityScore": 52
 }

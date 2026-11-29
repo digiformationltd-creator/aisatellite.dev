@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://apitemplate.io"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-11-29T08:09:10.933Z",
-  "updatedAt": "2026-11-29T08:09:10.933Z"
+  "updatedAt": "2026-11-29T08:09:10.933Z",
+  "lastVerified": "2026-11-29T09:58:19.670Z",
+  "qualityScore": 52
 }

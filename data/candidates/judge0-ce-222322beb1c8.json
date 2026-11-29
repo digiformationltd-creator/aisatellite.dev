@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://judge0.com"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-11-29T08:09:11.031Z",
-  "updatedAt": "2026-11-29T08:09:11.031Z"
+  "updatedAt": "2026-11-29T08:09:11.031Z",
+  "lastVerified": "2026-11-29T10:07:31.857Z",
+  "qualityScore": 52
 }

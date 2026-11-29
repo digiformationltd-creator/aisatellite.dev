@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://rudderstack.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-11-29T08:09:10.950Z",
-  "updatedAt": "2026-11-29T08:09:10.950Z"
+  "updatedAt": "2026-11-29T08:09:10.950Z",
+  "lastVerified": "2026-11-29T10:14:57.752Z",
+  "qualityScore": 52
 }

@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://github.com/notifo-io/notifo"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-11-29T08:09:11.021Z",
-  "updatedAt": "2026-11-29T08:09:11.021Z"
+  "updatedAt": "2026-11-29T08:09:11.021Z",
+  "lastVerified": "2026-11-29T10:10:50.137Z",
+  "qualityScore": 55
 }

@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://svdc1.github.io/mirumoji/docs"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-11-29T08:09:11.029Z",
-  "updatedAt": "2026-11-29T08:09:11.029Z"
+  "updatedAt": "2026-11-29T08:09:11.029Z",
+  "lastVerified": "2026-11-29T10:10:00.712Z",
+  "qualityScore": 52
 }

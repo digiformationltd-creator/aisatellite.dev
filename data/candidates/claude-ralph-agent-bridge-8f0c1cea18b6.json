@@ -34,7 +34,9 @@
   "evidenceUrls": [
     "https://github.com/victorfs1234/claude-ralph-agent-bridge"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-11-29T08:09:12.410Z",
-  "updatedAt": "2026-11-29T08:09:12.410Z"
+  "updatedAt": "2026-11-29T08:09:12.410Z",
+  "lastVerified": "2026-11-29T10:00:15.757Z",
+  "qualityScore": 64
 }

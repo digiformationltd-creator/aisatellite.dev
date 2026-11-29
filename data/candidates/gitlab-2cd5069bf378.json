@@ -16,8 +16,10 @@
     "https://about.gitlab.com/",
     "https://about.gitlab.com"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-11-29T08:09:11.032Z",
   "updatedAt": "2026-11-29T08:09:12.414Z",
-  "githubStars": 0
+  "githubStars": 0,
+  "lastVerified": "2026-11-29T10:05:18.547Z",
+  "qualityScore": 57
 }

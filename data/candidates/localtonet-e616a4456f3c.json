@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://localtonet.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-11-29T08:09:10.946Z",
-  "updatedAt": "2026-11-29T08:09:10.946Z"
+  "updatedAt": "2026-11-29T08:09:10.946Z",
+  "lastVerified": "2026-11-29T10:08:50.653Z",
+  "qualityScore": 52
 }

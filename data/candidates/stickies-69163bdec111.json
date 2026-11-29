@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://stickies.app/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-11-29T08:09:10.935Z",
-  "updatedAt": "2026-11-29T08:09:10.935Z"
+  "updatedAt": "2026-11-29T08:09:10.935Z",
+  "lastVerified": "2026-11-29T10:17:25.391Z",
+  "qualityScore": 52
 }

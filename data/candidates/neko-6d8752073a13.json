@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://neko.m1k1o.net"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-11-29T08:09:11.029Z",
-  "updatedAt": "2026-11-29T08:09:11.029Z"
+  "updatedAt": "2026-11-29T08:09:11.029Z",
+  "lastVerified": "2026-11-29T10:10:29.106Z",
+  "qualityScore": 52
 }

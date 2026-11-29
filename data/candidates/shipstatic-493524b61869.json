@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://shipstatic.com"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-11-29T08:09:10.945Z",
-  "updatedAt": "2026-11-29T08:09:10.945Z"
+  "updatedAt": "2026-11-29T08:09:10.945Z",
+  "lastVerified": "2026-11-29T10:16:04.307Z",
+  "qualityScore": 52
 }

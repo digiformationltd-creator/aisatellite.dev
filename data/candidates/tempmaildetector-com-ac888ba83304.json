@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://tempmaildetector.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-11-29T08:09:10.943Z",
-  "updatedAt": "2026-11-29T08:09:10.943Z"
+  "updatedAt": "2026-11-29T08:09:10.943Z",
+  "lastVerified": "2026-11-29T10:18:22.162Z",
+  "qualityScore": 52
 }

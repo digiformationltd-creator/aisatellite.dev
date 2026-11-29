@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.formkeep.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-11-29T08:09:10.943Z",
-  "updatedAt": "2026-11-29T08:09:10.943Z"
+  "updatedAt": "2026-11-29T08:09:10.943Z",
+  "lastVerified": "2026-11-29T10:04:15.566Z",
+  "qualityScore": 52
 }

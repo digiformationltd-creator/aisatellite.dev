@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://gitdailies.com"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-11-29T08:09:10.935Z",
-  "updatedAt": "2026-11-29T08:09:10.935Z"
+  "updatedAt": "2026-11-29T08:09:10.935Z",
+  "lastVerified": "2026-11-29T10:05:14.112Z",
+  "qualityScore": 52
 }

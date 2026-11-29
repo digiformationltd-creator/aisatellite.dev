@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://dockstarter.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-11-29T08:09:11.031Z",
-  "updatedAt": "2026-11-29T08:09:11.031Z"
+  "updatedAt": "2026-11-29T08:09:11.031Z",
+  "lastVerified": "2026-11-29T10:02:27.548Z",
+  "qualityScore": 52
 }

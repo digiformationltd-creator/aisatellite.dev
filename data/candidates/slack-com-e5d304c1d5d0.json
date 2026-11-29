@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://slack.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-11-29T08:09:10.935Z",
-  "updatedAt": "2026-11-29T08:09:10.935Z"
+  "updatedAt": "2026-11-29T08:09:10.935Z",
+  "lastVerified": "2026-11-29T10:16:30.002Z",
+  "qualityScore": 52
 }

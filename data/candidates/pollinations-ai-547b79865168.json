@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://pollinations.ai/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-11-29T08:09:10.944Z",
-  "updatedAt": "2026-11-29T08:09:10.944Z"
+  "updatedAt": "2026-11-29T08:09:10.944Z",
+  "lastVerified": "2026-11-29T10:13:14.459Z",
+  "qualityScore": 52
 }

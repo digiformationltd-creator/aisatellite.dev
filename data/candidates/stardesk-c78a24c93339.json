@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.stardesk.net"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-11-29T08:09:10.951Z",
-  "updatedAt": "2026-11-29T08:09:10.951Z"
+  "updatedAt": "2026-11-29T08:09:10.951Z",
+  "lastVerified": "2026-11-29T10:17:18.943Z",
+  "qualityScore": 52
 }

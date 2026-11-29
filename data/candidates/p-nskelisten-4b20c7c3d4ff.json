@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://github.com/aunefyren/poenskelisten"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-11-29T08:09:11.029Z",
-  "updatedAt": "2026-11-29T08:09:11.029Z"
+  "updatedAt": "2026-11-29T08:09:11.029Z",
+  "lastVerified": "2026-11-29T10:12:13.944Z",
+  "qualityScore": 55
 }

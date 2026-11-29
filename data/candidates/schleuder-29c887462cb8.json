@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://schleuder.nadir.org/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-11-29T08:09:11.022Z",
-  "updatedAt": "2026-11-29T08:09:11.022Z"
+  "updatedAt": "2026-11-29T08:09:11.022Z",
+  "lastVerified": "2026-11-29T10:15:33.138Z",
+  "qualityScore": 52
 }

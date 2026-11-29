@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://katalon.com"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-11-29T08:09:10.937Z",
-  "updatedAt": "2026-11-29T08:09:10.937Z"
+  "updatedAt": "2026-11-29T08:09:10.937Z",
+  "lastVerified": "2026-11-29T10:07:40.797Z",
+  "qualityScore": 52
 }

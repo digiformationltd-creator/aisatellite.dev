@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://litlyx.com"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-11-29T08:09:11.020Z",
-  "updatedAt": "2026-11-29T08:09:11.020Z"
+  "updatedAt": "2026-11-29T08:09:11.020Z",
+  "lastVerified": "2026-11-29T10:08:31.367Z",
+  "qualityScore": 52
 }

@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://easy-wi.com"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-11-29T08:09:11.026Z",
-  "updatedAt": "2026-11-29T08:09:11.026Z"
+  "updatedAt": "2026-11-29T08:09:11.026Z",
+  "lastVerified": "2026-11-29T10:02:49.900Z",
+  "qualityScore": 52
 }

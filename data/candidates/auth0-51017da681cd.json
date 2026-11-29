@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://auth0.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-11-29T08:09:10.940Z",
-  "updatedAt": "2026-11-29T08:09:10.940Z"
+  "updatedAt": "2026-11-29T08:09:10.940Z",
+  "lastVerified": "2026-11-29T09:58:35.763Z",
+  "qualityScore": 52
 }

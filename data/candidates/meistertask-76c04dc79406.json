@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.meistertask.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-11-29T08:09:10.947Z",
-  "updatedAt": "2026-11-29T08:09:10.947Z"
+  "updatedAt": "2026-11-29T08:09:10.947Z",
+  "lastVerified": "2026-11-29T10:09:41.372Z",
+  "qualityScore": 52
 }

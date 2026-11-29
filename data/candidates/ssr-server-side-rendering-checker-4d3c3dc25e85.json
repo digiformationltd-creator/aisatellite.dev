@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.crawlably.com/ssr-checker/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-11-29T08:09:10.939Z",
-  "updatedAt": "2026-11-29T08:09:10.939Z"
+  "updatedAt": "2026-11-29T08:09:10.939Z",
+  "lastVerified": "2026-11-29T10:17:14.691Z",
+  "qualityScore": 52
 }

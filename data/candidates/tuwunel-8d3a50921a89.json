@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://tuwunel.chat"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-11-29T08:09:11.021Z",
-  "updatedAt": "2026-11-29T08:09:11.021Z"
+  "updatedAt": "2026-11-29T08:09:11.021Z",
+  "lastVerified": "2026-11-29T10:19:24.403Z",
+  "qualityScore": 52
 }

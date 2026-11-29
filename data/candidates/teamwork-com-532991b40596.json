@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://teamwork.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-11-29T08:09:10.947Z",
-  "updatedAt": "2026-11-29T08:09:10.947Z"
+  "updatedAt": "2026-11-29T08:09:10.947Z",
+  "lastVerified": "2026-11-29T10:18:16.290Z",
+  "qualityScore": 52
 }

@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://dicloud.net/sweetuptime-server-uptime-monitoring/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-11-29T08:09:10.941Z",
-  "updatedAt": "2026-11-29T08:09:10.941Z"
+  "updatedAt": "2026-11-29T08:09:10.941Z",
+  "lastVerified": "2026-11-29T10:17:55.937Z",
+  "qualityScore": 52
 }

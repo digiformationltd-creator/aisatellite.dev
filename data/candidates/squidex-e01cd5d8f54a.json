@@ -16,8 +16,10 @@
     "https://squidex.io/",
     "https://squidex.io"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-11-29T08:09:11.023Z",
   "updatedAt": "2026-11-29T08:09:12.413Z",
-  "githubStars": 0
+  "githubStars": 0,
+  "lastVerified": "2026-11-29T10:17:10.587Z",
+  "qualityScore": 57
 }

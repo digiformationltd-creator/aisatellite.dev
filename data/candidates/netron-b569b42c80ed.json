@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://netron.app/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-11-29T08:09:11.020Z",
-  "updatedAt": "2026-11-29T08:09:11.020Z"
+  "updatedAt": "2026-11-29T08:09:11.020Z",
+  "lastVerified": "2026-11-29T10:10:31.797Z",
+  "qualityScore": 52
 }

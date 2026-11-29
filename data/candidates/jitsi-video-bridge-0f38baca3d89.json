@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://jitsi.org/Projects/JitsiVideobridge"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-11-29T08:09:11.023Z",
-  "updatedAt": "2026-11-29T08:09:11.023Z"
+  "updatedAt": "2026-11-29T08:09:11.023Z",
+  "lastVerified": "2026-11-29T10:07:25.372Z",
+  "qualityScore": 52
 }

@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://certobserver.com/ct-search"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-11-29T08:09:10.939Z",
-  "updatedAt": "2026-11-29T08:09:10.939Z"
+  "updatedAt": "2026-11-29T08:09:10.939Z",
+  "lastVerified": "2026-11-29T10:00:00.507Z",
+  "qualityScore": 52
 }

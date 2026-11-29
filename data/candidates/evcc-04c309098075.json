@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://evcc.io/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-11-29T08:09:11.027Z",
-  "updatedAt": "2026-11-29T08:09:11.027Z"
+  "updatedAt": "2026-11-29T08:09:11.027Z",
+  "lastVerified": "2026-11-29T10:03:23.674Z",
+  "qualityScore": 52
 }

@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://xsrv.readthedocs.io/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-11-29T08:09:11.031Z",
-  "updatedAt": "2026-11-29T08:09:11.031Z"
+  "updatedAt": "2026-11-29T08:09:11.031Z",
+  "lastVerified": "2026-11-29T10:20:56.070Z",
+  "qualityScore": 52
 }

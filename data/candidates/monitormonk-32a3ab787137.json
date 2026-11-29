@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://monitormonk.com"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-11-29T08:09:10.941Z",
-  "updatedAt": "2026-11-29T08:09:10.941Z"
+  "updatedAt": "2026-11-29T08:09:10.941Z",
+  "lastVerified": "2026-11-29T10:10:13.712Z",
+  "qualityScore": 52
 }

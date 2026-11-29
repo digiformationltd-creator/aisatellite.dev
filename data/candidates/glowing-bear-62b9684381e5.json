@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://github.com/glowing-bear/glowing-bear"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-11-29T08:09:11.022Z",
-  "updatedAt": "2026-11-29T08:09:11.022Z"
+  "updatedAt": "2026-11-29T08:09:11.022Z",
+  "lastVerified": "2026-11-29T10:05:24.985Z",
+  "qualityScore": 55
 }

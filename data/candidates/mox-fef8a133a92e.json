@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.xmox.nl/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-11-29T08:09:11.022Z",
-  "updatedAt": "2026-11-29T08:09:11.022Z"
+  "updatedAt": "2026-11-29T08:09:11.022Z",
+  "lastVerified": "2026-11-29T10:10:19.118Z",
+  "qualityScore": 52
 }

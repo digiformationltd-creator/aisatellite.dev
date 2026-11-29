@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://pretix.eu/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-11-29T08:09:11.024Z",
-  "updatedAt": "2026-11-29T08:09:11.024Z"
+  "updatedAt": "2026-11-29T08:09:11.024Z",
+  "lastVerified": "2026-11-29T10:13:28.259Z",
+  "qualityScore": 52
 }

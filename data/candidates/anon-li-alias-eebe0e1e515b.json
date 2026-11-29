@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://anon.li/alias"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-11-29T08:09:10.942Z",
-  "updatedAt": "2026-11-29T08:09:10.942Z"
+  "updatedAt": "2026-11-29T08:09:10.942Z",
+  "lastVerified": "2026-11-29T09:58:12.440Z",
+  "qualityScore": 52
 }

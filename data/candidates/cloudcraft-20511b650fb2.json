@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://cloudcraft.co/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-11-29T08:09:10.946Z",
-  "updatedAt": "2026-11-29T08:09:10.946Z"
+  "updatedAt": "2026-11-29T08:09:10.946Z",
+  "lastVerified": "2026-11-29T10:00:26.300Z",
+  "qualityScore": 52
 }

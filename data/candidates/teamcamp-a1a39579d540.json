@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.teamcamp.app"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-11-29T08:09:10.936Z",
-  "updatedAt": "2026-11-29T08:09:10.936Z"
+  "updatedAt": "2026-11-29T08:09:10.936Z",
+  "lastVerified": "2026-11-29T10:18:12.948Z",
+  "qualityScore": 52
 }

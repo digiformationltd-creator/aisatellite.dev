@@ -34,7 +34,9 @@
   "evidenceUrls": [
     "https://github.com/vishnu1432/spec-driven-ai-assistant"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-11-29T08:09:12.410Z",
-  "updatedAt": "2026-11-29T08:09:12.410Z"
+  "updatedAt": "2026-11-29T08:09:12.410Z",
+  "lastVerified": "2026-11-29T10:16:57.653Z",
+  "qualityScore": 64
 }

@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://disban.io/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-11-29T08:09:10.942Z",
-  "updatedAt": "2026-11-29T08:09:10.942Z"
+  "updatedAt": "2026-11-29T08:09:10.942Z",
+  "lastVerified": "2026-11-29T10:02:15.112Z",
+  "qualityScore": 52
 }

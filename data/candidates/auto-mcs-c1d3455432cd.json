@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.auto-mcs.com"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-11-29T08:09:11.026Z",
-  "updatedAt": "2026-11-29T08:09:11.026Z"
+  "updatedAt": "2026-11-29T08:09:11.026Z",
+  "lastVerified": "2026-11-29T09:58:36.775Z",
+  "qualityScore": 52
 }

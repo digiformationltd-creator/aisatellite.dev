@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://lumenfall.ai/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-11-29T08:09:10.944Z",
-  "updatedAt": "2026-11-29T08:09:10.944Z"
+  "updatedAt": "2026-11-29T08:09:10.944Z",
+  "lastVerified": "2026-11-29T10:09:00.118Z",
+  "qualityScore": 52
 }

@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://stategraph.com"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-11-29T08:09:10.937Z",
-  "updatedAt": "2026-11-29T08:09:10.937Z"
+  "updatedAt": "2026-11-29T08:09:10.937Z",
+  "lastVerified": "2026-11-29T10:17:20.007Z",
+  "qualityScore": 52
 }

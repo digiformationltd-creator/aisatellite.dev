@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://serveravatar.com"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-11-29T08:09:10.940Z",
-  "updatedAt": "2026-11-29T08:09:10.940Z"
+  "updatedAt": "2026-11-29T08:09:10.940Z",
+  "lastVerified": "2026-11-29T10:15:55.881Z",
+  "qualityScore": 52
 }

@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://github.com/yourselfhosted/slash"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-11-29T08:09:11.021Z",
-  "updatedAt": "2026-11-29T08:09:11.021Z"
+  "updatedAt": "2026-11-29T08:09:11.021Z",
+  "lastVerified": "2026-11-29T10:16:30.385Z",
+  "qualityScore": 55
 }

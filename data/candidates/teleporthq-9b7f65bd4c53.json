@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://teleporthq.io/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-11-29T08:09:10.948Z",
-  "updatedAt": "2026-11-29T08:09:10.948Z"
+  "updatedAt": "2026-11-29T08:09:10.948Z",
+  "lastVerified": "2026-11-29T10:18:20.284Z",
+  "qualityScore": 52
 }

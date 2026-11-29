@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://github.com/jordan-dalby/ByteStash"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-11-29T08:09:11.030Z",
-  "updatedAt": "2026-11-29T08:09:11.030Z"
+  "updatedAt": "2026-11-29T08:09:11.030Z",
+  "lastVerified": "2026-11-29T09:59:40.673Z",
+  "qualityScore": 55
 }

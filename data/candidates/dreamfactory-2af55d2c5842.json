@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.dreamfactory.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-11-29T08:09:11.031Z",
-  "updatedAt": "2026-11-29T08:09:11.031Z"
+  "updatedAt": "2026-11-29T08:09:11.031Z",
+  "lastVerified": "2026-11-29T10:02:41.233Z",
+  "qualityScore": 52
 }
