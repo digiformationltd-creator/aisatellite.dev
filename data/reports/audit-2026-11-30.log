@@ -1,0 +1,46 @@
+[2026-11-30T01:13:55.535Z] [INFO] [Script:MonitorFreshness] Starting Content Freshness & Link Health Audit...
+[2026-11-30T01:13:55.537Z] [INFO] [FreshnessMonitor] Starting freshness and link integrity audit
+[2026-11-30T01:37:01.552Z] [INFO] [FreshnessMonitor] Audit complete. Monitored: 2777, Broken: 36, Stale: 1
+[2026-11-30T01:37:01.553Z] [INFO] [Script:MonitorFreshness] Audit Summary:
+[2026-11-30T01:37:01.553Z] [INFO] [Script:MonitorFreshness] - Total Resources Monitored: 2777
+[2026-11-30T01:37:01.553Z] [INFO] [Script:MonitorFreshness] - Healthy Resources: 2740
+[2026-11-30T01:37:01.553Z] [INFO] [Script:MonitorFreshness] - Stale (>90 days): 1
+[2026-11-30T01:37:01.553Z] [INFO] [Script:MonitorFreshness] - Broken URLs: 36
+[2026-11-30T01:37:01.553Z] [WARN] [Script:MonitorFreshness] Flagged Items requiring attention:
+[2026-11-30T01:37:01.553Z] [WARN] [Script:MonitorFreshness]   * [1984-is-c7ef4c267ca6] https://www.1984.is/product/freedns - Broken or unreachable URL: HTTP 404
+[2026-11-30T01:37:01.553Z] [WARN] [Script:MonitorFreshness]   * [aastro-94af853b28d8] https://voidrunner3074.github.io/aastro-docs - Broken or unreachable URL: HTTP 404
+[2026-11-30T01:37:01.553Z] [WARN] [Script:MonitorFreshness]   * [archivesspace-9b0c6d6344ef] https://archivesspace.org/ - Broken or unreachable URL: HTTP 403
+[2026-11-30T01:37:01.553Z] [WARN] [Script:MonitorFreshness]   * [b1gmail-8b867539f878] https://www.b1gmail.eu/ - Broken or unreachable URL: Timeout
+[2026-11-30T01:37:01.553Z] [WARN] [Script:MonitorFreshness]   * [compare-json-ec05d16935d1] https://comparejson.com/ - Broken or unreachable URL: Timeout
+[2026-11-30T01:37:01.554Z] [WARN] [Script:MonitorFreshness]   * [dspace-b4a51bafb936] http://www.dspace.org/ - Broken or unreachable URL: HTTP 403
+[2026-11-30T01:37:01.554Z] [WARN] [Script:MonitorFreshness]   * [financial-data-dfefd0ee5044] https://financialdata.net/ - Broken or unreachable URL: HTTP 403
+[2026-11-30T01:37:01.554Z] [WARN] [Script:MonitorFreshness]   * [fluxer-498326b4ed3f] https://fluxer.app/ - Broken or unreachable URL: Timeout
+[2026-11-30T01:37:01.554Z] [WARN] [Script:MonitorFreshness]   * [focus-flow-57df9ae96cda] https://github.com/francesco-gaglione/focus_flow_cloud - Broken or unreachable URL: HTTP 404
+[2026-11-30T01:37:01.554Z] [WARN] [Script:MonitorFreshness]   * [freetools-site-2ca7ad704cf3] https://freetools.site/ - Broken or unreachable URL: HTTP 403
+[2026-11-30T01:37:01.554Z] [WARN] [Script:MonitorFreshness]   * [funkwhale-637d81d6c715] https://dev.funkwhale.audio/funkwhale - Broken or unreachable URL: HTTP 502
+[2026-11-30T01:37:01.554Z] [WARN] [Script:MonitorFreshness]   * [geokeo-api-84ff1631f6ef] https://geokeo.com/ - Broken or unreachable URL: Timeout
+[2026-11-30T01:37:01.554Z] [WARN] [Script:MonitorFreshness]   * [howuku-com-33555eb3c57e] https://howuku.com/ - Broken or unreachable URL: Timeout
+[2026-11-30T01:37:01.554Z] [WARN] [Script:MonitorFreshness]   * [isitdownstatus-com-9e6c3e06d70b] https://isitdownstatus.com/ - Broken or unreachable URL: HTTP 429
+[2026-11-30T01:37:01.554Z] [WARN] [Script:MonitorFreshness]   * [libraries-io-0e079a30121a] https://libraries.io/ - Broken or unreachable URL: HTTP 403
+[2026-11-30T01:37:01.554Z] [WARN] [Script:MonitorFreshness]   * [mantisbt-7c4a8c2f4195] https://www.mantisbt.org/ - Broken or unreachable URL: Timeout
+[2026-11-30T01:37:01.554Z] [WARN] [Script:MonitorFreshness]   * [memex-20e801eb3098] https://memex-app.shibao.dev/ - Broken or unreachable URL: HTTP 403
+[2026-11-30T01:37:01.554Z] [WARN] [Script:MonitorFreshness]   * [newspipe-ea502aa9ad3f] https://git.sr.ht/~cedric/newspipe - Broken or unreachable URL: Timeout
+[2026-11-30T01:37:01.554Z] [WARN] [Script:MonitorFreshness]   * [nirvati-0efbab6d6a0f] https://nirvati.org/ - Broken or unreachable URL: HTTP 502
+[2026-11-30T01:37:01.554Z] [WARN] [Script:MonitorFreshness]   * [npoint-io-453eed2f1120] https://www.npoint.io/ - Broken or unreachable URL: Timeout
+[2026-11-30T01:37:01.554Z] [WARN] [Script:MonitorFreshness]   * [ollama-local-ai-offline-504ef72b0432] https://github.com/thejarasal780-ship-it/ollama-local-ai-offline - Broken or unreachable URL: HTTP 404
+[2026-11-30T01:37:01.554Z] [WARN] [Script:MonitorFreshness]   * [ox-llm-d5b59e9cefb3] https://github.com/oxstack/ox-llm - Broken or unreachable URL: HTTP 404
+[2026-11-30T01:37:01.554Z] [WARN] [Script:MonitorFreshness]   * [quassel-irc-d47c76b95d4a] https://quassel-irc.org/ - Broken or unreachable URL: fetch failed
+[2026-11-30T01:37:01.554Z] [WARN] [Script:MonitorFreshness]   * [quidlo-timesheets-f6346011eaa0] https://www.quidlo.com/timesheets - Broken or unreachable URL: HTTP 404
+[2026-11-30T01:37:01.554Z] [WARN] [Script:MonitorFreshness]   * [signupvet-99c8b3bf1fb0] https://www.signupvet.com/ - Broken or unreachable URL: fetch failed
+[2026-11-30T01:37:01.554Z] [WARN] [Script:MonitorFreshness]   * [sikkerkey-f19f383fed5d] https://sikkerkey.com/ - Broken or unreachable URL: HTTP 530
+[2026-11-30T01:37:01.555Z] [WARN] [Script:MonitorFreshness]   * [splainly-014c73ab2922] https://splainly.app/ - Broken or unreachable URL: Timeout
+[2026-11-30T01:37:01.555Z] [WARN] [Script:MonitorFreshness]   * [test-stale-tool] https://aisatellite.pages.dev - Verification is older than 90 days (Last verified: 2026-07-24). Enters re-verification queue.
+[2026-11-30T01:37:01.555Z] [WARN] [Script:MonitorFreshness]   * [test-stale-tool] https://aisatellite.pages.dev - Broken or unreachable URL: fetch failed
+[2026-11-30T01:37:01.555Z] [WARN] [Script:MonitorFreshness]   * [tiki-da2dacb4fe40] https://tiki.org/HomePage - Broken or unreachable URL: fetch failed
+[2026-11-30T01:37:01.555Z] [WARN] [Script:MonitorFreshness]   * [toggled-dev-05998fc940c2] https://www.toggled.dev/ - Broken or unreachable URL: fetch failed
+[2026-11-30T01:37:01.555Z] [WARN] [Script:MonitorFreshness]   * [tool-idempotency-test] https://github.com/org/test-tool - Broken or unreachable URL: HTTP 404
+[2026-11-30T01:37:01.555Z] [WARN] [Script:MonitorFreshness]   * [tracks-e749ca376db3] https://www.getontracks.org/ - Broken or unreachable URL: fetch failed
+[2026-11-30T01:37:01.555Z] [WARN] [Script:MonitorFreshness]   * [usabilityhub-com-cdf97d589e32] https://usabilityhub.com/ - Broken or unreachable URL: Timeout
+[2026-11-30T01:37:01.555Z] [WARN] [Script:MonitorFreshness]   * [uuid-generator-3d65ff1f46de] https://newuuid.com/ - Broken or unreachable URL: HTTP 403
+[2026-11-30T01:37:01.555Z] [WARN] [Script:MonitorFreshness]   * [vibe-pilot-d222ab3f20ef] https://github.com/Gatsuke/vibe-pilot - Broken or unreachable URL: HTTP 404
+[2026-11-30T01:37:01.555Z] [WARN] [Script:MonitorFreshness]   * [vvveb-cms-58ca0762887b] https://www.vvveb.com/ - Broken or unreachable URL: fetch failed
