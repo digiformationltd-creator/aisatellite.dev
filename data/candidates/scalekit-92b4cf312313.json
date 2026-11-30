@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://scalekit.com"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-11-30T09:16:36.855Z",
-  "updatedAt": "2026-11-30T09:16:36.855Z"
+  "updatedAt": "2026-11-30T09:16:36.855Z",
+  "lastVerified": "2026-11-30T11:31:17.087Z",
+  "qualityScore": 52
 }

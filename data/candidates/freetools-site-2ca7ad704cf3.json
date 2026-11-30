@@ -14,7 +14,8 @@
   "evidenceUrls": [
     "https://freetools.site/"
   ],
-  "status": "discovered",
+  "status": "rejected",
   "discoveredAt": "2026-11-30T09:16:36.862Z",
-  "updatedAt": "2026-11-30T09:16:36.862Z"
+  "updatedAt": "2026-11-30T09:16:36.862Z",
+  "rejectionReason": "Canonical link unreachable; No license information provided. Public availability does not imply open source.; Ineligible classification: unknown"
 }

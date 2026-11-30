@@ -1,0 +1,43 @@
+{
+  "id": "mac-studio-llm-lab-4089e394c006",
+  "canonicalUrl": "https://github.com/madisonicus/mac-studio-llm-lab",
+  "name": "mac-studio-llm-lab",
+  "description": "Open research on faster local LLM inference on a Mac Studio M5 Ultra: Ollama and MLX patches, speculative decoding (MTP, DFlash2), quantization, benchmarks",
+  "category": "local-llm",
+  "tags": [
+    "apple-silicon",
+    "benchmark",
+    "dflash2",
+    "llm-inference",
+    "local-llm",
+    "m5-ultra",
+    "mac-studio",
+    "macos",
+    "metal",
+    "mlx",
+    "mtp",
+    "nvfp4",
+    "ollama",
+    "on-device-ai",
+    "performance",
+    "quantization",
+    "qwen3-8",
+    "speculative-decoding"
+  ],
+  "repositoryUrl": "https://github.com/madisonicus/mac-studio-llm-lab",
+  "licenseSpdx": "MIT",
+  "licenseEvidenceUrl": "https://github.com/madisonicus/mac-studio-llm-lab/blob/main/LICENSE",
+  "freeClassification": "open_source",
+  "freeTierLimitations": [],
+  "githubStars": 0,
+  "githubForks": 0,
+  "lastRepositoryUpdate": "2026-11-30T08:44:18Z",
+  "evidenceUrls": [
+    "https://github.com/madisonicus/mac-studio-llm-lab"
+  ],
+  "status": "verified",
+  "discoveredAt": "2026-11-30T09:16:38.553Z",
+  "updatedAt": "2026-11-30T09:16:38.553Z",
+  "lastVerified": "2026-11-30T11:25:17.485Z",
+  "qualityScore": 78
+}

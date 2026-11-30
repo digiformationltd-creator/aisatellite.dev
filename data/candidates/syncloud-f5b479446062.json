@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://syncloud.org/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-11-30T09:16:37.073Z",
-  "updatedAt": "2026-11-30T09:16:37.073Z"
+  "updatedAt": "2026-11-30T09:16:37.073Z",
+  "lastVerified": "2026-11-30T11:33:50.469Z",
+  "qualityScore": 52
 }

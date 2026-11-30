@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.pulumi.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-11-30T09:16:36.847Z",
-  "updatedAt": "2026-11-30T09:16:36.847Z"
+  "updatedAt": "2026-11-30T09:16:36.847Z",
+  "lastVerified": "2026-11-30T11:29:44.425Z",
+  "qualityScore": 52
 }

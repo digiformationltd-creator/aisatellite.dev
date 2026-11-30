@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://super-productivity.com"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-11-30T09:16:37.073Z",
-  "updatedAt": "2026-11-30T09:16:37.073Z"
+  "updatedAt": "2026-11-30T09:16:37.073Z",
+  "lastVerified": "2026-11-30T11:33:33.514Z",
+  "qualityScore": 52
 }

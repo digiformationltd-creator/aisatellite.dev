@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://languagetool.org/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-11-30T09:16:37.071Z",
-  "updatedAt": "2026-11-30T09:16:37.071Z"
+  "updatedAt": "2026-11-30T09:16:37.071Z",
+  "lastVerified": "2026-11-30T11:24:15.543Z",
+  "qualityScore": 52
 }

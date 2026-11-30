@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://sfu.mirotalk.com"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-11-30T09:16:37.067Z",
-  "updatedAt": "2026-11-30T09:16:37.067Z"
+  "updatedAt": "2026-11-30T09:16:37.067Z",
+  "lastVerified": "2026-11-30T11:26:14.010Z",
+  "qualityScore": 52
 }

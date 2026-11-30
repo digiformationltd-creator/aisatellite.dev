@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://hortusfox.github.io"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-11-30T09:16:37.071Z",
-  "updatedAt": "2026-11-30T09:16:37.071Z"
+  "updatedAt": "2026-11-30T09:16:37.071Z",
+  "lastVerified": "2026-11-30T11:22:26.089Z",
+  "qualityScore": 52
 }

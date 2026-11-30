@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://texterify.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-11-30T09:16:36.856Z",
-  "updatedAt": "2026-11-30T09:16:36.856Z"
+  "updatedAt": "2026-11-30T09:16:36.856Z",
+  "lastVerified": "2026-11-30T11:34:20.734Z",
+  "qualityScore": 47
 }

@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://localscreenshot.com"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-11-30T09:16:36.865Z",
-  "updatedAt": "2026-11-30T09:16:36.865Z"
+  "updatedAt": "2026-11-30T09:16:36.865Z",
+  "lastVerified": "2026-11-30T11:25:04.725Z",
+  "qualityScore": 52
 }

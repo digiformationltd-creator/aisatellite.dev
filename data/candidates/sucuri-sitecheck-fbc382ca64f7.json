@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://sitecheck.sucuri.net"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-11-30T09:16:36.854Z",
-  "updatedAt": "2026-11-30T09:16:36.854Z"
+  "updatedAt": "2026-11-30T09:16:36.854Z",
+  "lastVerified": "2026-11-30T11:33:22.816Z",
+  "qualityScore": 52
 }

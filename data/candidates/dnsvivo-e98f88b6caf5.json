@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://dnsvivo.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-11-30T09:16:36.861Z",
-  "updatedAt": "2026-11-30T09:16:36.861Z"
+  "updatedAt": "2026-11-30T09:16:36.861Z",
+  "lastVerified": "2026-11-30T11:18:25.527Z",
+  "qualityScore": 52
 }

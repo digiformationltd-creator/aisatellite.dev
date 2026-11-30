@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://feed.lovergne.dev/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-11-30T09:16:37.068Z",
-  "updatedAt": "2026-11-30T09:16:37.068Z"
+  "updatedAt": "2026-11-30T09:16:37.068Z",
+  "lastVerified": "2026-11-30T11:34:38.799Z",
+  "qualityScore": 52
 }

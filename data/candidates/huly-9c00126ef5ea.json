@@ -16,8 +16,10 @@
     "https://huly.io/",
     "https://huly.io"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-11-30T09:16:37.073Z",
   "updatedAt": "2026-11-30T09:16:39.104Z",
-  "githubStars": 0
+  "githubStars": 0,
+  "lastVerified": "2026-11-30T11:22:38.944Z",
+  "qualityScore": 57
 }

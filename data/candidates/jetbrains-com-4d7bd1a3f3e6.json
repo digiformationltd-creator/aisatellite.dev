@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://jetbrains.com/products.html"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-11-30T09:16:36.863Z",
-  "updatedAt": "2026-11-30T09:16:36.863Z"
+  "updatedAt": "2026-11-30T09:16:36.863Z",
+  "lastVerified": "2026-11-30T11:23:33.626Z",
+  "qualityScore": 52
 }

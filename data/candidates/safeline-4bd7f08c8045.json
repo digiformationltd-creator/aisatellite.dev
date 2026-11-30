@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://waf.chaitin.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-11-30T09:16:37.074Z",
-  "updatedAt": "2026-11-30T09:16:37.074Z"
+  "updatedAt": "2026-11-30T09:16:37.074Z",
+  "lastVerified": "2026-11-30T11:31:03.274Z",
+  "qualityScore": 52
 }

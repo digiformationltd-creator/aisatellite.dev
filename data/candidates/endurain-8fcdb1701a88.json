@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://docs.endurain.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-11-30T09:16:37.069Z",
-  "updatedAt": "2026-11-30T09:16:37.069Z"
+  "updatedAt": "2026-11-30T09:16:37.069Z",
+  "lastVerified": "2026-11-30T11:19:05.324Z",
+  "qualityScore": 52
 }

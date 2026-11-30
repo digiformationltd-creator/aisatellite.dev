@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://butlerx.github.io/wetty/#/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-11-30T09:16:37.071Z",
-  "updatedAt": "2026-11-30T09:16:37.071Z"
+  "updatedAt": "2026-11-30T09:16:37.071Z",
+  "lastVerified": "2026-11-30T11:36:17.661Z",
+  "qualityScore": 52
 }

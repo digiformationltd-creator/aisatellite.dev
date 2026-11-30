@@ -30,7 +30,9 @@
   "evidenceUrls": [
     "https://github.com/AverWasTaken/localflow"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-11-30T09:16:38.553Z",
-  "updatedAt": "2026-11-30T09:16:38.553Z"
+  "updatedAt": "2026-11-30T09:16:38.553Z",
+  "lastVerified": "2026-11-30T11:25:01.563Z",
+  "qualityScore": 78
 }

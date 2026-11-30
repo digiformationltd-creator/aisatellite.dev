@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://pdf-api.io"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-11-30T09:16:36.848Z",
-  "updatedAt": "2026-11-30T09:16:36.848Z"
+  "updatedAt": "2026-11-30T09:16:36.848Z",
+  "lastVerified": "2026-11-30T11:28:34.334Z",
+  "qualityScore": 52
 }

@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://smartparse.io"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-11-30T09:16:36.849Z",
-  "updatedAt": "2026-11-30T09:16:36.849Z"
+  "updatedAt": "2026-11-30T09:16:36.849Z",
+  "lastVerified": "2026-11-30T11:32:24.883Z",
+  "qualityScore": 52
 }

@@ -1,0 +1,38 @@
+{
+  "id": "tandemengine-5e9a4d617964",
+  "canonicalUrl": "https://github.com/TandemLLM/TandemEngine",
+  "name": "TandemEngine",
+  "description": "TandemEngine: local inference that drafts and verifies its own tokens, behind an OpenAI-compatible API.",
+  "category": "local-llm",
+  "tags": [
+    "ai-agents",
+    "dgx-spark",
+    "exl3",
+    "inference-engine",
+    "llm-inference",
+    "local-ai",
+    "nvfp4",
+    "quantization",
+    "qwen",
+    "self-hosted",
+    "speculative-decoding"
+  ],
+  "repositoryUrl": "https://github.com/TandemLLM/TandemEngine",
+  "officialUrl": "https://tandemengine.0xbakeer.com",
+  "documentationUrl": "https://tandemengine.0xbakeer.com",
+  "licenseSpdx": "AGPL-3.0",
+  "licenseEvidenceUrl": "https://github.com/TandemLLM/TandemEngine/blob/main/LICENSE",
+  "freeClassification": "open_source",
+  "freeTierLimitations": [],
+  "githubStars": 87,
+  "githubForks": 18,
+  "lastRepositoryUpdate": "2026-11-30T07:54:24Z",
+  "evidenceUrls": [
+    "https://github.com/TandemLLM/TandemEngine"
+  ],
+  "status": "verified",
+  "discoveredAt": "2026-11-30T09:16:38.553Z",
+  "updatedAt": "2026-11-30T09:16:38.553Z",
+  "lastVerified": "2026-11-30T11:33:57.970Z",
+  "qualityScore": 91
+}

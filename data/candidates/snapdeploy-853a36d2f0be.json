@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://snapdeploy.dev/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-11-30T09:16:36.860Z",
-  "updatedAt": "2026-11-30T09:16:36.860Z"
+  "updatedAt": "2026-11-30T09:16:36.860Z",
+  "lastVerified": "2026-11-30T11:32:34.825Z",
+  "qualityScore": 52
 }

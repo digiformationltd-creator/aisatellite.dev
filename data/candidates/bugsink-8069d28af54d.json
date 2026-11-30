@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.bugsink.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-11-30T09:16:36.857Z",
-  "updatedAt": "2026-11-30T09:16:36.857Z"
+  "updatedAt": "2026-11-30T09:16:36.857Z",
+  "lastVerified": "2026-11-30T11:15:36.901Z",
+  "qualityScore": 52
 }

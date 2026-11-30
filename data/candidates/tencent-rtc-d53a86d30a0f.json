@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://trtc.io/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-11-30T09:16:36.850Z",
-  "updatedAt": "2026-11-30T09:16:36.850Z"
+  "updatedAt": "2026-11-30T09:16:36.850Z",
+  "lastVerified": "2026-11-30T11:34:10.264Z",
+  "qualityScore": 52
 }

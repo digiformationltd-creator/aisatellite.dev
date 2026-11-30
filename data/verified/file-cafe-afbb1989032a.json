@@ -1,0 +1,22 @@
+{
+  "id": "file-cafe-afbb1989032a",
+  "canonicalUrl": "https://file.cafe/",
+  "name": "file.cafe",
+  "description": "Free uploads up to 20 GB per file without an account; files are deleted after 7 days, or 30 days with a free account. Open-source CLI for uploading from the terminal or CI.",
+  "category": "free-tools",
+  "tags": [
+    "free-tools",
+    "free-for-dev"
+  ],
+  "officialUrl": "https://file.cafe/",
+  "freeClassification": "unknown",
+  "freeTierLimitations": [],
+  "evidenceUrls": [
+    "https://file.cafe/"
+  ],
+  "status": "verified",
+  "discoveredAt": "2026-11-30T09:16:36.862Z",
+  "updatedAt": "2026-11-30T09:16:36.862Z",
+  "lastVerified": "2026-11-30T11:19:44.011Z",
+  "qualityScore": 52
+}

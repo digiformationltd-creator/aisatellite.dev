@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://viseron.netlify.app/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-11-30T09:16:37.074Z",
-  "updatedAt": "2026-11-30T09:16:37.074Z"
+  "updatedAt": "2026-11-30T09:16:37.074Z",
+  "lastVerified": "2026-11-30T11:35:47.900Z",
+  "qualityScore": 52
 }

@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://deepspace2.github.io/PlugNPiN"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-11-30T09:16:37.071Z",
-  "updatedAt": "2026-11-30T09:16:37.071Z"
+  "updatedAt": "2026-11-30T09:16:37.071Z",
+  "lastVerified": "2026-11-30T11:29:04.670Z",
+  "qualityScore": 52
 }

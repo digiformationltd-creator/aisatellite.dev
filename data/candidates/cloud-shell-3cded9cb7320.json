@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://cloud.google.com/shell"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-11-30T09:16:36.845Z",
-  "updatedAt": "2026-11-30T09:16:36.845Z"
+  "updatedAt": "2026-11-30T09:16:36.845Z",
+  "lastVerified": "2026-11-30T11:16:26.431Z",
+  "qualityScore": 52
 }
