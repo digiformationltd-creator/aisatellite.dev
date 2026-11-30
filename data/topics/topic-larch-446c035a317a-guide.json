@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-larch-446c035a317a-guide",
+  "title": "How to Deploy Larch in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-larch-production",
+  "category": "local-llm",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for Larch.",
+  "targetKeywords": [
+    "Larch",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://github.com/Arkaya-Labs/Larch"
+  ],
+  "priorityScore": 88,
+  "contentGapRationale": "High developer demand for self-hosting Larch with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2026-11-30T14:57:52.043Z"
+}

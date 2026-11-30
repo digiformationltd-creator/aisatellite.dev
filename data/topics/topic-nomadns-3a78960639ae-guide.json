@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-nomadns-3a78960639ae-guide",
+  "title": "How to Deploy Nomadns in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-nomadns-production",
+  "category": "free-tools",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for Nomadns.",
+  "targetKeywords": [
+    "Nomadns",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://nomadns.net"
+  ],
+  "priorityScore": 62,
+  "contentGapRationale": "High developer demand for self-hosting Nomadns with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2026-11-30T14:57:52.044Z"
+}
