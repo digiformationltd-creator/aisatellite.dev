@@ -28,13 +28,11 @@
   "freeTierLimitations": [],
   "githubStars": 1,
   "githubForks": 0,
-  "lastRepositoryUpdate": "2026-11-28T02:45:46Z",
+  "lastRepositoryUpdate": "2026-11-30T03:45:52Z",
   "evidenceUrls": [
     "https://github.com/chaitanya-aws/mjlab-ai-migration-toolkit"
   ],
-  "status": "verified",
-  "discoveredAt": "2026-11-28T08:35:22.759Z",
-  "updatedAt": "2026-11-28T08:35:22.759Z",
-  "lastVerified": "2026-11-29T10:10:03.631Z",
-  "qualityScore": 64
+  "status": "discovered",
+  "discoveredAt": "2026-11-30T09:16:39.100Z",
+  "updatedAt": "2026-11-30T09:16:39.100Z"
 }
