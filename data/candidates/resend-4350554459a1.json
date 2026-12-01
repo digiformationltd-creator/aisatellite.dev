@@ -2,7 +2,7 @@
   "id": "resend-4350554459a1",
   "canonicalUrl": "https://resend.com/",
   "name": "Resend",
-  "description": "Transactional emails API for developers. 3,000 emails/month, 100 emails/day free, one custom domain.",
+  "description": "Transactional emails API for developers. 3,000 emails/month, 100 emails/day free, three custom domains.",
   "category": "free-tools",
   "tags": [
     "free-tools",
@@ -14,9 +14,7 @@
   "evidenceUrls": [
     "https://resend.com"
   ],
-  "status": "verified",
-  "discoveredAt": "2026-11-30T09:16:36.858Z",
-  "updatedAt": "2026-11-30T09:16:36.858Z",
-  "lastVerified": "2026-11-30T11:30:28.302Z",
-  "qualityScore": 52
+  "status": "discovered",
+  "discoveredAt": "2026-12-01T16:52:13.691Z",
+  "updatedAt": "2026-12-01T16:52:13.691Z"
 }

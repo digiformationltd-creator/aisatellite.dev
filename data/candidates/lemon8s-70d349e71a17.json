@@ -1,0 +1,32 @@
+{
+  "id": "lemon8s-70d349e71a17",
+  "canonicalUrl": "https://github.com/lemonade-sdk/lemon8s",
+  "name": "lemon8s",
+  "description": "Kubernetes flavored lemonade for refreshingly orchestrated local AI... so fresh, it's still a prototype :construction:",
+  "category": "local-llm",
+  "tags": [
+    "helm-chart",
+    "k3s",
+    "kubernetes",
+    "lemonade",
+    "llm",
+    "llm-inference",
+    "local-ai",
+    "openai-api",
+    "self-hosted"
+  ],
+  "repositoryUrl": "https://github.com/lemonade-sdk/lemon8s",
+  "licenseSpdx": "Apache-2.0",
+  "licenseEvidenceUrl": "https://github.com/lemonade-sdk/lemon8s/blob/main/LICENSE",
+  "freeClassification": "open_source",
+  "freeTierLimitations": [],
+  "githubStars": 2,
+  "githubForks": 1,
+  "lastRepositoryUpdate": "2026-12-01T16:52:02Z",
+  "evidenceUrls": [
+    "https://github.com/lemonade-sdk/lemon8s"
+  ],
+  "status": "discovered",
+  "discoveredAt": "2026-12-01T16:52:15.056Z",
+  "updatedAt": "2026-12-01T16:52:15.057Z"
+}

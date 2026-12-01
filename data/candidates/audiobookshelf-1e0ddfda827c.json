@@ -14,9 +14,7 @@
   "evidenceUrls": [
     "https://www.audiobookshelf.org/"
   ],
-  "status": "verified",
-  "discoveredAt": "2026-11-30T09:16:37.070Z",
-  "updatedAt": "2026-11-30T09:16:37.070Z",
-  "lastVerified": "2026-11-30T11:14:35.810Z",
-  "qualityScore": 52
+  "status": "discovered",
+  "discoveredAt": "2026-12-01T16:52:13.793Z",
+  "updatedAt": "2026-12-01T16:52:13.793Z"
 }

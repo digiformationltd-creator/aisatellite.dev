@@ -1,0 +1,40 @@
+{
+  "id": "bendit-9285e950abe1",
+  "canonicalUrl": "https://github.com/VedangP57/bendit",
+  "name": "bendit",
+  "description": "Stops your AI coding assistant from wrecking your project. A free add-on for Claude Code that blocks dangerous commands, like deleting folders or overwriting work on GitHub, and makes the AI run your tests before it says \"done\". Install with one command: npx bendit",
+  "category": "ai-coding",
+  "tags": [
+    "agent-safety",
+    "ai-agents",
+    "ai-coding",
+    "ai-safety",
+    "claude-code",
+    "claude-code-hooks",
+    "claude-code-plugin",
+    "cli",
+    "coding-agent",
+    "developer-tools",
+    "guardrails",
+    "hooks",
+    "llm-tools",
+    "shell",
+    "verification"
+  ],
+  "repositoryUrl": "https://github.com/VedangP57/bendit",
+  "officialUrl": "https://www.npmjs.com/package/bendit",
+  "documentationUrl": "https://www.npmjs.com/package/bendit",
+  "licenseSpdx": "MIT",
+  "licenseEvidenceUrl": "https://github.com/VedangP57/bendit/blob/main/LICENSE",
+  "freeClassification": "open_source",
+  "freeTierLimitations": [],
+  "githubStars": 1,
+  "githubForks": 0,
+  "lastRepositoryUpdate": "2026-12-01T14:52:34Z",
+  "evidenceUrls": [
+    "https://github.com/VedangP57/bendit"
+  ],
+  "status": "discovered",
+  "discoveredAt": "2026-12-01T16:52:15.576Z",
+  "updatedAt": "2026-12-01T16:52:15.576Z"
+}
