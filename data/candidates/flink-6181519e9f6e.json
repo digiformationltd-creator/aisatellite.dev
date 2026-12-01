@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://gitlab.com/rtraceio/web/flink"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-01T16:52:13.795Z",
-  "updatedAt": "2026-12-01T16:52:13.795Z"
+  "updatedAt": "2026-12-01T16:52:13.795Z",
+  "lastVerified": "2026-12-01T18:55:48.819Z",
+  "qualityScore": 52
 }

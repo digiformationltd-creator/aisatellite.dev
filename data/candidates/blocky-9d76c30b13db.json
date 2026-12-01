@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://0xerr0r.github.io/blocky/latest/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-01T16:52:13.791Z",
-  "updatedAt": "2026-12-01T16:52:13.791Z"
+  "updatedAt": "2026-12-01T16:52:13.791Z",
+  "lastVerified": "2026-12-01T18:51:04.677Z",
+  "qualityScore": 52
 }

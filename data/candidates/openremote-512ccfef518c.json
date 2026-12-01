@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://openremote.io"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-01T16:52:13.793Z",
-  "updatedAt": "2026-12-01T16:52:13.793Z"
+  "updatedAt": "2026-12-01T16:52:13.793Z",
+  "lastVerified": "2026-12-01T19:04:29.290Z",
+  "qualityScore": 52
 }

@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://github.com/knrdl/bicimon"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-01T16:52:13.793Z",
-  "updatedAt": "2026-12-01T16:52:13.793Z"
+  "updatedAt": "2026-12-01T16:52:13.793Z",
+  "lastVerified": "2026-12-01T18:50:53.849Z",
+  "qualityScore": 55
 }

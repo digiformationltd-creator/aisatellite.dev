@@ -37,7 +37,9 @@
   "evidenceUrls": [
     "https://github.com/Tencent/LoopForge"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-01T16:52:15.576Z",
-  "updatedAt": "2026-12-01T16:52:15.576Z"
+  "updatedAt": "2026-12-01T16:52:15.576Z",
+  "lastVerified": "2026-12-01T19:01:40.194Z",
+  "qualityScore": 80
 }

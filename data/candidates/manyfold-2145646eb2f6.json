@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://manyfold.app"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-01T16:52:13.793Z",
-  "updatedAt": "2026-12-01T16:52:13.793Z"
+  "updatedAt": "2026-12-01T16:52:13.793Z",
+  "lastVerified": "2026-12-01T19:02:04.739Z",
+  "qualityScore": 52
 }

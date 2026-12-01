@@ -1,0 +1,38 @@
+{
+  "id": "dotnet-pilot-bedb953b6937",
+  "canonicalUrl": "https://github.com/zdanovichnick/dotnet-pilot",
+  "name": "dotnet-pilot",
+  "description": ".NET development assistant for - Roslyn-backed DI verification, EF Core migration safety, clean-architecture enforcement, convention-aware scaffolders, and project lifecycle commands.",
+  "category": "ai-coding",
+  "tags": [
+    "agents",
+    "ai-coding",
+    "aspnet-core",
+    "claude-code",
+    "claude-code-plugin",
+    "clean-architecture",
+    "code-quality",
+    "csharp",
+    "dependency-injection",
+    "dotnet",
+    "ef-core",
+    "mcp",
+    "orchestration"
+  ],
+  "repositoryUrl": "https://github.com/zdanovichnick/dotnet-pilot",
+  "licenseSpdx": "MIT",
+  "licenseEvidenceUrl": "https://github.com/zdanovichnick/dotnet-pilot/blob/main/LICENSE",
+  "freeClassification": "open_source",
+  "freeTierLimitations": [],
+  "githubStars": 5,
+  "githubForks": 0,
+  "lastRepositoryUpdate": "2026-12-01T16:14:41Z",
+  "evidenceUrls": [
+    "https://github.com/zdanovichnick/dotnet-pilot"
+  ],
+  "status": "verified",
+  "discoveredAt": "2026-12-01T16:52:15.576Z",
+  "updatedAt": "2026-12-01T16:52:15.576Z",
+  "lastVerified": "2026-12-01T18:54:17.386Z",
+  "qualityScore": 78
+}

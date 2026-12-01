@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://github.com/rustmailer/bichon"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-01T16:52:13.790Z",
-  "updatedAt": "2026-12-01T16:52:13.790Z"
+  "updatedAt": "2026-12-01T16:52:13.790Z",
+  "lastVerified": "2026-12-01T18:50:53.242Z",
+  "qualityScore": 55
 }

@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://pingaroo.dev/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-01T16:52:13.690Z",
-  "updatedAt": "2026-12-01T16:52:13.690Z"
+  "updatedAt": "2026-12-01T16:52:13.690Z",
+  "lastVerified": "2026-12-01T19:05:30.583Z",
+  "qualityScore": 52
 }

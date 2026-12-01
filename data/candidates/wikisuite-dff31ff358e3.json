@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://wikisuite.org"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-01T16:52:13.795Z",
-  "updatedAt": "2026-12-01T16:52:13.795Z"
+  "updatedAt": "2026-12-01T16:52:13.795Z",
+  "lastVerified": "2026-12-01T19:13:46.555Z",
+  "qualityScore": 52
 }

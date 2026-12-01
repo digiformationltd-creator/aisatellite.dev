@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.atheos.io"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-01T16:52:13.795Z",
-  "updatedAt": "2026-12-01T16:52:13.795Z"
+  "updatedAt": "2026-12-01T16:52:13.795Z",
+  "lastVerified": "2026-12-01T18:50:10.770Z",
+  "qualityScore": 52
 }

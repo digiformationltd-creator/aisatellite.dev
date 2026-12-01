@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://github.com/querwurzel/BinPastes"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-01T16:52:13.794Z",
-  "updatedAt": "2026-12-01T16:52:13.794Z"
+  "updatedAt": "2026-12-01T16:52:13.794Z",
+  "lastVerified": "2026-12-01T18:50:57.058Z",
+  "qualityScore": 55
 }

@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://netacad.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-01T16:52:13.691Z",
-  "updatedAt": "2026-12-01T16:52:13.691Z"
+  "updatedAt": "2026-12-01T16:52:13.691Z",
+  "lastVerified": "2026-12-01T18:51:51.782Z",
+  "qualityScore": 52
 }

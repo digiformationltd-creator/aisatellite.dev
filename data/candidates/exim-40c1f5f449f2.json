@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.exim.org/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-01T16:52:13.790Z",
-  "updatedAt": "2026-12-01T16:52:13.790Z"
+  "updatedAt": "2026-12-01T16:52:13.790Z",
+  "lastVerified": "2026-12-01T18:55:17.436Z",
+  "qualityScore": 52
 }

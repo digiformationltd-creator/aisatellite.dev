@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://webthings.io/gateway/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-01T16:52:13.793Z",
-  "updatedAt": "2026-12-01T16:52:13.793Z"
+  "updatedAt": "2026-12-01T16:52:13.793Z",
+  "lastVerified": "2026-12-01T19:13:33.286Z",
+  "qualityScore": 52
 }

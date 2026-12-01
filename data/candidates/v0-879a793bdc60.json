@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://v0.app/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-01T16:52:13.687Z",
-  "updatedAt": "2026-12-01T16:52:13.687Z"
+  "updatedAt": "2026-12-01T16:52:13.687Z",
+  "lastVerified": "2026-12-01T19:12:44.702Z",
+  "qualityScore": 52
 }

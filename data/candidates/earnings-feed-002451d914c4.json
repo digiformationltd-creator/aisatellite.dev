@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://earningsfeed.com/api"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-01T16:52:13.686Z",
-  "updatedAt": "2026-12-01T16:52:13.686Z"
+  "updatedAt": "2026-12-01T16:52:13.686Z",
+  "lastVerified": "2026-12-01T18:54:31.823Z",
+  "qualityScore": 52
 }

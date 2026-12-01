@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://flowforge.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-01T16:52:13.793Z",
-  "updatedAt": "2026-12-01T16:52:13.793Z"
+  "updatedAt": "2026-12-01T16:52:13.793Z",
+  "lastVerified": "2026-12-01T18:55:51.208Z",
+  "qualityScore": 52
 }

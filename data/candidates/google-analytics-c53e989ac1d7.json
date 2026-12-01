@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://analytics.google.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-01T16:52:13.694Z",
-  "updatedAt": "2026-12-01T16:52:13.694Z"
+  "updatedAt": "2026-12-01T16:52:13.694Z",
+  "lastVerified": "2026-12-01T18:57:34.433Z",
+  "qualityScore": 47
 }

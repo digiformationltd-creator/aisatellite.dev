@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://git.42l.fr/42l/rs-short"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-01T16:52:13.795Z",
-  "updatedAt": "2026-12-01T16:52:13.795Z"
+  "updatedAt": "2026-12-01T16:52:13.795Z",
+  "lastVerified": "2026-12-01T19:07:39.109Z",
+  "qualityScore": 52
 }

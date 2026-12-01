@@ -15,8 +15,10 @@
   "evidenceUrls": [
     "https://tolgee.io"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-01T16:52:13.795Z",
   "updatedAt": "2026-12-01T16:52:15.579Z",
-  "githubStars": 0
+  "githubStars": 0,
+  "lastVerified": "2026-12-01T19:11:51.058Z",
+  "qualityScore": 52
 }

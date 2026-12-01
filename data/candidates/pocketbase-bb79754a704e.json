@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://pocketbase.io/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-01T16:52:13.795Z",
-  "updatedAt": "2026-12-01T16:52:13.795Z"
+  "updatedAt": "2026-12-01T16:52:13.795Z",
+  "lastVerified": "2026-12-01T19:05:47.046Z",
+  "qualityScore": 52
 }

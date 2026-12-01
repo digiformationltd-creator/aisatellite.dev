@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://onedev.io/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-01T16:52:13.795Z",
-  "updatedAt": "2026-12-01T16:52:13.795Z"
+  "updatedAt": "2026-12-01T16:52:13.795Z",
+  "lastVerified": "2026-12-01T19:04:04.070Z",
+  "qualityScore": 52
 }

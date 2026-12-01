@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://github.com/epoupon/lms"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-01T16:52:13.793Z",
-  "updatedAt": "2026-12-01T16:52:13.793Z"
+  "updatedAt": "2026-12-01T16:52:13.793Z",
+  "lastVerified": "2026-12-01T19:01:01.637Z",
+  "qualityScore": 55
 }

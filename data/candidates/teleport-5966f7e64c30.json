@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://goteleport.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-01T16:52:13.794Z",
-  "updatedAt": "2026-12-01T16:52:13.794Z"
+  "updatedAt": "2026-12-01T16:52:13.794Z",
+  "lastVerified": "2026-12-01T19:11:14.729Z",
+  "qualityScore": 52
 }

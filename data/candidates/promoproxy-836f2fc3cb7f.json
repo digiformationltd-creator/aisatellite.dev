@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://promoproxy.net/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-01T16:52:13.692Z",
-  "updatedAt": "2026-12-01T16:52:13.692Z"
+  "updatedAt": "2026-12-01T16:52:13.692Z",
+  "lastVerified": "2026-12-01T19:06:13.247Z",
+  "qualityScore": 52
 }

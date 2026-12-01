@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://sip3.io/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-01T16:52:13.791Z",
-  "updatedAt": "2026-12-01T16:52:13.791Z"
+  "updatedAt": "2026-12-01T16:52:13.791Z",
+  "lastVerified": "2026-12-01T19:09:10.947Z",
+  "qualityScore": 52
 }

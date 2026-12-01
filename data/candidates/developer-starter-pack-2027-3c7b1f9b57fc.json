@@ -30,7 +30,9 @@
   "evidenceUrls": [
     "https://github.com/DMS-Menula/developer-starter-pack-2027"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-01T16:52:14.579Z",
-  "updatedAt": "2026-12-01T16:52:14.579Z"
+  "updatedAt": "2026-12-01T16:52:14.579Z",
+  "lastVerified": "2026-12-01T18:53:36.491Z",
+  "qualityScore": 80
 }

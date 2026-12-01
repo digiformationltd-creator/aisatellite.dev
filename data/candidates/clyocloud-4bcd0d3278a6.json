@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://clyo.cloud/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-01T16:52:13.792Z",
-  "updatedAt": "2026-12-01T16:52:13.792Z"
+  "updatedAt": "2026-12-01T16:52:13.792Z",
+  "lastVerified": "2026-12-01T18:52:13.050Z",
+  "qualityScore": 52
 }

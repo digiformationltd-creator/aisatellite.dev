@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://integrately.com"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-01T16:52:13.692Z",
-  "updatedAt": "2026-12-01T16:52:13.692Z"
+  "updatedAt": "2026-12-01T16:52:13.692Z",
+  "lastVerified": "2026-12-01T18:59:02.753Z",
+  "qualityScore": 52
 }

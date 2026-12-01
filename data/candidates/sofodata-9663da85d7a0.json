@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.sofodata.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-01T16:52:13.686Z",
-  "updatedAt": "2026-12-01T16:52:13.686Z"
+  "updatedAt": "2026-12-01T16:52:13.686Z",
+  "lastVerified": "2026-12-01T19:09:45.357Z",
+  "qualityScore": 52
 }

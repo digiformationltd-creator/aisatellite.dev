@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://usagerail.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-01T16:52:13.695Z",
-  "updatedAt": "2026-12-01T16:52:13.695Z"
+  "updatedAt": "2026-12-01T16:52:13.695Z",
+  "lastVerified": "2026-12-01T19:12:40.543Z",
+  "qualityScore": 52
 }

@@ -29,7 +29,9 @@
   "evidenceUrls": [
     "https://github.com/Asadulelah/ai-workflow-architect"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-01T16:52:15.576Z",
-  "updatedAt": "2026-12-01T16:52:15.576Z"
+  "updatedAt": "2026-12-01T16:52:15.576Z",
+  "lastVerified": "2026-12-01T18:49:24.319Z",
+  "qualityScore": 89
 }

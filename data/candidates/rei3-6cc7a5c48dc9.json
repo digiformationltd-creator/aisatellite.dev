@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://rei3.de/home_en/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-01T16:52:13.794Z",
-  "updatedAt": "2026-12-01T16:52:13.794Z"
+  "updatedAt": "2026-12-01T16:52:13.794Z",
+  "lastVerified": "2026-12-01T19:07:07.980Z",
+  "qualityScore": 52
 }

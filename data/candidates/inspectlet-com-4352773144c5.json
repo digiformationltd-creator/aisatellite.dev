@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.inspectlet.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-01T16:52:13.694Z",
-  "updatedAt": "2026-12-01T16:52:13.694Z"
+  "updatedAt": "2026-12-01T16:52:13.694Z",
+  "lastVerified": "2026-12-01T18:59:01.806Z",
+  "qualityScore": 52
 }

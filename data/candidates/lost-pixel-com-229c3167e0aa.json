@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://lost-pixel.com"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-01T16:52:13.688Z",
-  "updatedAt": "2026-12-01T16:52:13.688Z"
+  "updatedAt": "2026-12-01T16:52:13.688Z",
+  "lastVerified": "2026-12-01T19:01:40.645Z",
+  "qualityScore": 52
 }

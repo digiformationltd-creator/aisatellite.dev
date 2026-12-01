@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://catalyst.zoho.com"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-01T16:52:13.685Z",
-  "updatedAt": "2026-12-01T16:52:13.685Z"
+  "updatedAt": "2026-12-01T16:52:13.685Z",
+  "lastVerified": "2026-12-01T18:51:36.270Z",
+  "qualityScore": 52
 }

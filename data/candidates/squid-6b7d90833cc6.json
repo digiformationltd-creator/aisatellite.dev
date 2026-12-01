@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "http://www.squid-cache.org/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-01T16:52:13.794Z",
-  "updatedAt": "2026-12-01T16:52:13.794Z"
+  "updatedAt": "2026-12-01T16:52:13.794Z",
+  "lastVerified": "2026-12-01T19:10:07.157Z",
+  "qualityScore": 52
 }

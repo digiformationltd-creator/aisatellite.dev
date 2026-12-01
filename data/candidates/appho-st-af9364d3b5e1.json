@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://appho.st"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-01T16:52:13.688Z",
-  "updatedAt": "2026-12-01T16:52:13.688Z"
+  "updatedAt": "2026-12-01T16:52:13.688Z",
+  "lastVerified": "2026-12-01T18:50:01.977Z",
+  "qualityScore": 52
 }

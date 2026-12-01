@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://acp-admin.ch/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-01T16:52:13.791Z",
-  "updatedAt": "2026-12-01T16:52:13.791Z"
+  "updatedAt": "2026-12-01T16:52:13.791Z",
+  "lastVerified": "2026-12-01T18:49:12.127Z",
+  "qualityScore": 52
 }

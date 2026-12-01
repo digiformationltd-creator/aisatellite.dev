@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.tigrisdata.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-01T16:52:13.693Z",
-  "updatedAt": "2026-12-01T16:52:13.693Z"
+  "updatedAt": "2026-12-01T16:52:13.693Z",
+  "lastVerified": "2026-12-01T19:11:39.539Z",
+  "qualityScore": 52
 }

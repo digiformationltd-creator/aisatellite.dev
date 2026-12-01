@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://sync-in.com"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-01T16:52:13.792Z",
-  "updatedAt": "2026-12-01T16:52:13.792Z"
+  "updatedAt": "2026-12-01T16:52:13.792Z",
+  "lastVerified": "2026-12-01T19:10:56.649Z",
+  "qualityScore": 52
 }

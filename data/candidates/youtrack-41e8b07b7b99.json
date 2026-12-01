@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.jetbrains.com/youtrack/buy/#edition=incloud"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-01T16:52:13.693Z",
-  "updatedAt": "2026-12-01T16:52:13.693Z"
+  "updatedAt": "2026-12-01T16:52:13.693Z",
+  "lastVerified": "2026-12-01T19:14:06.951Z",
+  "qualityScore": 52
 }

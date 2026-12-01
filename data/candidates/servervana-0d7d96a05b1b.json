@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://servervana.com"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-01T16:52:13.690Z",
-  "updatedAt": "2026-12-01T16:52:13.690Z"
+  "updatedAt": "2026-12-01T16:52:13.690Z",
+  "lastVerified": "2026-12-01T19:08:45.567Z",
+  "qualityScore": 52
 }

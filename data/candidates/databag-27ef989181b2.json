@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://github.com/balzack/databag"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-01T16:52:13.790Z",
-  "updatedAt": "2026-12-01T16:52:13.790Z"
+  "updatedAt": "2026-12-01T16:52:13.790Z",
+  "lastVerified": "2026-12-01T18:53:15.357Z",
+  "qualityScore": 55
 }

@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://seatsurfing.app/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-01T16:52:13.790Z",
-  "updatedAt": "2026-12-01T16:52:13.790Z"
+  "updatedAt": "2026-12-01T16:52:13.790Z",
+  "lastVerified": "2026-12-01T19:08:31.815Z",
+  "qualityScore": 52
 }

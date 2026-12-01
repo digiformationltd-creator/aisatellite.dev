@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://mocklets.com"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-01T16:52:13.694Z",
-  "updatedAt": "2026-12-01T16:52:13.694Z"
+  "updatedAt": "2026-12-01T16:52:13.694Z",
+  "lastVerified": "2026-12-01T19:02:54.053Z",
+  "qualityScore": 52
 }

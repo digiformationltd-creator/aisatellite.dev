@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.shellhub.io"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-01T16:52:13.795Z",
-  "updatedAt": "2026-12-01T16:52:13.795Z"
+  "updatedAt": "2026-12-01T16:52:13.795Z",
+  "lastVerified": "2026-12-01T19:08:49.962Z",
+  "qualityScore": 52
 }

@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://pumble.com"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-01T16:52:13.687Z",
-  "updatedAt": "2026-12-01T16:52:13.687Z"
+  "updatedAt": "2026-12-01T16:52:13.687Z",
+  "lastVerified": "2026-12-01T19:06:30.455Z",
+  "qualityScore": 52
 }

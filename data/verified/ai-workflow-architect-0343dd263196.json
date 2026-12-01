@@ -1,0 +1,37 @@
+{
+  "id": "ai-workflow-architect-0343dd263196",
+  "canonicalUrl": "https://github.com/Asadulelah/ai-workflow-architect",
+  "name": "ai-workflow-architect",
+  "description": "Turns an AI coding assistant (Claude Code, Cursor) into a systems architect for background workflows. Plain-English protocols in; tested Trigger.dev or Modal jobs out.",
+  "category": "ai-coding",
+  "tags": [
+    "agentic-frameworks",
+    "ai-agents",
+    "ai-coding",
+    "automation",
+    "background-jobs",
+    "claude-code",
+    "cursor",
+    "mcp",
+    "modal",
+    "trigger-dev"
+  ],
+  "repositoryUrl": "https://github.com/Asadulelah/ai-workflow-architect",
+  "officialUrl": "https://asadulelah.com",
+  "documentationUrl": "https://asadulelah.com",
+  "licenseSpdx": "MIT",
+  "licenseEvidenceUrl": "https://github.com/Asadulelah/ai-workflow-architect/blob/main/LICENSE",
+  "freeClassification": "open_source",
+  "freeTierLimitations": [],
+  "githubStars": 0,
+  "githubForks": 0,
+  "lastRepositoryUpdate": "2026-12-01T15:54:28Z",
+  "evidenceUrls": [
+    "https://github.com/Asadulelah/ai-workflow-architect"
+  ],
+  "status": "verified",
+  "discoveredAt": "2026-12-01T16:52:15.576Z",
+  "updatedAt": "2026-12-01T16:52:15.576Z",
+  "lastVerified": "2026-12-01T18:49:24.319Z",
+  "qualityScore": 89
+}

@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://httpsms.com"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-01T16:52:13.689Z",
-  "updatedAt": "2026-12-01T16:52:13.689Z"
+  "updatedAt": "2026-12-01T16:52:13.689Z",
+  "lastVerified": "2026-12-01T18:58:29.145Z",
+  "qualityScore": 52
 }
