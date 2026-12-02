@@ -14,9 +14,7 @@
   "evidenceUrls": [
     "https://formbricks.com"
   ],
-  "status": "verified",
-  "discoveredAt": "2026-12-01T16:52:13.794Z",
-  "updatedAt": "2026-12-01T16:52:13.794Z",
-  "lastVerified": "2026-12-01T18:56:03.811Z",
-  "qualityScore": 52
+  "status": "discovered",
+  "discoveredAt": "2026-12-02T22:15:38.023Z",
+  "updatedAt": "2026-12-02T22:15:38.023Z"
 }

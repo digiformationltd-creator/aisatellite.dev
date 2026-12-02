@@ -1,0 +1,39 @@
+{
+  "id": "qwen3-8-flash-next-local-deploy-778d88f2dbe1",
+  "canonicalUrl": "https://github.com/Denis-arc/qwen3.8-flash-next-local-deploy",
+  "name": "qwen3.8-flash-next-local-deploy",
+  "description": "Deploy Qwen3.8-Flash-Next on 16GB GPUs with local 256K-context inference, tuned configs, and reproducible benchmarks.",
+  "category": "local-llm",
+  "tags": [
+    "amd",
+    "arduino",
+    "gguf",
+    "library",
+    "llama-cpp",
+    "llm-inference",
+    "local-llm",
+    "microcontroller",
+    "modbus-library",
+    "modbus-protocol",
+    "modbus-rs232",
+    "modbus-rtu",
+    "modbus-serial",
+    "modbus-server",
+    "modbus-slave",
+    "qwen",
+    "rocm",
+    "stm32"
+  ],
+  "repositoryUrl": "https://github.com/Denis-arc/qwen3.8-flash-next-local-deploy",
+  "freeClassification": "unknown",
+  "freeTierLimitations": [],
+  "githubStars": 0,
+  "githubForks": 0,
+  "lastRepositoryUpdate": "2026-12-02T21:23:17Z",
+  "evidenceUrls": [
+    "https://github.com/Denis-arc/qwen3.8-flash-next-local-deploy"
+  ],
+  "status": "discovered",
+  "discoveredAt": "2026-12-02T22:15:39.513Z",
+  "updatedAt": "2026-12-02T22:15:39.513Z"
+}

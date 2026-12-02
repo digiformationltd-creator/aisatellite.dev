@@ -1,0 +1,31 @@
+{
+  "id": "eca-intellij-323d135112f0",
+  "canonicalUrl": "https://github.com/editor-code-assistant/eca-intellij",
+  "name": "eca-intellij",
+  "description": "Editor Code Assistant (ECA) integration for IntelliJ",
+  "category": "ai-coding",
+  "tags": [
+    "ai",
+    "ai-coding",
+    "editor",
+    "hacktoberfest",
+    "intellij",
+    "tools"
+  ],
+  "repositoryUrl": "https://github.com/editor-code-assistant/eca-intellij",
+  "officialUrl": "https://plugins.jetbrains.com/plugin/28289-eca",
+  "documentationUrl": "https://plugins.jetbrains.com/plugin/28289-eca",
+  "licenseSpdx": "Apache-2.0",
+  "licenseEvidenceUrl": "https://github.com/editor-code-assistant/eca-intellij/blob/main/LICENSE",
+  "freeClassification": "open_source",
+  "freeTierLimitations": [],
+  "githubStars": 19,
+  "githubForks": 2,
+  "lastRepositoryUpdate": "2026-12-02T19:19:51Z",
+  "evidenceUrls": [
+    "https://github.com/editor-code-assistant/eca-intellij"
+  ],
+  "status": "discovered",
+  "discoveredAt": "2026-12-02T22:15:40.313Z",
+  "updatedAt": "2026-12-02T22:15:40.313Z"
+}

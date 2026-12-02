@@ -14,9 +14,7 @@
   "evidenceUrls": [
     "https://github.com/tinode"
   ],
-  "status": "verified",
-  "discoveredAt": "2026-12-01T16:52:13.790Z",
-  "updatedAt": "2026-12-01T16:52:13.790Z",
-  "lastVerified": "2026-12-01T19:11:47.750Z",
-  "qualityScore": 55
+  "status": "discovered",
+  "discoveredAt": "2026-12-02T22:15:38.016Z",
+  "updatedAt": "2026-12-02T22:15:38.016Z"
 }

@@ -14,9 +14,7 @@
   "evidenceUrls": [
     "https://www.digitalocean.com/pricing"
   ],
-  "status": "verified",
-  "discoveredAt": "2026-12-01T16:52:13.692Z",
-  "updatedAt": "2026-12-01T16:52:13.692Z",
-  "lastVerified": "2026-12-01T18:53:52.816Z",
-  "qualityScore": 52
+  "status": "discovered",
+  "discoveredAt": "2026-12-02T22:15:37.963Z",
+  "updatedAt": "2026-12-02T22:15:37.963Z"
 }

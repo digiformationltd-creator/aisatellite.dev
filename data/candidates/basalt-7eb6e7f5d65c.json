@@ -28,15 +28,13 @@
   "licenseEvidenceUrl": "https://github.com/goodmai/basalt/blob/main/LICENSE",
   "freeClassification": "open_source",
   "freeTierLimitations": [],
-  "githubStars": 7,
+  "githubStars": 8,
   "githubForks": 1,
-  "lastRepositoryUpdate": "2026-11-28T07:18:20Z",
+  "lastRepositoryUpdate": "2026-12-02T22:14:24Z",
   "evidenceUrls": [
     "https://github.com/goodmai/basalt"
   ],
-  "status": "verified",
-  "discoveredAt": "2026-11-28T08:35:22.334Z",
-  "updatedAt": "2026-11-28T08:35:22.334Z",
-  "lastVerified": "2026-12-01T18:50:44.122Z",
-  "qualityScore": 89
+  "status": "discovered",
+  "discoveredAt": "2026-12-02T22:15:39.513Z",
+  "updatedAt": "2026-12-02T22:15:39.513Z"
 }

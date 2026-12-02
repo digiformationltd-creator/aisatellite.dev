@@ -1,0 +1,40 @@
+{
+  "id": "llm-runtime-dock-49f47edb4ce9",
+  "canonicalUrl": "https://github.com/BartRuSec/llm-runtime-dock",
+  "name": "llm-runtime-dock",
+  "description": "Local OpenAI/Anthropic-compatible LLM gateway that starts, stops and switches local runtimes (MTPLX, LM Studio, oMLX, Ollama) behind one stable endpoint for your coding agents.",
+  "category": "local-llm",
+  "tags": [
+    "anthropic",
+    "coding-agents",
+    "gateway",
+    "llm",
+    "llm-inference",
+    "llm-orchestration",
+    "llm-router",
+    "lm-studio",
+    "local-llm",
+    "mlx",
+    "model-switching",
+    "mtplx",
+    "ollama",
+    "openai-api",
+    "openai-compatible"
+  ],
+  "repositoryUrl": "https://github.com/BartRuSec/llm-runtime-dock",
+  "officialUrl": "https://github.com/BartRuSec/llm-runtime-dock#readme",
+  "documentationUrl": "https://github.com/BartRuSec/llm-runtime-dock#readme",
+  "licenseSpdx": "MIT",
+  "licenseEvidenceUrl": "https://github.com/BartRuSec/llm-runtime-dock/blob/main/LICENSE",
+  "freeClassification": "open_source",
+  "freeTierLimitations": [],
+  "githubStars": 0,
+  "githubForks": 0,
+  "lastRepositoryUpdate": "2026-12-02T20:35:14Z",
+  "evidenceUrls": [
+    "https://github.com/BartRuSec/llm-runtime-dock"
+  ],
+  "status": "discovered",
+  "discoveredAt": "2026-12-02T22:15:39.513Z",
+  "updatedAt": "2026-12-02T22:15:39.513Z"
+}

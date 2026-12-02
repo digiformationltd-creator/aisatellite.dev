@@ -1,0 +1,20 @@
+{
+  "id": "sonarqube-cloud-16dae1304eb8",
+  "canonicalUrl": "https://sonarsource.com/",
+  "name": "SonarQube Cloud",
+  "description": "Automated source code analysis for Java, JavaScript, C/C++, C#, VB.NET, PHP, Objective-C, Swift, Python, Groovy and even more languages, free for Open Source",
+  "category": "free-tools",
+  "tags": [
+    "free-tools",
+    "free-for-dev"
+  ],
+  "officialUrl": "https://sonarsource.com",
+  "freeClassification": "unknown",
+  "freeTierLimitations": [],
+  "evidenceUrls": [
+    "https://sonarsource.com"
+  ],
+  "status": "discovered",
+  "discoveredAt": "2026-12-02T22:15:37.955Z",
+  "updatedAt": "2026-12-02T22:15:37.955Z"
+}

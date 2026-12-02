@@ -14,9 +14,7 @@
   "evidenceUrls": [
     "https://killbill.io/"
   ],
-  "status": "verified",
-  "discoveredAt": "2026-12-01T16:52:13.794Z",
-  "updatedAt": "2026-12-01T16:52:13.794Z",
-  "lastVerified": "2026-12-01T18:59:57.147Z",
-  "qualityScore": 52
+  "status": "discovered",
+  "discoveredAt": "2026-12-02T22:15:38.021Z",
+  "updatedAt": "2026-12-02T22:15:38.021Z"
 }

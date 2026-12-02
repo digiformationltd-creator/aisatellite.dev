@@ -14,9 +14,7 @@
   "evidenceUrls": [
     "https://github.com/the-djmaze/snappymail"
   ],
-  "status": "verified",
-  "discoveredAt": "2026-12-01T16:52:13.791Z",
-  "updatedAt": "2026-12-01T16:52:13.791Z",
-  "lastVerified": "2026-12-01T19:09:40.168Z",
-  "qualityScore": 55
+  "status": "discovered",
+  "discoveredAt": "2026-12-02T22:15:38.016Z",
+  "updatedAt": "2026-12-02T22:15:38.016Z"
 }

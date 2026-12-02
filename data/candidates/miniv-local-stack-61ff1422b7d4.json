@@ -1,0 +1,32 @@
+{
+  "id": "miniv-local-stack-61ff1422b7d4",
+  "canonicalUrl": "https://github.com/n30j0su3/miniv-local-stack",
+  "name": "miniv-local-stack",
+  "description": "MiniV local inference stack: TurboQuant llama.cpp engine + MiniV patch series, model router with TurboQuant KV presets, on-demand GPU lanes, no-LLM ops, measured recipes. One-command installer for Linux/macOS/Windows.",
+  "category": "local-llm",
+  "tags": [
+    "gguf",
+    "llama-cpp",
+    "llm-inference",
+    "local-llm",
+    "miniv",
+    "openai-compatible",
+    "self-hosted",
+    "turboquant",
+    "vulkan"
+  ],
+  "repositoryUrl": "https://github.com/n30j0su3/miniv-local-stack",
+  "licenseSpdx": "MIT",
+  "licenseEvidenceUrl": "https://github.com/n30j0su3/miniv-local-stack/blob/main/LICENSE",
+  "freeClassification": "open_source",
+  "freeTierLimitations": [],
+  "githubStars": 0,
+  "githubForks": 0,
+  "lastRepositoryUpdate": "2026-12-02T21:02:35Z",
+  "evidenceUrls": [
+    "https://github.com/n30j0su3/miniv-local-stack"
+  ],
+  "status": "discovered",
+  "discoveredAt": "2026-12-02T22:15:39.513Z",
+  "updatedAt": "2026-12-02T22:15:39.513Z"
+}
