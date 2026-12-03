@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://gofeatureflag.org"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-02T22:15:38.023Z",
-  "updatedAt": "2026-12-02T22:15:38.023Z"
+  "updatedAt": "2026-12-02T22:15:38.023Z",
+  "lastVerified": "2026-12-03T00:07:26.193Z",
+  "qualityScore": 52
 }

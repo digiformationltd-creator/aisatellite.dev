@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://estuary.dev/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-02T22:15:37.952Z",
-  "updatedAt": "2026-12-02T22:15:37.952Z"
+  "updatedAt": "2026-12-02T22:15:37.952Z",
+  "lastVerified": "2026-12-03T00:05:13.762Z",
+  "qualityScore": 52
 }

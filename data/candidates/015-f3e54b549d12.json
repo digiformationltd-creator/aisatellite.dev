@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://send.fudaoyuan.icu"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-02T22:15:38.018Z",
-  "updatedAt": "2026-12-02T22:15:38.018Z"
+  "updatedAt": "2026-12-02T22:15:38.018Z",
+  "lastVerified": "2026-12-02T23:58:58.319Z",
+  "qualityScore": 52
 }

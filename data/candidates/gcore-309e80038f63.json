@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://gcorelabs.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-02T22:15:37.963Z",
-  "updatedAt": "2026-12-02T22:15:37.963Z"
+  "updatedAt": "2026-12-02T22:15:37.963Z",
+  "lastVerified": "2026-12-03T00:06:44.058Z",
+  "qualityScore": 52
 }

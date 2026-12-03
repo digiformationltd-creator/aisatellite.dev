@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://boomurl.com"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-02T22:15:37.963Z",
-  "updatedAt": "2026-12-02T22:15:37.963Z"
+  "updatedAt": "2026-12-02T22:15:37.963Z",
+  "lastVerified": "2026-12-03T00:01:18.391Z",
+  "qualityScore": 52
 }

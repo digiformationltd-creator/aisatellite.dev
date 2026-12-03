@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.appveyor.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-02T22:15:37.955Z",
-  "updatedAt": "2026-12-02T22:15:37.955Z"
+  "updatedAt": "2026-12-02T22:15:37.955Z",
+  "lastVerified": "2026-12-03T00:00:10.628Z",
+  "qualityScore": 52
 }

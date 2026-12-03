@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://zero-totp.com"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-02T22:15:38.021Z",
-  "updatedAt": "2026-12-02T22:15:38.021Z"
+  "updatedAt": "2026-12-02T22:15:38.021Z",
+  "lastVerified": "2026-12-03T00:23:22.681Z",
+  "qualityScore": 52
 }

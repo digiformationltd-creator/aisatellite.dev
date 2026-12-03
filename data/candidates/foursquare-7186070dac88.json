@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://developer.foursquare.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-02T22:15:37.966Z",
-  "updatedAt": "2026-12-02T22:15:37.966Z"
+  "updatedAt": "2026-12-02T22:15:37.966Z",
+  "lastVerified": "2026-12-03T00:06:15.136Z",
+  "qualityScore": 52
 }

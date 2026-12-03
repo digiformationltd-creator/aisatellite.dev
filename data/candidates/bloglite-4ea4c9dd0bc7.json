@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://github.com/rikhuijzer/bloglite"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-02T22:15:38.015Z",
-  "updatedAt": "2026-12-02T22:15:38.015Z"
+  "updatedAt": "2026-12-02T22:15:38.015Z",
+  "lastVerified": "2026-12-03T00:01:14.085Z",
+  "qualityScore": 55
 }

@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://conveyor.cloud/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-02T22:15:37.964Z",
-  "updatedAt": "2026-12-02T22:15:37.964Z"
+  "updatedAt": "2026-12-02T22:15:37.964Z",
+  "lastVerified": "2026-12-03T00:02:49.134Z",
+  "qualityScore": 52
 }

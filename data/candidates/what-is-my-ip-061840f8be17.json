@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://whatismyip.help"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-02T22:15:37.953Z",
-  "updatedAt": "2026-12-02T22:15:37.953Z"
+  "updatedAt": "2026-12-02T22:15:37.953Z",
+  "lastVerified": "2026-12-03T00:22:48.114Z",
+  "qualityScore": 52
 }

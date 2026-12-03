@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://verifalia.com/email-verification-api"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-02T22:15:37.962Z",
-  "updatedAt": "2026-12-02T22:15:37.962Z"
+  "updatedAt": "2026-12-02T22:15:37.962Z",
+  "lastVerified": "2026-12-03T00:22:10.324Z",
+  "qualityScore": 52
 }

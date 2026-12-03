@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://wiki.mumble.info/wiki/Main_Page"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-02T22:15:38.016Z",
-  "updatedAt": "2026-12-02T22:15:38.016Z"
+  "updatedAt": "2026-12-02T22:15:38.016Z",
+  "lastVerified": "2026-12-03T00:12:51.317Z",
+  "qualityScore": 52
 }

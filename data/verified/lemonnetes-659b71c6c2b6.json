@@ -1,0 +1,34 @@
+{
+  "id": "lemonnetes-659b71c6c2b6",
+  "canonicalUrl": "https://github.com/lemonade-sdk/lemonnetes",
+  "name": "lemonnetes",
+  "description": "Kubernetes flavored lemonade for refreshingly orchestrated local AI... so fresh, it's still a prototype :construction:",
+  "category": "local-llm",
+  "tags": [
+    "helm-chart",
+    "k3s",
+    "kubernetes",
+    "lemonade",
+    "llm",
+    "llm-inference",
+    "local-ai",
+    "openai-api",
+    "self-hosted"
+  ],
+  "repositoryUrl": "https://github.com/lemonade-sdk/lemonnetes",
+  "licenseSpdx": "Apache-2.0",
+  "licenseEvidenceUrl": "https://github.com/lemonade-sdk/lemonnetes/blob/main/LICENSE",
+  "freeClassification": "open_source",
+  "freeTierLimitations": [],
+  "githubStars": 2,
+  "githubForks": 2,
+  "lastRepositoryUpdate": "2026-12-02T22:07:04Z",
+  "evidenceUrls": [
+    "https://github.com/lemonade-sdk/lemonnetes"
+  ],
+  "status": "verified",
+  "discoveredAt": "2026-12-02T22:15:39.513Z",
+  "updatedAt": "2026-12-02T22:15:39.513Z",
+  "lastVerified": "2026-12-03T00:10:25.220Z",
+  "qualityScore": 78
+}

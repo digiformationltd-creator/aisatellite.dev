@@ -16,8 +16,10 @@
     "https://element.io/",
     "https://element.io"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-02T22:15:38.016Z",
   "updatedAt": "2026-12-02T22:15:40.315Z",
-  "githubStars": 0
+  "githubStars": 0,
+  "lastVerified": "2026-12-03T00:04:48.332Z",
+  "qualityScore": 57
 }

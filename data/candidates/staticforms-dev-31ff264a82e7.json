@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.staticforms.dev/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-02T22:15:37.962Z",
-  "updatedAt": "2026-12-02T22:15:37.962Z"
+  "updatedAt": "2026-12-02T22:15:37.962Z",
+  "lastVerified": "2026-12-03T00:19:29.194Z",
+  "qualityScore": 52
 }

@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://getpantry.cloud/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-02T22:15:37.965Z",
-  "updatedAt": "2026-12-02T22:15:37.965Z"
+  "updatedAt": "2026-12-02T22:15:37.965Z",
+  "lastVerified": "2026-12-03T00:07:01.138Z",
+  "qualityScore": 52
 }

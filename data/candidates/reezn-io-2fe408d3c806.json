@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://reezn.io/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-02T22:15:37.954Z",
-  "updatedAt": "2026-12-02T22:15:37.954Z"
+  "updatedAt": "2026-12-02T22:15:37.954Z",
+  "lastVerified": "2026-12-03T00:16:30.329Z",
+  "qualityScore": 52
 }

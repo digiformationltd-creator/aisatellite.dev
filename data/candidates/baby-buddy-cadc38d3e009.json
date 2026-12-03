@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://github.com/babybuddy/babybuddy"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-02T22:15:38.021Z",
-  "updatedAt": "2026-12-02T22:15:38.021Z"
+  "updatedAt": "2026-12-02T22:15:38.021Z",
+  "lastVerified": "2026-12-03T00:00:49.957Z",
+  "qualityScore": 55
 }

@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://micro-jaymock.now.sh/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-02T22:15:37.966Z",
-  "updatedAt": "2026-12-02T22:15:37.966Z"
+  "updatedAt": "2026-12-02T22:15:37.966Z",
+  "lastVerified": "2026-12-03T00:12:18.478Z",
+  "qualityScore": 52
 }

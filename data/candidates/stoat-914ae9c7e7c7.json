@@ -15,8 +15,10 @@
   "evidenceUrls": [
     "https://stoat.chat/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-02T22:15:38.016Z",
   "updatedAt": "2026-12-02T22:15:40.315Z",
-  "githubStars": 0
+  "githubStars": 0,
+  "lastVerified": "2026-12-03T00:19:33.113Z",
+  "qualityScore": 52
 }

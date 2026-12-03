@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://dawarich.app/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-02T22:15:38.020Z",
-  "updatedAt": "2026-12-02T22:15:38.020Z"
+  "updatedAt": "2026-12-02T22:15:38.020Z",
+  "lastVerified": "2026-12-03T00:03:33.630Z",
+  "qualityScore": 52
 }

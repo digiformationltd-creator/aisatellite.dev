@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://draw.io"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-02T22:15:38.022Z",
-  "updatedAt": "2026-12-02T22:15:38.022Z"
+  "updatedAt": "2026-12-02T22:15:38.022Z",
+  "lastVerified": "2026-12-03T00:04:31.709Z",
+  "qualityScore": 52
 }

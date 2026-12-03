@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://app.semanticdiff.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-02T22:15:37.955Z",
-  "updatedAt": "2026-12-02T22:15:37.955Z"
+  "updatedAt": "2026-12-02T22:15:37.955Z",
+  "lastVerified": "2026-12-03T00:17:48.481Z",
+  "qualityScore": 52
 }

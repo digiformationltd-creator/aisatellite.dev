@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://ipstack.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-02T22:15:37.966Z",
-  "updatedAt": "2026-12-02T22:15:37.966Z"
+  "updatedAt": "2026-12-02T22:15:37.966Z",
+  "lastVerified": "2026-12-03T00:09:14.955Z",
+  "qualityScore": 52
 }

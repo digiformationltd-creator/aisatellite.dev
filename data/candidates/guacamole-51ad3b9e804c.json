@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://guacamole.apache.org"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-02T22:15:38.023Z",
-  "updatedAt": "2026-12-02T22:15:38.023Z"
+  "updatedAt": "2026-12-02T22:15:38.023Z",
+  "lastVerified": "2026-12-03T00:07:49.582Z",
+  "qualityScore": 52
 }

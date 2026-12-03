@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://cirun.io"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-02T22:15:37.955Z",
-  "updatedAt": "2026-12-02T22:15:37.955Z"
+  "updatedAt": "2026-12-02T22:15:37.955Z",
+  "lastVerified": "2026-12-03T00:02:03.723Z",
+  "qualityScore": 52
 }

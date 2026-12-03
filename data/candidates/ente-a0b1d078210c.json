@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://ente.io/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-02T22:15:37.965Z",
-  "updatedAt": "2026-12-02T22:15:37.965Z"
+  "updatedAt": "2026-12-02T22:15:37.965Z",
+  "lastVerified": "2026-12-03T00:05:06.777Z",
+  "qualityScore": 52
 }

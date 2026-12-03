@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://cron-job.org"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-02T22:15:37.968Z",
-  "updatedAt": "2026-12-02T22:15:37.968Z"
+  "updatedAt": "2026-12-02T22:15:37.968Z",
+  "lastVerified": "2026-12-03T00:03:02.871Z",
+  "qualityScore": 52
 }

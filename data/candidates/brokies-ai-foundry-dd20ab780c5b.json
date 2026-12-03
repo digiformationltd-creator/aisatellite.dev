@@ -29,7 +29,9 @@
   "evidenceUrls": [
     "https://github.com/Caplet1989/Brokies-AI-Foundry"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-02T22:15:38.827Z",
-  "updatedAt": "2026-12-02T22:15:38.827Z"
+  "updatedAt": "2026-12-02T22:15:38.827Z",
+  "lastVerified": "2026-12-03T00:01:22.580Z",
+  "qualityScore": 67
 }

@@ -1,0 +1,22 @@
+{
+  "id": "checkmeup-bf5b270812aa",
+  "canonicalUrl": "https://checkmeup.net/",
+  "name": "Checkmeup",
+  "description": "Cron, uptime, SSL, domain, port and DNS monitoring with status pages. Free for 10 monitors with 5-minute checks, no card.",
+  "category": "free-tools",
+  "tags": [
+    "free-tools",
+    "free-for-dev"
+  ],
+  "officialUrl": "https://checkmeup.net",
+  "freeClassification": "unknown",
+  "freeTierLimitations": [],
+  "evidenceUrls": [
+    "https://checkmeup.net"
+  ],
+  "status": "verified",
+  "discoveredAt": "2026-12-02T22:15:37.959Z",
+  "updatedAt": "2026-12-02T22:15:37.959Z",
+  "lastVerified": "2026-12-03T00:01:57.926Z",
+  "qualityScore": 52
+}

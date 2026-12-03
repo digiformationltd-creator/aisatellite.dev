@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://minthcm.org/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-02T22:15:38.019Z",
-  "updatedAt": "2026-12-02T22:15:38.019Z"
+  "updatedAt": "2026-12-02T22:15:38.019Z",
+  "lastVerified": "2026-12-03T00:12:27.095Z",
+  "qualityScore": 52
 }

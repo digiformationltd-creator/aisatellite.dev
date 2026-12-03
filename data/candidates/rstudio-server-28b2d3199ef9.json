@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.rstudio.com/products/rstudio/#Server"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-02T22:15:38.024Z",
-  "updatedAt": "2026-12-02T22:15:38.024Z"
+  "updatedAt": "2026-12-02T22:15:38.024Z",
+  "lastVerified": "2026-12-03T00:17:03.122Z",
+  "qualityScore": 52
 }

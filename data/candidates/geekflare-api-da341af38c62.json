@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://geekflare.com/api/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-02T22:15:37.953Z",
-  "updatedAt": "2026-12-02T22:15:37.953Z"
+  "updatedAt": "2026-12-02T22:15:37.953Z",
+  "lastVerified": "2026-12-03T00:06:45.642Z",
+  "qualityScore": 52
 }

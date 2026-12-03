@@ -28,7 +28,9 @@
   "evidenceUrls": [
     "https://github.com/zzhhub6/awesome-verified-free-ai"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-02T22:15:38.827Z",
-  "updatedAt": "2026-12-02T22:15:38.827Z"
+  "updatedAt": "2026-12-02T22:15:38.827Z",
+  "lastVerified": "2026-12-03T00:00:42.746Z",
+  "qualityScore": 89
 }

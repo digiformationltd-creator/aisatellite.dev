@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.acunote.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-02T22:15:37.964Z",
-  "updatedAt": "2026-12-02T22:15:37.964Z"
+  "updatedAt": "2026-12-02T22:15:37.964Z",
+  "lastVerified": "2026-12-02T23:59:13.797Z",
+  "qualityScore": 52
 }

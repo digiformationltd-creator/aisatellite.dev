@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://git.mills.io/prologic/tube"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-02T22:15:38.020Z",
-  "updatedAt": "2026-12-02T22:15:38.020Z"
+  "updatedAt": "2026-12-02T22:15:38.020Z",
+  "lastVerified": "2026-12-03T00:21:32.328Z",
+  "qualityScore": 52
 }

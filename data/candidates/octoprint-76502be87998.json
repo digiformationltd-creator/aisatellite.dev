@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://octoprint.org/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-02T22:15:38.020Z",
-  "updatedAt": "2026-12-02T22:15:38.020Z"
+  "updatedAt": "2026-12-02T22:15:38.020Z",
+  "lastVerified": "2026-12-03T00:13:30.162Z",
+  "qualityScore": 52
 }

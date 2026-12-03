@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://b3log.org/siyuan/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-02T22:15:38.019Z",
-  "updatedAt": "2026-12-02T22:15:38.019Z"
+  "updatedAt": "2026-12-02T22:15:38.019Z",
+  "lastVerified": "2026-12-03T00:18:31.320Z",
+  "qualityScore": 52
 }

@@ -24,7 +24,9 @@
   "evidenceUrls": [
     "https://github.com/social-ai-tools/social-ai-tools"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-02T22:15:38.828Z",
-  "updatedAt": "2026-12-02T22:15:38.828Z"
+  "updatedAt": "2026-12-02T22:15:38.828Z",
+  "lastVerified": "2026-12-03T00:18:55.320Z",
+  "qualityScore": 75
 }

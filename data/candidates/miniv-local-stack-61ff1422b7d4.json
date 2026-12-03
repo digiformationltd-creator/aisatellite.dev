@@ -26,7 +26,9 @@
   "evidenceUrls": [
     "https://github.com/n30j0su3/miniv-local-stack"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-02T22:15:39.513Z",
-  "updatedAt": "2026-12-02T22:15:39.513Z"
+  "updatedAt": "2026-12-02T22:15:39.513Z",
+  "lastVerified": "2026-12-03T00:12:26.159Z",
+  "qualityScore": 78
 }

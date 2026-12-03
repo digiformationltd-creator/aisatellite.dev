@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.crypteron.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-02T22:15:37.957Z",
-  "updatedAt": "2026-12-02T22:15:37.957Z"
+  "updatedAt": "2026-12-02T22:15:37.957Z",
+  "lastVerified": "2026-12-03T00:03:05.125Z",
+  "qualityScore": 52
 }

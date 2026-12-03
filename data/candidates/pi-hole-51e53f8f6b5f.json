@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://pi-hole.net/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-02T22:15:38.017Z",
-  "updatedAt": "2026-12-02T22:15:38.017Z"
+  "updatedAt": "2026-12-02T22:15:38.017Z",
+  "lastVerified": "2026-12-03T00:14:51.351Z",
+  "qualityScore": 52
 }

@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.karaoke-eternal.com"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-02T22:15:38.020Z",
-  "updatedAt": "2026-12-02T22:15:38.020Z"
+  "updatedAt": "2026-12-02T22:15:38.020Z",
+  "lastVerified": "2026-12-03T00:09:44.038Z",
+  "qualityScore": 52
 }

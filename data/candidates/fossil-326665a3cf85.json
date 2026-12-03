@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.fossil-scm.org/index.html/doc/trunk/www/index.wiki"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-02T22:15:38.024Z",
-  "updatedAt": "2026-12-02T22:15:38.024Z"
+  "updatedAt": "2026-12-02T22:15:38.024Z",
+  "lastVerified": "2026-12-03T00:06:15.028Z",
+  "qualityScore": 52
 }

@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://billdog.io/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-02T22:15:37.968Z",
-  "updatedAt": "2026-12-02T22:15:37.968Z"
+  "updatedAt": "2026-12-02T22:15:37.968Z",
+  "lastVerified": "2026-12-03T00:01:04.416Z",
+  "qualityScore": 52
 }

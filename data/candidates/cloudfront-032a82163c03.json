@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://aws.amazon.com/cloudfront/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-02T22:15:37.950Z",
-  "updatedAt": "2026-12-02T22:15:37.950Z"
+  "updatedAt": "2026-12-02T22:15:37.950Z",
+  "lastVerified": "2026-12-03T00:02:18.760Z",
+  "qualityScore": 52
 }

@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://localxpose.io"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-02T22:15:37.964Z",
-  "updatedAt": "2026-12-02T22:15:37.964Z"
+  "updatedAt": "2026-12-02T22:15:37.964Z",
+  "lastVerified": "2026-12-03T00:11:14.318Z",
+  "qualityScore": 52
 }

@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://jsonpage.com/en/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-02T22:15:37.952Z",
-  "updatedAt": "2026-12-02T22:15:37.952Z"
+  "updatedAt": "2026-12-02T22:15:37.952Z",
+  "lastVerified": "2026-12-03T00:09:35.916Z",
+  "qualityScore": 52
 }

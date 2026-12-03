@@ -15,8 +15,10 @@
     "https://www.moesif.com",
     "https://www.moesif.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-02T22:15:37.968Z",
   "updatedAt": "2026-12-02T22:15:40.315Z",
-  "githubStars": 0
+  "githubStars": 0,
+  "lastVerified": "2026-12-03T00:12:41.354Z",
+  "qualityScore": 57
 }

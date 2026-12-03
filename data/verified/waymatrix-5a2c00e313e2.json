@@ -1,0 +1,22 @@
+{
+  "id": "waymatrix-5a2c00e313e2",
+  "canonicalUrl": "https://www.waymatrix.io/",
+  "name": "WayMatrix",
+  "description": "Provides travel duration and distance matrices, directions and isochrone API for North America. The free plan covers 25,000 elements a month with no card required.",
+  "category": "free-tools",
+  "tags": [
+    "free-tools",
+    "free-for-dev"
+  ],
+  "officialUrl": "https://www.waymatrix.io",
+  "freeClassification": "unknown",
+  "freeTierLimitations": [],
+  "evidenceUrls": [
+    "https://www.waymatrix.io"
+  ],
+  "status": "verified",
+  "discoveredAt": "2026-12-02T22:15:37.966Z",
+  "updatedAt": "2026-12-02T22:15:37.966Z",
+  "lastVerified": "2026-12-03T00:22:35.472Z",
+  "qualityScore": 52
+}

@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://getampt.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-02T22:15:37.963Z",
-  "updatedAt": "2026-12-02T22:15:37.963Z"
+  "updatedAt": "2026-12-02T22:15:37.963Z",
+  "lastVerified": "2026-12-02T23:59:42.829Z",
+  "qualityScore": 52
 }

@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://github.com/seriousm4x/UpSnap"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-02T22:15:38.022Z",
-  "updatedAt": "2026-12-02T22:15:38.022Z"
+  "updatedAt": "2026-12-02T22:15:38.022Z",
+  "lastVerified": "2026-12-03T00:21:51.128Z",
+  "qualityScore": 55
 }

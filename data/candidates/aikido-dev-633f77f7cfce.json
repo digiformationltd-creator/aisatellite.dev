@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.aikido.dev"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-02T22:15:37.957Z",
-  "updatedAt": "2026-12-02T22:15:37.957Z"
+  "updatedAt": "2026-12-02T22:15:37.957Z",
+  "lastVerified": "2026-12-02T23:59:25.814Z",
+  "qualityScore": 52
 }

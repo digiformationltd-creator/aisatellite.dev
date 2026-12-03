@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://lastping.dev"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-02T22:15:37.959Z",
-  "updatedAt": "2026-12-02T22:15:37.959Z"
+  "updatedAt": "2026-12-02T22:15:37.959Z",
+  "lastVerified": "2026-12-03T00:10:12.597Z",
+  "qualityScore": 52
 }

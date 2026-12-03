@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://herotofu.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-02T22:15:37.962Z",
-  "updatedAt": "2026-12-02T22:15:37.962Z"
+  "updatedAt": "2026-12-02T22:15:37.962Z",
+  "lastVerified": "2026-12-03T00:08:03.591Z",
+  "qualityScore": 52
 }

@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://accesserty.com/en/pulse"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-02T22:15:37.959Z",
-  "updatedAt": "2026-12-02T22:15:37.959Z"
+  "updatedAt": "2026-12-02T22:15:37.959Z",
+  "lastVerified": "2026-12-02T23:59:11.105Z",
+  "qualityScore": 52
 }

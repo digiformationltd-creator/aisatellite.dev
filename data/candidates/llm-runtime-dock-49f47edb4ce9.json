@@ -34,7 +34,9 @@
   "evidenceUrls": [
     "https://github.com/BartRuSec/llm-runtime-dock"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-02T22:15:39.513Z",
-  "updatedAt": "2026-12-02T22:15:39.513Z"
+  "updatedAt": "2026-12-02T22:15:39.513Z",
+  "lastVerified": "2026-12-03T00:10:48.527Z",
+  "qualityScore": 89
 }

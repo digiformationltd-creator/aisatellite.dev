@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://formplume.com"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-02T22:15:37.962Z",
-  "updatedAt": "2026-12-02T22:15:37.962Z"
+  "updatedAt": "2026-12-02T22:15:37.962Z",
+  "lastVerified": "2026-12-03T00:06:04.337Z",
+  "qualityScore": 52
 }

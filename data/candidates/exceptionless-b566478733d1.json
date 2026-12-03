@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://exceptionless.com"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-02T22:15:37.960Z",
-  "updatedAt": "2026-12-02T22:15:37.960Z"
+  "updatedAt": "2026-12-02T22:15:37.960Z",
+  "lastVerified": "2026-12-03T00:05:22.546Z",
+  "qualityScore": 52
 }

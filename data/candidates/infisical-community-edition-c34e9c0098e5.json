@@ -15,8 +15,10 @@
   "evidenceUrls": [
     "https://infisical.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-02T22:15:38.021Z",
   "updatedAt": "2026-12-02T22:15:40.316Z",
-  "githubStars": 0
+  "githubStars": 0,
+  "lastVerified": "2026-12-03T00:08:53.617Z",
+  "qualityScore": 52
 }

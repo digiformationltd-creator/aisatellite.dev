@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://images.weserv.nl/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-02T22:15:37.963Z",
-  "updatedAt": "2026-12-02T22:15:37.963Z"
+  "updatedAt": "2026-12-02T22:15:37.963Z",
+  "lastVerified": "2026-12-03T00:22:45.948Z",
+  "qualityScore": 52
 }

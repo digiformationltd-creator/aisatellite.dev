@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://cloud.google.com/firestore"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-02T22:15:37.950Z",
-  "updatedAt": "2026-12-02T22:15:37.950Z"
+  "updatedAt": "2026-12-02T22:15:37.950Z",
+  "lastVerified": "2026-12-03T00:02:15.819Z",
+  "qualityScore": 52
 }

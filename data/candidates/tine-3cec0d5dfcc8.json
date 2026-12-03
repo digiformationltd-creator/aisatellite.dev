@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.tine-groupware.de/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-02T22:15:38.019Z",
-  "updatedAt": "2026-12-02T22:15:38.019Z"
+  "updatedAt": "2026-12-02T22:15:38.019Z",
+  "lastVerified": "2026-12-03T00:21:07.441Z",
+  "qualityScore": 52
 }

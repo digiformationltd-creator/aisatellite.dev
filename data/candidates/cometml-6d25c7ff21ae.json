@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.comet.com/site/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-02T22:15:37.952Z",
-  "updatedAt": "2026-12-02T22:15:37.952Z"
+  "updatedAt": "2026-12-02T22:15:37.952Z",
+  "lastVerified": "2026-12-03T00:02:39.213Z",
+  "qualityScore": 52
 }

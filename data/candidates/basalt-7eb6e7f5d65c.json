@@ -34,7 +34,9 @@
   "evidenceUrls": [
     "https://github.com/goodmai/basalt"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-02T22:15:39.513Z",
-  "updatedAt": "2026-12-02T22:15:39.513Z"
+  "updatedAt": "2026-12-02T22:15:39.513Z",
+  "lastVerified": "2026-12-03T00:00:52.940Z",
+  "qualityScore": 89
 }

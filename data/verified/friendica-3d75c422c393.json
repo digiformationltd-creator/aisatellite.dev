@@ -1,0 +1,22 @@
+{
+  "id": "friendica-3d75c422c393",
+  "canonicalUrl": "https://friendi.ca/",
+  "name": "Friendica",
+  "description": "Social Communication Server. ([Source Code](https://github.com/friendica/friendica)) `AGPL-3.0` `PHP`",
+  "category": "free-tools",
+  "tags": [
+    "free-tools",
+    "awesome-selfhosted"
+  ],
+  "officialUrl": "https://friendi.ca/",
+  "freeClassification": "unknown",
+  "freeTierLimitations": [],
+  "evidenceUrls": [
+    "https://friendi.ca/"
+  ],
+  "status": "verified",
+  "discoveredAt": "2026-12-02T22:15:38.016Z",
+  "updatedAt": "2026-12-02T22:15:38.016Z",
+  "lastVerified": "2026-12-03T00:06:30.290Z",
+  "qualityScore": 52
+}

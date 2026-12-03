@@ -26,7 +26,9 @@
   "evidenceUrls": [
     "https://github.com/lemonade-sdk/lemonnetes"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-02T22:15:39.513Z",
-  "updatedAt": "2026-12-02T22:15:39.513Z"
+  "updatedAt": "2026-12-02T22:15:39.513Z",
+  "lastVerified": "2026-12-03T00:10:25.220Z",
+  "qualityScore": 78
 }

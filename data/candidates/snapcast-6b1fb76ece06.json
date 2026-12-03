@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://github.com/snapcast/snapcast"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-02T22:15:38.020Z",
-  "updatedAt": "2026-12-02T22:15:38.020Z"
+  "updatedAt": "2026-12-02T22:15:38.020Z",
+  "lastVerified": "2026-12-03T00:18:48.275Z",
+  "qualityScore": 55
 }

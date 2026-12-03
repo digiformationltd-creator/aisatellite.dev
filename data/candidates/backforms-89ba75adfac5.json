@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://backforms.com"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-02T22:15:37.962Z",
-  "updatedAt": "2026-12-02T22:15:37.962Z"
+  "updatedAt": "2026-12-02T22:15:37.962Z",
+  "lastVerified": "2026-12-03T00:00:50.918Z",
+  "qualityScore": 52
 }

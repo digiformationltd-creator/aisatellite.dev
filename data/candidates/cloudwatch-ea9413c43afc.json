@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://aws.amazon.com/cloudwatch/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-02T22:15:37.950Z",
-  "updatedAt": "2026-12-02T22:15:37.950Z"
+  "updatedAt": "2026-12-02T22:15:37.950Z",
+  "lastVerified": "2026-12-03T00:02:21.845Z",
+  "qualityScore": 52
 }

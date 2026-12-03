@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://hivepal.app"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-02T22:15:38.017Z",
-  "updatedAt": "2026-12-02T22:15:38.017Z"
+  "updatedAt": "2026-12-02T22:15:38.017Z",
+  "lastVerified": "2026-12-03T00:08:13.014Z",
+  "qualityScore": 52
 }

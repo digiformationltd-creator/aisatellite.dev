@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://dropserver.org"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-02T22:15:38.023Z",
-  "updatedAt": "2026-12-02T22:15:38.023Z"
+  "updatedAt": "2026-12-02T22:15:38.023Z",
+  "lastVerified": "2026-12-03T00:04:32.550Z",
+  "qualityScore": 52
 }

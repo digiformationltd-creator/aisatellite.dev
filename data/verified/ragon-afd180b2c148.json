@@ -2,7 +2,7 @@
   "id": "ragon-afd180b2c148",
   "canonicalUrl": "https://github.com/dreamference/ragon",
   "name": "ragon",
-  "description": "DGX Spark & GB10 software: a private, fully local AI coding agent, chat and desktop app. One-command install, no cloud, no account, no telemetry. For NVIDIA DGX Spark, ASUS Ascent GX10, Dell Pro Max GB10, HP ZGX Nano, Lenovo ThinkStation PGX, MSI EdgeXpert, Acer GN100, Gigabyte AI TOP ATOM.",
+  "description": "Frontier AI on hardware you own. Open-source coding agent that runs fully local on DGX Spark and compatible machines.",
   "category": "local-llm",
   "tags": [
     "ai-agent",
@@ -29,13 +29,13 @@
   "freeTierLimitations": [],
   "githubStars": 41,
   "githubForks": 0,
-  "lastRepositoryUpdate": "2026-12-01T16:23:33Z",
+  "lastRepositoryUpdate": "2026-12-02T21:24:40Z",
   "evidenceUrls": [
     "https://github.com/dreamference/ragon"
   ],
   "status": "verified",
-  "discoveredAt": "2026-12-01T16:52:15.057Z",
-  "updatedAt": "2026-12-01T16:52:15.057Z",
-  "lastVerified": "2026-12-01T19:06:53.515Z",
+  "discoveredAt": "2026-12-02T22:15:39.513Z",
+  "updatedAt": "2026-12-02T22:15:39.513Z",
+  "lastVerified": "2026-12-03T00:16:16.463Z",
   "qualityScore": 80
 }

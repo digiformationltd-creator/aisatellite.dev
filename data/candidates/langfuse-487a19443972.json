@@ -16,8 +16,10 @@
     "https://langfuse.com/",
     "https://langfuse.com"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-02T22:15:38.024Z",
   "updatedAt": "2026-12-02T22:15:40.317Z",
-  "githubStars": 0
+  "githubStars": 0,
+  "lastVerified": "2026-12-03T00:10:10.461Z",
+  "qualityScore": 57
 }
