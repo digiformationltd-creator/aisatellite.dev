@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-asciinema-a0669104baed-guide",
+  "title": "How to Deploy asciinema in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-asciinema-production",
+  "category": "free-tools",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for asciinema.",
+  "targetKeywords": [
+    "asciinema",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://asciinema.org/"
+  ],
+  "priorityScore": 62,
+  "contentGapRationale": "High developer demand for self-hosting asciinema with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2026-12-03T03:30:05.295Z"
+}
