@@ -21,13 +21,11 @@
   "freeTierLimitations": [],
   "githubStars": 27,
   "githubForks": 1,
-  "lastRepositoryUpdate": "2026-12-01T21:58:44Z",
+  "lastRepositoryUpdate": "2026-12-03T03:10:04Z",
   "evidenceUrls": [
     "https://github.com/xinrui-z/free-llm"
   ],
-  "status": "verified",
-  "discoveredAt": "2026-12-02T22:15:38.828Z",
-  "updatedAt": "2026-12-02T22:15:38.828Z",
-  "lastVerified": "2026-12-03T00:06:22.602Z",
-  "qualityScore": 91
+  "status": "discovered",
+  "discoveredAt": "2026-12-04T01:37:23.268Z",
+  "updatedAt": "2026-12-04T01:37:23.268Z"
 }

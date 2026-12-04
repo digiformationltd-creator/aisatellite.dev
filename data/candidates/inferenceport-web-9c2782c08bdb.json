@@ -1,0 +1,30 @@
+{
+  "id": "inferenceport-web-9c2782c08bdb",
+  "canonicalUrl": "https://github.com/sharktide/InferencePort-Web",
+  "name": "InferencePort-Web",
+  "description": "Official website for InferencePort AI: The all in one AI platform",
+  "category": "local-llm",
+  "tags": [
+    "html-css-javascript",
+    "llm-inference",
+    "local",
+    "ollama",
+    "website"
+  ],
+  "repositoryUrl": "https://github.com/sharktide/InferencePort-Web",
+  "officialUrl": "https://inferenceport.ai",
+  "documentationUrl": "https://inferenceport.ai",
+  "licenseSpdx": "Apache-2.0",
+  "licenseEvidenceUrl": "https://github.com/sharktide/InferencePort-Web/blob/main/LICENSE",
+  "freeClassification": "open_source",
+  "freeTierLimitations": [],
+  "githubStars": 1,
+  "githubForks": 4,
+  "lastRepositoryUpdate": "2026-12-03T23:47:01Z",
+  "evidenceUrls": [
+    "https://github.com/sharktide/InferencePort-Web"
+  ],
+  "status": "discovered",
+  "discoveredAt": "2026-12-04T01:37:23.817Z",
+  "updatedAt": "2026-12-04T01:37:23.817Z"
+}

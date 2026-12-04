@@ -2,14 +2,13 @@
   "id": "engine-c3b3d8ed7003",
   "canonicalUrl": "https://github.com/1bit-MONSTER/engine",
   "name": "engine",
-  "description": "One binary to rule them all: model-agnostic local LLM inference for AMD Strix Halo (Ryzen AI MAX+ 395) on Linux. Radeon 8060S iGPU (gfx1151) via HRX + our HIP kernels, XDNA 2 NPU via our NPU runtime, inside Lemonade Server with an OpenAI-compatible API. Qwen3.8, ZAYA1, BitNet b1.58, any GGUF. Apache-2.0.",
+  "description": "One binary to rule them all: local LLMs on AMD Strix Halo (Ryzen AI MAX+ 395). Runs any model on the Radeon 8060S GPU and the XDNA 2 NPU, embedded in Lemonade Server. Boot a USB stick and go. Apache-2.0.",
   "category": "local-llm",
   "tags": [
     "amd",
     "bitnet",
     "gfx1151",
     "gguf",
-    "hip",
     "hrx",
     "lemonade",
     "linux",
@@ -17,6 +16,7 @@
     "llm",
     "llm-inference",
     "local-llm",
+    "loom",
     "npu",
     "openai-api",
     "quantization",
@@ -33,15 +33,13 @@
   "licenseEvidenceUrl": "https://github.com/1bit-MONSTER/engine/blob/main/LICENSE",
   "freeClassification": "open_source",
   "freeTierLimitations": [],
-  "githubStars": 10,
+  "githubStars": 11,
   "githubForks": 2,
-  "lastRepositoryUpdate": "2026-11-29T08:02:24Z",
+  "lastRepositoryUpdate": "2026-12-03T23:25:37Z",
   "evidenceUrls": [
     "https://github.com/1bit-MONSTER/engine"
   ],
-  "status": "verified",
-  "discoveredAt": "2026-11-29T08:09:11.980Z",
-  "updatedAt": "2026-11-29T08:09:11.980Z",
-  "lastVerified": "2026-12-03T00:05:04.616Z",
-  "qualityScore": 89
+  "status": "discovered",
+  "discoveredAt": "2026-12-04T01:37:23.817Z",
+  "updatedAt": "2026-12-04T01:37:23.817Z"
 }

@@ -1,0 +1,20 @@
+{
+  "id": "apache-superset-380c4e3543f1",
+  "canonicalUrl": "https://superset.apache.org/",
+  "name": "Apache Superset",
+  "description": "Modern data exploration platform for visualization and business intelligence. ([Source Code](https://github.com/apache/superset)) `Apache-2.0` `Python/K8S/Docker`",
+  "category": "free-tools",
+  "tags": [
+    "free-tools",
+    "awesome-selfhosted"
+  ],
+  "officialUrl": "https://superset.apache.org/",
+  "freeClassification": "unknown",
+  "freeTierLimitations": [],
+  "evidenceUrls": [
+    "https://superset.apache.org/"
+  ],
+  "status": "discovered",
+  "discoveredAt": "2026-12-04T01:37:22.560Z",
+  "updatedAt": "2026-12-04T01:37:22.560Z"
+}

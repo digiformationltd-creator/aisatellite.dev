@@ -14,8 +14,7 @@
   "evidenceUrls": [
     "https://modx.com/"
   ],
-  "status": "rejected",
-  "discoveredAt": "2026-12-02T22:15:38.017Z",
-  "updatedAt": "2026-12-02T22:15:38.017Z",
-  "rejectionReason": "Canonical link unreachable; No license information provided. Public availability does not imply open source.; Ineligible classification: unknown"
+  "status": "discovered",
+  "discoveredAt": "2026-12-04T01:37:22.562Z",
+  "updatedAt": "2026-12-04T01:37:22.562Z"
 }

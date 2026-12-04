@@ -33,13 +33,11 @@
   "freeTierLimitations": [],
   "githubStars": 1,
   "githubForks": 0,
-  "lastRepositoryUpdate": "2026-11-29T07:40:16Z",
+  "lastRepositoryUpdate": "2026-12-03T21:49:51Z",
   "evidenceUrls": [
     "https://github.com/jwmoss/owl"
   ],
-  "status": "verified",
-  "discoveredAt": "2026-11-29T08:09:11.980Z",
-  "updatedAt": "2026-11-29T08:09:11.980Z",
-  "lastVerified": "2026-12-03T00:14:25.325Z",
-  "qualityScore": 78
+  "status": "discovered",
+  "discoveredAt": "2026-12-04T01:37:23.817Z",
+  "updatedAt": "2026-12-04T01:37:23.817Z"
 }

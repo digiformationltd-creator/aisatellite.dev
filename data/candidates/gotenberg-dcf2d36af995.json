@@ -14,9 +14,7 @@
   "evidenceUrls": [
     "https://gotenberg.dev"
   ],
-  "status": "verified",
-  "discoveredAt": "2026-12-02T22:15:38.017Z",
-  "updatedAt": "2026-12-02T22:15:38.017Z",
-  "lastVerified": "2026-12-03T00:07:37.284Z",
-  "qualityScore": 52
+  "status": "discovered",
+  "discoveredAt": "2026-12-04T01:37:22.562Z",
+  "updatedAt": "2026-12-04T01:37:22.562Z"
 }
