@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-inferenceport-web-9c2782c08bdb-guide",
+  "title": "How to Deploy InferencePort-Web in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-inferenceport-web-production",
+  "category": "local-llm",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for InferencePort-Web.",
+  "targetKeywords": [
+    "InferencePort-Web",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://github.com/sharktide/InferencePort-Web"
+  ],
+  "priorityScore": 95,
+  "contentGapRationale": "High developer demand for self-hosting InferencePort-Web with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2026-12-04T05:00:33.171Z"
+}

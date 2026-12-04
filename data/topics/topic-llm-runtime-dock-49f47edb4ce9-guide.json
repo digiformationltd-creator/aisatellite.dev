@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-llm-runtime-dock-49f47edb4ce9-guide",
+  "title": "How to Deploy llm-runtime-dock in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-llm-runtime-dock-production",
+  "category": "local-llm",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for llm-runtime-dock.",
+  "targetKeywords": [
+    "llm-runtime-dock",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://github.com/BartRuSec/llm-runtime-dock"
+  ],
+  "priorityScore": 95,
+  "contentGapRationale": "High developer demand for self-hosting llm-runtime-dock with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2026-12-04T05:00:33.171Z"
+}

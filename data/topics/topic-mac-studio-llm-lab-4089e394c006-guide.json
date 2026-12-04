@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-mac-studio-llm-lab-4089e394c006-guide",
+  "title": "How to Deploy mac-studio-llm-lab in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-mac-studio-llm-lab-production",
+  "category": "local-llm",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for mac-studio-llm-lab.",
+  "targetKeywords": [
+    "mac-studio-llm-lab",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://github.com/madisonicus/mac-studio-llm-lab"
+  ],
+  "priorityScore": 88,
+  "contentGapRationale": "High developer demand for self-hosting mac-studio-llm-lab with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2026-12-04T05:00:33.171Z"
+}

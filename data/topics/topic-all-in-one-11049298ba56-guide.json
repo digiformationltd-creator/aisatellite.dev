@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-all-in-one-11049298ba56-guide",
+  "title": "How to Deploy all-in-one in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-all-in-one-production",
+  "category": "ai-coding",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for all-in-one.",
+  "targetKeywords": [
+    "all-in-one",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://github.com/all-in-one-vault/all-in-one"
+  ],
+  "priorityScore": 74,
+  "contentGapRationale": "High developer demand for self-hosting all-in-one with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2026-12-04T05:00:33.168Z"
+}

@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-eca-intellij-323d135112f0-guide",
+  "title": "How to Deploy eca-intellij in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-eca-intellij-production",
+  "category": "ai-coding",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for eca-intellij.",
+  "targetKeywords": [
+    "eca-intellij",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://github.com/editor-code-assistant/eca-intellij"
+  ],
+  "priorityScore": 95,
+  "contentGapRationale": "High developer demand for self-hosting eca-intellij with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2026-12-04T05:00:33.170Z"
+}
