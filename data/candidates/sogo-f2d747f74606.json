@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.sogo.nu/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-04T01:37:22.564Z",
-  "updatedAt": "2026-12-04T01:37:22.564Z"
+  "updatedAt": "2026-12-04T01:37:22.564Z",
+  "lastVerified": "2026-12-04T03:15:31.257Z",
+  "qualityScore": 52
 }

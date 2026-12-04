@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://useplunk.com"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-04T01:37:21.962Z",
-  "updatedAt": "2026-12-04T01:37:21.962Z"
+  "updatedAt": "2026-12-04T01:37:21.962Z",
+  "lastVerified": "2026-12-04T03:11:44.466Z",
+  "qualityScore": 47
 }

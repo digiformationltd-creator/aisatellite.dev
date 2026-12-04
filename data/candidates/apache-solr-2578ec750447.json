@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://lucene.apache.org/solr/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-04T01:37:22.567Z",
-  "updatedAt": "2026-12-04T01:37:22.567Z"
+  "updatedAt": "2026-12-04T01:37:22.567Z",
+  "lastVerified": "2026-12-04T02:56:35.846Z",
+  "qualityScore": 52
 }

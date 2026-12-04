@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://adventurelog.app"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-04T01:37:22.564Z",
-  "updatedAt": "2026-12-04T01:37:22.564Z"
+  "updatedAt": "2026-12-04T01:37:22.564Z",
+  "lastVerified": "2026-12-04T02:56:01.239Z",
+  "qualityScore": 52
 }

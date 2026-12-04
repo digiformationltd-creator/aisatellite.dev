@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://frappe.io/hr"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-04T01:37:22.564Z",
-  "updatedAt": "2026-12-04T01:37:22.564Z"
+  "updatedAt": "2026-12-04T01:37:22.564Z",
+  "lastVerified": "2026-12-04T03:02:51.186Z",
+  "qualityScore": 52
 }

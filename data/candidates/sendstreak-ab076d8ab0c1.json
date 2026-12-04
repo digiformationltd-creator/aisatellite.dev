@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.sendstreak.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-04T01:37:21.962Z",
-  "updatedAt": "2026-12-04T01:37:21.962Z"
+  "updatedAt": "2026-12-04T01:37:21.962Z",
+  "lastVerified": "2026-12-04T03:14:20.656Z",
+  "qualityScore": 52
 }

@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://chanty.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-04T01:37:21.956Z",
-  "updatedAt": "2026-12-04T01:37:21.956Z"
+  "updatedAt": "2026-12-04T01:37:21.956Z",
+  "lastVerified": "2026-12-04T02:58:18.592Z",
+  "qualityScore": 52
 }

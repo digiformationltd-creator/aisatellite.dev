@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://ocr.space/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-04T01:37:21.955Z",
-  "updatedAt": "2026-12-04T01:37:21.955Z"
+  "updatedAt": "2026-12-04T01:37:21.955Z",
+  "lastVerified": "2026-12-04T03:09:55.177Z",
+  "qualityScore": 52
 }

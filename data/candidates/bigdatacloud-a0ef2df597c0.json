@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.bigdatacloud.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-04T01:37:21.955Z",
-  "updatedAt": "2026-12-04T01:37:21.955Z"
+  "updatedAt": "2026-12-04T01:37:21.955Z",
+  "lastVerified": "2026-12-04T02:57:29.200Z",
+  "qualityScore": 52
 }

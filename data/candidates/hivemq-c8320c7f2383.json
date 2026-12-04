@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.hivemq.com/mqtt-cloud-broker/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-04T01:37:21.960Z",
-  "updatedAt": "2026-12-04T01:37:21.960Z"
+  "updatedAt": "2026-12-04T01:37:21.960Z",
+  "lastVerified": "2026-12-04T03:04:48.651Z",
+  "qualityScore": 52
 }

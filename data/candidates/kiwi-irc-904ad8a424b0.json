@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://kiwiirc.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-04T01:37:22.562Z",
-  "updatedAt": "2026-12-04T01:37:22.562Z"
+  "updatedAt": "2026-12-04T01:37:22.562Z",
+  "lastVerified": "2026-12-04T03:06:36.264Z",
+  "qualityScore": 52
 }

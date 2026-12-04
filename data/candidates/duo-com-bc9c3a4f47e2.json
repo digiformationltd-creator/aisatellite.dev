@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://duo.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-04T01:37:21.958Z",
-  "updatedAt": "2026-12-04T01:37:21.958Z"
+  "updatedAt": "2026-12-04T01:37:21.958Z",
+  "lastVerified": "2026-12-04T03:01:05.018Z",
+  "qualityScore": 52
 }

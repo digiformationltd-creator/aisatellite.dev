@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "http://thumbor.org/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-04T01:37:22.566Z",
-  "updatedAt": "2026-12-04T01:37:22.566Z"
+  "updatedAt": "2026-12-04T01:37:22.566Z",
+  "lastVerified": "2026-12-04T03:17:25.534Z",
+  "qualityScore": 52
 }

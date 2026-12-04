@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://lingohub.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-04T01:37:21.960Z",
-  "updatedAt": "2026-12-04T01:37:21.960Z"
+  "updatedAt": "2026-12-04T01:37:21.960Z",
+  "lastVerified": "2026-12-04T03:07:16.896Z",
+  "qualityScore": 52
 }

@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.admidio.org/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-04T01:37:22.564Z",
-  "updatedAt": "2026-12-04T01:37:22.564Z"
+  "updatedAt": "2026-12-04T01:37:22.564Z",
+  "lastVerified": "2026-12-04T02:55:59.638Z",
+  "qualityScore": 52
 }

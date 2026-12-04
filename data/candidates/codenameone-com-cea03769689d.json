@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.codenameone.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-04T01:37:21.963Z",
-  "updatedAt": "2026-12-04T01:37:21.963Z"
+  "updatedAt": "2026-12-04T01:37:21.963Z",
+  "lastVerified": "2026-12-04T02:58:57.010Z",
+  "qualityScore": 52
 }

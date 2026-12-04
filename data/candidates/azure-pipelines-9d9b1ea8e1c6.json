@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://azure.microsoft.com/services/devops/pipelines/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-04T01:37:21.954Z",
-  "updatedAt": "2026-12-04T01:37:21.954Z"
+  "updatedAt": "2026-12-04T01:37:21.954Z",
+  "lastVerified": "2026-12-04T02:57:13.691Z",
+  "qualityScore": 52
 }

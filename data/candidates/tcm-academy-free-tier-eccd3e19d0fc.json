@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://tcm-sec.com/academy/tcm-academy-free-tier/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-04T01:37:21.961Z",
-  "updatedAt": "2026-12-04T01:37:21.961Z"
+  "updatedAt": "2026-12-04T01:37:21.961Z",
+  "lastVerified": "2026-12-04T03:16:58.746Z",
+  "qualityScore": 52
 }

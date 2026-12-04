@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://will-be-done.app/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-04T01:37:22.567Z",
-  "updatedAt": "2026-12-04T01:37:22.567Z"
+  "updatedAt": "2026-12-04T01:37:22.567Z",
+  "lastVerified": "2026-12-04T03:19:31.111Z",
+  "qualityScore": 52
 }

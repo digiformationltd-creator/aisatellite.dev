@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://argos-ci.com"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-04T01:37:21.957Z",
-  "updatedAt": "2026-12-04T01:37:21.957Z"
+  "updatedAt": "2026-12-04T01:37:21.957Z",
+  "lastVerified": "2026-12-04T02:56:48.346Z",
+  "qualityScore": 52
 }

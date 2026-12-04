@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://activitywatch.net"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-04T01:37:22.568Z",
-  "updatedAt": "2026-12-04T01:37:22.568Z"
+  "updatedAt": "2026-12-04T01:37:22.568Z",
+  "lastVerified": "2026-12-04T02:55:57.124Z",
+  "qualityScore": 52
 }

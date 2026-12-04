@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://repeato.app/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-04T01:37:21.957Z",
-  "updatedAt": "2026-12-04T01:37:21.957Z"
+  "updatedAt": "2026-12-04T01:37:21.957Z",
+  "lastVerified": "2026-12-04T03:13:05.319Z",
+  "qualityScore": 52
 }

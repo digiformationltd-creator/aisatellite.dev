@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://excalidraw.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-04T01:37:21.965Z",
-  "updatedAt": "2026-12-04T01:37:21.965Z"
+  "updatedAt": "2026-12-04T01:37:21.965Z",
+  "lastVerified": "2026-12-04T03:01:52.098Z",
+  "qualityScore": 52
 }

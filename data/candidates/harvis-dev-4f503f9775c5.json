@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://harvis.dev"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-04T01:37:21.963Z",
-  "updatedAt": "2026-12-04T01:37:21.963Z"
+  "updatedAt": "2026-12-04T01:37:21.963Z",
+  "lastVerified": "2026-12-04T03:04:29.477Z",
+  "qualityScore": 52
 }

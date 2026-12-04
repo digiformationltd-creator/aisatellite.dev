@@ -14,7 +14,8 @@
   "evidenceUrls": [
     "https://www.cis.upenn.edu/~bcpierce/unison/"
   ],
-  "status": "discovered",
+  "status": "rejected",
   "discoveredAt": "2026-12-04T01:37:22.563Z",
-  "updatedAt": "2026-12-04T01:37:22.563Z"
+  "updatedAt": "2026-12-04T01:37:22.563Z",
+  "rejectionReason": "Canonical link unreachable; No license information provided. Public availability does not imply open source.; Ineligible classification: unknown"
 }

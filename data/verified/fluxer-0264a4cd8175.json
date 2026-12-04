@@ -1,0 +1,22 @@
+{
+  "id": "fluxer-0264a4cd8175",
+  "canonicalUrl": "https://fluxer.com/",
+  "name": "Fluxer",
+  "description": "Instant messaging and VoIP platform built for friends, groups, and communities (alternative to Discord). ([Demo](https://fluxer.com), [Source Code](https://github.com/fluxerapp/fluxer), [Clients](https://github.com/awesome-fluxer/awesome-fluxer)) `AGPL-3.0` `Docker`",
+  "category": "free-tools",
+  "tags": [
+    "free-tools",
+    "awesome-selfhosted"
+  ],
+  "officialUrl": "https://fluxer.com",
+  "freeClassification": "unknown",
+  "freeTierLimitations": [],
+  "evidenceUrls": [
+    "https://fluxer.com"
+  ],
+  "status": "verified",
+  "discoveredAt": "2026-12-04T01:37:22.561Z",
+  "updatedAt": "2026-12-04T01:37:22.561Z",
+  "lastVerified": "2026-12-04T03:02:26.640Z",
+  "qualityScore": 52
+}

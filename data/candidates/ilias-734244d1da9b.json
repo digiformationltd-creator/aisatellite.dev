@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.ilias.de"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-04T01:37:22.564Z",
-  "updatedAt": "2026-12-04T01:37:22.564Z"
+  "updatedAt": "2026-12-04T01:37:22.564Z",
+  "lastVerified": "2026-12-04T03:05:19.636Z",
+  "qualityScore": 52
 }

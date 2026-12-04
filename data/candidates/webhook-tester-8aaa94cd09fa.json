@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://github.com/tarampampam/webhook-tester"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-04T01:37:22.567Z",
-  "updatedAt": "2026-12-04T01:37:22.567Z"
+  "updatedAt": "2026-12-04T01:37:22.567Z",
+  "lastVerified": "2026-12-04T03:19:10.078Z",
+  "qualityScore": 55
 }

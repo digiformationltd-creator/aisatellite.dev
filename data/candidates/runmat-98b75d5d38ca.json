@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://runmat.com/sandbox"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-04T01:37:21.966Z",
-  "updatedAt": "2026-12-04T01:37:21.966Z"
+  "updatedAt": "2026-12-04T01:37:21.966Z",
+  "lastVerified": "2026-12-04T03:13:33.104Z",
+  "qualityScore": 52
 }

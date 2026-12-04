@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://pofile.net/free-po-editor"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-04T01:37:21.960Z",
-  "updatedAt": "2026-12-04T01:37:21.960Z"
+  "updatedAt": "2026-12-04T01:37:21.960Z",
+  "lastVerified": "2026-12-04T03:02:54.162Z",
+  "qualityScore": 47
 }

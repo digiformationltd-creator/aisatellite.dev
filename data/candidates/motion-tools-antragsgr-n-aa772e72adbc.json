@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://motion.tools/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-04T01:37:22.562Z",
-  "updatedAt": "2026-12-04T01:37:22.562Z"
+  "updatedAt": "2026-12-04T01:37:22.562Z",
+  "lastVerified": "2026-12-04T03:09:14.442Z",
+  "qualityScore": 52
 }

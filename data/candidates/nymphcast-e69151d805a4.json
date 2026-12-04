@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "http://nyanko.ws/nymphcast.php"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-04T01:37:22.565Z",
-  "updatedAt": "2026-12-04T01:37:22.565Z"
+  "updatedAt": "2026-12-04T01:37:22.565Z",
+  "lastVerified": "2026-12-04T03:09:54.968Z",
+  "qualityScore": 52
 }

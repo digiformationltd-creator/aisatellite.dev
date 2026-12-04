@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://business.adobe.com/products/magento/magento-commerce.html"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-04T01:37:22.563Z",
-  "updatedAt": "2026-12-04T01:37:22.563Z"
+  "updatedAt": "2026-12-04T01:37:22.563Z",
+  "lastVerified": "2026-12-04T03:08:07.110Z",
+  "qualityScore": 52
 }

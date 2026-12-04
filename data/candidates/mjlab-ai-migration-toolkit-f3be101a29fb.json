@@ -32,7 +32,9 @@
   "evidenceUrls": [
     "https://github.com/chaitanya-aws/mjlab-ai-migration-toolkit"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-04T01:37:24.348Z",
-  "updatedAt": "2026-12-04T01:37:24.348Z"
+  "updatedAt": "2026-12-04T01:37:24.348Z",
+  "lastVerified": "2026-12-04T03:09:02.919Z",
+  "qualityScore": 64
 }

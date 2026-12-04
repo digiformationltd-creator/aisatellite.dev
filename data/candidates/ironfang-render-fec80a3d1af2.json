@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://ironfang.com/render"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-04T01:37:21.966Z",
-  "updatedAt": "2026-12-04T01:37:21.966Z"
+  "updatedAt": "2026-12-04T01:37:21.966Z",
+  "lastVerified": "2026-12-04T03:06:00.197Z",
+  "qualityScore": 52
 }

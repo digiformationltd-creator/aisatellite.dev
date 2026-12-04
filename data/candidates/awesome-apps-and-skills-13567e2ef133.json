@@ -35,7 +35,9 @@
   "evidenceUrls": [
     "https://github.com/nishkohli96/awesome-apps-and-skills"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-04T01:37:23.268Z",
-  "updatedAt": "2026-12-04T01:37:23.268Z"
+  "updatedAt": "2026-12-04T01:37:23.268Z",
+  "lastVerified": "2026-12-04T02:57:05.041Z",
+  "qualityScore": 75
 }

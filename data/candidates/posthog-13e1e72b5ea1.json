@@ -15,8 +15,10 @@
   "evidenceUrls": [
     "https://posthog.com"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-04T01:37:22.561Z",
   "updatedAt": "2026-12-04T01:37:24.350Z",
-  "githubStars": 0
+  "githubStars": 0,
+  "lastVerified": "2026-12-04T03:11:56.452Z",
+  "qualityScore": 52
 }

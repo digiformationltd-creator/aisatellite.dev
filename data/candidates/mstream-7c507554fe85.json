@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://mstream.io/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-04T01:37:22.564Z",
-  "updatedAt": "2026-12-04T01:37:22.564Z"
+  "updatedAt": "2026-12-04T01:37:22.564Z",
+  "lastVerified": "2026-12-04T03:09:17.984Z",
+  "qualityScore": 52
 }

@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://qoddi.com"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-04T01:37:21.963Z",
-  "updatedAt": "2026-12-04T01:37:21.963Z"
+  "updatedAt": "2026-12-04T01:37:21.963Z",
+  "lastVerified": "2026-12-04T03:12:31.876Z",
+  "qualityScore": 52
 }

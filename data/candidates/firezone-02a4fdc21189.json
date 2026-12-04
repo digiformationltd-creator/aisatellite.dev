@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.firezone.dev/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-04T01:37:22.566Z",
-  "updatedAt": "2026-12-04T01:37:22.566Z"
+  "updatedAt": "2026-12-04T01:37:22.566Z",
+  "lastVerified": "2026-12-04T03:02:11.872Z",
+  "qualityScore": 52
 }

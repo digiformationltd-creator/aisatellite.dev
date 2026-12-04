@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://befonts.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-04T01:37:21.962Z",
-  "updatedAt": "2026-12-04T01:37:21.962Z"
+  "updatedAt": "2026-12-04T01:37:21.962Z",
+  "lastVerified": "2026-12-04T02:57:22.681Z",
+  "qualityScore": 52
 }

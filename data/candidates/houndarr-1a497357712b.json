@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://av1155.github.io/houndarr/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-04T01:37:22.564Z",
-  "updatedAt": "2026-12-04T01:37:22.564Z"
+  "updatedAt": "2026-12-04T01:37:22.564Z",
+  "lastVerified": "2026-12-04T03:04:57.318Z",
+  "qualityScore": 52
 }

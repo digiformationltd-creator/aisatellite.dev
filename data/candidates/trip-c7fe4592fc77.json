@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://itskovacs-trip.netlify.app/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-04T01:37:22.564Z",
-  "updatedAt": "2026-12-04T01:37:22.564Z"
+  "updatedAt": "2026-12-04T01:37:22.564Z",
+  "lastVerified": "2026-12-04T03:17:55.492Z",
+  "qualityScore": 52
 }

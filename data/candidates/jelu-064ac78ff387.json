@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://bayang.github.io/jelu-web"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-04T01:37:22.565Z",
-  "updatedAt": "2026-12-04T01:37:22.565Z"
+  "updatedAt": "2026-12-04T01:37:22.565Z",
+  "lastVerified": "2026-12-04T03:06:08.724Z",
+  "qualityScore": 52
 }

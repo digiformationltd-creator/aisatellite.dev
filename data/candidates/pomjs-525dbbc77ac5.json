@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://password.oppetmoln.se/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-04T01:37:22.565Z",
-  "updatedAt": "2026-12-04T01:37:22.565Z"
+  "updatedAt": "2026-12-04T01:37:22.565Z",
+  "lastVerified": "2026-12-04T03:11:53.435Z",
+  "qualityScore": 52
 }

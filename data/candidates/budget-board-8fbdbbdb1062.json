@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://budgetboard.net/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-04T01:37:22.565Z",
-  "updatedAt": "2026-12-04T01:37:22.565Z"
+  "updatedAt": "2026-12-04T01:37:22.565Z",
+  "lastVerified": "2026-12-04T02:57:49.540Z",
+  "qualityScore": 52
 }

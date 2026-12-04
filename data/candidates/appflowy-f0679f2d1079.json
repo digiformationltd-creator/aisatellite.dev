@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://appflowy.io/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-04T01:37:22.567Z",
-  "updatedAt": "2026-12-04T01:37:22.567Z"
+  "updatedAt": "2026-12-04T01:37:22.567Z",
+  "lastVerified": "2026-12-04T02:56:42.275Z",
+  "qualityScore": 52
 }

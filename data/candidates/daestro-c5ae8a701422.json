@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://daestro.com"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-04T01:37:21.963Z",
-  "updatedAt": "2026-12-04T01:37:21.963Z"
+  "updatedAt": "2026-12-04T01:37:21.963Z",
+  "lastVerified": "2026-12-04T02:59:45.182Z",
+  "qualityScore": 52
 }

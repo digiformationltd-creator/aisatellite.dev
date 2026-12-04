@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://pagecrawl.io/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-04T01:37:21.961Z",
-  "updatedAt": "2026-12-04T01:37:21.961Z"
+  "updatedAt": "2026-12-04T01:37:21.961Z",
+  "lastVerified": "2026-12-04T03:11:01.503Z",
+  "qualityScore": 52
 }

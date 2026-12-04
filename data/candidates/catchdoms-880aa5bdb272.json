@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://catchdoms.com"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-04T01:37:21.955Z",
-  "updatedAt": "2026-12-04T01:37:21.955Z"
+  "updatedAt": "2026-12-04T01:37:21.955Z",
+  "lastVerified": "2026-12-04T02:58:09.115Z",
+  "qualityScore": 52
 }

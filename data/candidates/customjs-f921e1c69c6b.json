@@ -14,10 +14,10 @@
   "evidenceUrls": [
     "https://www.customjs.io"
   ],
-  "status": "rejected",
+  "status": "verified",
   "discoveredAt": "2026-11-15T07:22:53.754Z",
   "updatedAt": "2026-11-15T07:22:53.754Z",
-  "lastVerified": "2026-12-01T18:53:07.576Z",
+  "lastVerified": "2026-12-04T02:59:41.474Z",
   "qualityScore": 52,
   "rejectionReason": "Canonical link unreachable; No license information provided. Public availability does not imply open source.; Ineligible classification: unknown"
 }

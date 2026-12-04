@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://openspeedtest.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-04T01:37:22.565Z",
-  "updatedAt": "2026-12-04T01:37:22.565Z"
+  "updatedAt": "2026-12-04T01:37:22.565Z",
+  "lastVerified": "2026-12-04T03:15:38.919Z",
+  "qualityScore": 52
 }

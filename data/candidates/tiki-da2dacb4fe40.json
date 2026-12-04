@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://tiki.org/HomePage"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-04T01:37:22.568Z",
-  "updatedAt": "2026-12-04T01:37:22.568Z"
+  "updatedAt": "2026-12-04T01:37:22.568Z",
+  "lastVerified": "2026-12-04T03:17:28.530Z",
+  "qualityScore": 52
 }

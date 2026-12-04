@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://events.indieweb.org"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-04T01:37:22.566Z",
-  "updatedAt": "2026-12-04T01:37:22.566Z"
+  "updatedAt": "2026-12-04T01:37:22.566Z",
+  "lastVerified": "2026-12-04T03:08:37.146Z",
+  "qualityScore": 52
 }

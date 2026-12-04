@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://pushword.piedweb.com"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-04T01:37:22.562Z",
-  "updatedAt": "2026-12-04T01:37:22.562Z"
+  "updatedAt": "2026-12-04T01:37:22.562Z",
+  "lastVerified": "2026-12-04T03:12:27.779Z",
+  "qualityScore": 52
 }

@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.jdoodle.com"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-04T01:37:21.965Z",
-  "updatedAt": "2026-12-04T01:37:21.965Z"
+  "updatedAt": "2026-12-04T01:37:21.965Z",
+  "lastVerified": "2026-12-04T03:06:08.231Z",
+  "qualityScore": 52
 }

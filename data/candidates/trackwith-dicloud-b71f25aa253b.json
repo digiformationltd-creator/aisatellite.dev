@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://dicloud.net/trackwith-privacy-focused-analytics/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-04T01:37:21.966Z",
-  "updatedAt": "2026-12-04T01:37:21.966Z"
+  "updatedAt": "2026-12-04T01:37:21.966Z",
+  "lastVerified": "2026-12-04T03:17:47.159Z",
+  "qualityScore": 52
 }

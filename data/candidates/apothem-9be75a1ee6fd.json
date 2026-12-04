@@ -36,7 +36,9 @@
   "evidenceUrls": [
     "https://github.com/Ahmed-G-Gad/apothem"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-04T01:37:24.348Z",
-  "updatedAt": "2026-12-04T01:37:24.348Z"
+  "updatedAt": "2026-12-04T01:37:24.348Z",
+  "lastVerified": "2026-12-04T02:56:38.229Z",
+  "qualityScore": 89
 }

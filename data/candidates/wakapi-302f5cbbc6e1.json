@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://wakapi.dev/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-04T01:37:22.568Z",
-  "updatedAt": "2026-12-04T01:37:22.568Z"
+  "updatedAt": "2026-12-04T01:37:22.568Z",
+  "lastVerified": "2026-12-04T03:18:59.342Z",
+  "qualityScore": 52
 }

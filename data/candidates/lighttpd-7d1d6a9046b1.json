@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.lighttpd.net/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-04T01:37:22.568Z",
-  "updatedAt": "2026-12-04T01:37:22.568Z"
+  "updatedAt": "2026-12-04T01:37:22.568Z",
+  "lastVerified": "2026-12-04T03:07:11.427Z",
+  "qualityScore": 52
 }

@@ -14,7 +14,8 @@
   "evidenceUrls": [
     "https://canva.com"
   ],
-  "status": "discovered",
+  "status": "rejected",
   "discoveredAt": "2026-12-04T01:37:21.965Z",
-  "updatedAt": "2026-12-04T01:37:21.965Z"
+  "updatedAt": "2026-12-04T01:37:21.965Z",
+  "rejectionReason": "Canonical link unreachable; No license information provided. Public availability does not imply open source.; Ineligible classification: unknown"
 }

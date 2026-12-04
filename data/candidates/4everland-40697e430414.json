@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.4everland.org/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-04T01:37:21.964Z",
-  "updatedAt": "2026-12-04T01:37:21.964Z"
+  "updatedAt": "2026-12-04T01:37:21.964Z",
+  "lastVerified": "2026-12-04T02:55:44.668Z",
+  "qualityScore": 52
 }

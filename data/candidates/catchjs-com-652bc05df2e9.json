@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://catchjs.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-04T01:37:21.961Z",
-  "updatedAt": "2026-12-04T01:37:21.961Z"
+  "updatedAt": "2026-12-04T01:37:21.961Z",
+  "lastVerified": "2026-12-04T02:58:09.469Z",
+  "qualityScore": 52
 }
