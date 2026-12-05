@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://ip.city"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-05T08:38:10.938Z",
-  "updatedAt": "2026-12-05T08:38:10.938Z"
+  "updatedAt": "2026-12-05T08:38:10.938Z",
+  "lastVerified": "2026-12-05T10:30:34.394Z",
+  "qualityScore": 52
 }

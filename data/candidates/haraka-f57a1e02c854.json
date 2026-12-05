@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://haraka.github.io/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-05T08:38:11.251Z",
-  "updatedAt": "2026-12-05T08:38:11.251Z"
+  "updatedAt": "2026-12-05T08:38:11.251Z",
+  "lastVerified": "2026-12-05T10:29:08.535Z",
+  "qualityScore": 52
 }

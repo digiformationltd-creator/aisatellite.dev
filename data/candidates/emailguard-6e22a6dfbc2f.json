@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://emailguard.lazrek.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-05T08:38:10.945Z",
-  "updatedAt": "2026-12-05T08:38:10.945Z"
+  "updatedAt": "2026-12-05T08:38:10.945Z",
+  "lastVerified": "2026-12-05T10:25:51.649Z",
+  "qualityScore": 52
 }

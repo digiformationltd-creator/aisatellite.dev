@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://zoho.com/vault"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-05T08:38:10.937Z",
-  "updatedAt": "2026-12-05T08:38:10.937Z"
+  "updatedAt": "2026-12-05T08:38:10.937Z",
+  "lastVerified": "2026-12-05T10:42:47.657Z",
+  "qualityScore": 52
 }

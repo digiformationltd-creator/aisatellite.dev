@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://github.com/cmintey/wishlist"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-05T08:38:11.255Z",
-  "updatedAt": "2026-12-05T08:38:11.255Z"
+  "updatedAt": "2026-12-05T08:38:11.255Z",
+  "lastVerified": "2026-12-05T10:43:43.805Z",
+  "qualityScore": 55
 }

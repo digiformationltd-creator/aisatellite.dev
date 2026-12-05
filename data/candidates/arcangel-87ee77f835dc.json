@@ -25,7 +25,9 @@
   "evidenceUrls": [
     "https://github.com/itstxl/arcangel"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-05T08:38:12.541Z",
-  "updatedAt": "2026-12-05T08:38:12.541Z"
+  "updatedAt": "2026-12-05T08:38:12.541Z",
+  "lastVerified": "2026-12-05T10:21:19.119Z",
+  "qualityScore": 80
 }

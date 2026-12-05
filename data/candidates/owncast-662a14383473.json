@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://owncast.online/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-05T08:38:11.255Z",
-  "updatedAt": "2026-12-05T08:38:11.255Z"
+  "updatedAt": "2026-12-05T08:38:11.255Z",
+  "lastVerified": "2026-12-05T10:35:22.502Z",
+  "qualityScore": 52
 }

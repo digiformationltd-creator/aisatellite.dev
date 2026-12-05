@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://fhem.de/fhem.html"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-05T08:38:11.254Z",
-  "updatedAt": "2026-12-05T08:38:11.254Z"
+  "updatedAt": "2026-12-05T08:38:11.254Z",
+  "lastVerified": "2026-12-05T10:26:46.475Z",
+  "qualityScore": 52
 }

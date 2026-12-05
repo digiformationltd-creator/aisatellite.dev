@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://tox.chat/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-05T08:38:11.251Z",
-  "updatedAt": "2026-12-05T08:38:11.251Z"
+  "updatedAt": "2026-12-05T08:38:11.251Z",
+  "lastVerified": "2026-12-05T10:41:57.230Z",
+  "qualityScore": 52
 }

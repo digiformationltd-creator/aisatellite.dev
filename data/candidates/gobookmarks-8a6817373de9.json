@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://github.com/arran4/gobookmarks"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-05T08:38:11.255Z",
-  "updatedAt": "2026-12-05T08:38:11.255Z"
+  "updatedAt": "2026-12-05T08:38:11.255Z",
+  "lastVerified": "2026-12-05T10:28:45.268Z",
+  "qualityScore": 55
 }

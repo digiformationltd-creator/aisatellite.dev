@@ -29,9 +29,10 @@
   "evidenceUrls": [
     "https://github.com/cbandarac58-del/tools"
   ],
-  "status": "verified",
+  "status": "rejected",
   "discoveredAt": "2026-11-28T08:35:21.889Z",
   "updatedAt": "2026-11-28T08:35:21.889Z",
   "lastVerified": "2026-12-04T03:17:40.888Z",
-  "qualityScore": 75
+  "qualityScore": 75,
+  "rejectionReason": "Canonical link unreachable; No license information provided. Public availability does not imply open source.; Ineligible classification: unknown"
 }

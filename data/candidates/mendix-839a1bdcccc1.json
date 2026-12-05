@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.mendix.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-05T08:38:10.947Z",
-  "updatedAt": "2026-12-05T08:38:10.947Z"
+  "updatedAt": "2026-12-05T08:38:10.947Z",
+  "lastVerified": "2026-12-05T10:33:07.122Z",
+  "qualityScore": 52
 }

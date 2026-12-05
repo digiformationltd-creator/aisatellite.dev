@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.overleaf.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-05T08:38:11.255Z",
-  "updatedAt": "2026-12-05T08:38:11.255Z"
+  "updatedAt": "2026-12-05T08:38:11.255Z",
+  "lastVerified": "2026-12-05T10:35:20.615Z",
+  "qualityScore": 52
 }

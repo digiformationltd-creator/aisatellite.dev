@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://smeder.ee"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-05T08:38:11.256Z",
-  "updatedAt": "2026-12-05T08:38:11.256Z"
+  "updatedAt": "2026-12-05T08:38:11.256Z",
+  "lastVerified": "2026-12-05T10:39:36.204Z",
+  "qualityScore": 52
 }

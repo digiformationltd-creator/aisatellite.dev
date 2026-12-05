@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.pomerium.io"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-05T08:38:11.257Z",
-  "updatedAt": "2026-12-05T08:38:11.257Z"
+  "updatedAt": "2026-12-05T08:38:11.257Z",
+  "lastVerified": "2026-12-05T10:36:19.797Z",
+  "qualityScore": 52
 }

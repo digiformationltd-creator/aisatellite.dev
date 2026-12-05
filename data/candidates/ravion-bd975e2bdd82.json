@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.ravion.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-05T08:38:10.946Z",
-  "updatedAt": "2026-12-05T08:38:10.946Z"
+  "updatedAt": "2026-12-05T08:38:10.946Z",
+  "lastVerified": "2026-12-05T10:37:12.408Z",
+  "qualityScore": 52
 }

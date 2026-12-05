@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.navidrome.org"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-05T08:38:11.255Z",
-  "updatedAt": "2026-12-05T08:38:11.255Z"
+  "updatedAt": "2026-12-05T08:38:11.255Z",
+  "lastVerified": "2026-12-05T10:33:51.973Z",
+  "qualityScore": 52
 }

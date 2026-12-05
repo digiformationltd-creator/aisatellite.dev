@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://chamilo.org/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-05T08:38:11.254Z",
-  "updatedAt": "2026-12-05T08:38:11.254Z"
+  "updatedAt": "2026-12-05T08:38:11.254Z",
+  "lastVerified": "2026-12-05T10:22:57.274Z",
+  "qualityScore": 52
 }

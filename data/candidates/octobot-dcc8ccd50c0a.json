@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.octobot.cloud/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-05T08:38:11.255Z",
-  "updatedAt": "2026-12-05T08:38:11.255Z"
+  "updatedAt": "2026-12-05T08:38:11.255Z",
+  "lastVerified": "2026-12-05T10:34:23.693Z",
+  "qualityScore": 52
 }

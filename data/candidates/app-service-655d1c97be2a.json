@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://azure.microsoft.com/services/app-service/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-05T08:38:10.937Z",
-  "updatedAt": "2026-12-05T08:38:10.937Z"
+  "updatedAt": "2026-12-05T08:38:10.937Z",
+  "lastVerified": "2026-12-05T10:21:13.036Z",
+  "qualityScore": 52
 }

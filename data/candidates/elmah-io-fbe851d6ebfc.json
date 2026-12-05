@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://elmah.io/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-05T08:38:10.944Z",
-  "updatedAt": "2026-12-05T08:38:10.944Z"
+  "updatedAt": "2026-12-05T08:38:10.944Z",
+  "lastVerified": "2026-12-05T10:25:50.613Z",
+  "qualityScore": 52
 }

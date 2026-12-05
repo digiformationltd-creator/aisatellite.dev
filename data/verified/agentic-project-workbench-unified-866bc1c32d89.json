@@ -1,0 +1,39 @@
+{
+  "id": "agentic-project-workbench-unified-866bc1c32d89",
+  "canonicalUrl": "https://github.com/minseane/agentic-project-workbench-unified",
+  "name": "agentic-project-workbench-unified",
+  "description": "Turn any AI coding assistant into a disciplined 5-phase project workbench (PDL-5W). Pure Python stdlib, 5 deep workflow presets, 95 audited OSS skills, independent blind QA & zero lock-in.",
+  "category": "ai-coding",
+  "tags": [
+    "agentic-workflow",
+    "agplv3",
+    "ai-agents",
+    "ai-coding",
+    "claude-code",
+    "code-review",
+    "codex",
+    "cursor",
+    "developer-tools",
+    "prompt-engineering",
+    "python",
+    "qa-automation",
+    "workflow-automation",
+    "zero-dependencies"
+  ],
+  "repositoryUrl": "https://github.com/minseane/agentic-project-workbench-unified",
+  "licenseSpdx": "AGPL-3.0",
+  "licenseEvidenceUrl": "https://github.com/minseane/agentic-project-workbench-unified/blob/main/LICENSE",
+  "freeClassification": "open_source",
+  "freeTierLimitations": [],
+  "githubStars": 0,
+  "githubForks": 0,
+  "lastRepositoryUpdate": "2026-12-05T04:01:12Z",
+  "evidenceUrls": [
+    "https://github.com/minseane/agentic-project-workbench-unified"
+  ],
+  "status": "verified",
+  "discoveredAt": "2026-12-05T08:38:13.012Z",
+  "updatedAt": "2026-12-05T08:38:13.012Z",
+  "lastVerified": "2026-12-05T10:20:31.775Z",
+  "qualityScore": 78
+}

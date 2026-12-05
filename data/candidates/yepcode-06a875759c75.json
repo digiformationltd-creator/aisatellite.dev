@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://yepcode.io"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-05T08:38:10.946Z",
-  "updatedAt": "2026-12-05T08:38:10.946Z"
+  "updatedAt": "2026-12-05T08:38:10.946Z",
+  "lastVerified": "2026-12-05T10:43:59.979Z",
+  "qualityScore": 52
 }

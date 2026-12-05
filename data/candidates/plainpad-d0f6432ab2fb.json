@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://plainpad.org"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-05T08:38:11.255Z",
-  "updatedAt": "2026-12-05T08:38:11.255Z"
+  "updatedAt": "2026-12-05T08:38:11.255Z",
+  "lastVerified": "2026-12-05T10:36:04.708Z",
+  "qualityScore": 52
 }

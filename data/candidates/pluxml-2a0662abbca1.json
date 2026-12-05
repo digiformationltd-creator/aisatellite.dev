@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://pluxml.org"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-05T08:38:11.250Z",
-  "updatedAt": "2026-12-05T08:38:11.250Z"
+  "updatedAt": "2026-12-05T08:38:11.250Z",
+  "lastVerified": "2026-12-05T10:36:12.907Z",
+  "qualityScore": 52
 }

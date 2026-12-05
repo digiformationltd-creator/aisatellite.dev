@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://home-assistant.io/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-05T08:38:11.254Z",
-  "updatedAt": "2026-12-05T08:38:11.254Z"
+  "updatedAt": "2026-12-05T08:38:11.254Z",
+  "lastVerified": "2026-12-05T10:29:30.822Z",
+  "qualityScore": 52
 }

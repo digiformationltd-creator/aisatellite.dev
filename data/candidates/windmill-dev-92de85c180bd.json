@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://windmill.dev/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-05T08:38:10.939Z",
-  "updatedAt": "2026-12-05T08:38:10.939Z"
+  "updatedAt": "2026-12-05T08:38:10.939Z",
+  "lastVerified": "2026-12-05T10:43:42.453Z",
+  "qualityScore": 52
 }

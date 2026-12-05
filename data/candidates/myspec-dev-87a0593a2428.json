@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://myspec.dev/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-05T08:38:10.947Z",
-  "updatedAt": "2026-12-05T08:38:10.947Z"
+  "updatedAt": "2026-12-05T08:38:10.947Z",
+  "lastVerified": "2026-12-05T10:33:48.851Z",
+  "qualityScore": 52
 }

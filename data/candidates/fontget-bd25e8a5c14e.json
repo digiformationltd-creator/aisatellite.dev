@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.fontget.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-05T08:38:10.945Z",
-  "updatedAt": "2026-12-05T08:38:10.945Z"
+  "updatedAt": "2026-12-05T08:38:10.945Z",
+  "lastVerified": "2026-12-05T10:27:11.881Z",
+  "qualityScore": 52
 }

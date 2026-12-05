@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.coreshop.org"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-05T08:38:11.252Z",
-  "updatedAt": "2026-12-05T08:38:11.252Z"
+  "updatedAt": "2026-12-05T08:38:11.252Z",
+  "lastVerified": "2026-12-05T10:24:04.531Z",
+  "qualityScore": 52
 }

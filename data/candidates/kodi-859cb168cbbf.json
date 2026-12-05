@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://kodi.tv/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-05T08:38:11.255Z",
-  "updatedAt": "2026-12-05T08:38:11.255Z"
+  "updatedAt": "2026-12-05T08:38:11.255Z",
+  "lastVerified": "2026-12-05T10:31:19.793Z",
+  "qualityScore": 52
 }

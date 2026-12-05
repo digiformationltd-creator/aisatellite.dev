@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://dotenv.org/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-05T08:38:10.941Z",
-  "updatedAt": "2026-12-05T08:38:10.941Z"
+  "updatedAt": "2026-12-05T08:38:10.941Z",
+  "lastVerified": "2026-12-05T10:25:23.721Z",
+  "qualityScore": 52
 }

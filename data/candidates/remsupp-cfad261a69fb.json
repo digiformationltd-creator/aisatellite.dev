@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://remsupp.com"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-05T08:38:10.950Z",
-  "updatedAt": "2026-12-05T08:38:10.950Z"
+  "updatedAt": "2026-12-05T08:38:10.950Z",
+  "lastVerified": "2026-12-05T10:37:32.769Z",
+  "qualityScore": 52
 }

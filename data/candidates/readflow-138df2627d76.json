@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://readflow.app"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-05T08:38:11.253Z",
-  "updatedAt": "2026-12-05T08:38:11.253Z"
+  "updatedAt": "2026-12-05T08:38:11.253Z",
+  "lastVerified": "2026-12-05T10:37:16.256Z",
+  "qualityScore": 52
 }

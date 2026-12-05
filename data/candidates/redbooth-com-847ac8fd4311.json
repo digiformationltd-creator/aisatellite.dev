@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://redbooth.com"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-05T08:38:10.948Z",
-  "updatedAt": "2026-12-05T08:38:10.948Z"
+  "updatedAt": "2026-12-05T08:38:10.948Z",
+  "lastVerified": "2026-12-05T10:37:20.835Z",
+  "qualityScore": 52
 }

@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://airtable.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-05T08:38:10.947Z",
-  "updatedAt": "2026-12-05T08:38:10.947Z"
+  "updatedAt": "2026-12-05T08:38:10.947Z",
+  "lastVerified": "2026-12-05T10:20:38.667Z",
+  "qualityScore": 52
 }

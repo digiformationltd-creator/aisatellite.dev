@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.joomla.org/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-05T08:38:11.252Z",
-  "updatedAt": "2026-12-05T08:38:11.252Z"
+  "updatedAt": "2026-12-05T08:38:11.252Z",
+  "lastVerified": "2026-12-05T10:30:53.207Z",
+  "qualityScore": 52
 }

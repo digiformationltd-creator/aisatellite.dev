@@ -1,0 +1,35 @@
+{
+  "id": "v100-build-plans-bce8b208a3f1",
+  "canonicalUrl": "https://github.com/James328/v100-build-plans",
+  "name": "v100-build-plans",
+  "description": "Dual Tesla V100 16GB SXM2 local-AI build in a converted Mac Pro 3,1, running Qwen3.8-Flash-Next on Strata. Build plans for the Dell Precision 3630 and GA-X99-UD4, benchmarks against an RTX 4500 Ada, and air and water cooling with printable ducts.",
+  "category": "local-llm",
+  "tags": [
+    "3d-printing",
+    "gpu-cooling",
+    "homelab",
+    "llm-inference",
+    "local-llm",
+    "mac-pro",
+    "qwen",
+    "strata",
+    "sxm2",
+    "tesla-v100"
+  ],
+  "repositoryUrl": "https://github.com/James328/v100-build-plans",
+  "officialUrl": "https://james328.github.io/v100-build-plans/",
+  "documentationUrl": "https://james328.github.io/v100-build-plans/",
+  "freeClassification": "unknown",
+  "freeTierLimitations": [],
+  "githubStars": 0,
+  "githubForks": 0,
+  "lastRepositoryUpdate": "2026-12-05T08:02:18Z",
+  "evidenceUrls": [
+    "https://github.com/James328/v100-build-plans"
+  ],
+  "status": "verified",
+  "discoveredAt": "2026-12-05T08:38:12.541Z",
+  "updatedAt": "2026-12-05T08:38:12.541Z",
+  "lastVerified": "2026-12-05T10:42:42.886Z",
+  "qualityScore": 75
+}

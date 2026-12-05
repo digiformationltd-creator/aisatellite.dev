@@ -31,7 +31,9 @@
   "evidenceUrls": [
     "https://github.com/minseane/agentic-project-workbench-unified"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-05T08:38:13.012Z",
-  "updatedAt": "2026-12-05T08:38:13.012Z"
+  "updatedAt": "2026-12-05T08:38:13.012Z",
+  "lastVerified": "2026-12-05T10:20:31.775Z",
+  "qualityScore": 78
 }

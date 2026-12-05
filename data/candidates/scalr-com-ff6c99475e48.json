@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://scalr.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-05T08:38:10.937Z",
-  "updatedAt": "2026-12-05T08:38:10.937Z"
+  "updatedAt": "2026-12-05T08:38:10.937Z",
+  "lastVerified": "2026-12-05T10:38:24.951Z",
+  "qualityScore": 52
 }

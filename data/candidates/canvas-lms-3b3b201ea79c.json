@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.instructure.com/canvas/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-05T08:38:11.254Z",
-  "updatedAt": "2026-12-05T08:38:11.254Z"
+  "updatedAt": "2026-12-05T08:38:11.254Z",
+  "lastVerified": "2026-12-05T10:22:40.500Z",
+  "qualityScore": 52
 }

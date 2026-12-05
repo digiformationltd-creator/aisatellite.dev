@@ -28,7 +28,9 @@
   "evidenceUrls": [
     "https://github.com/badlinuxuser/relay"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-05T08:38:13.012Z",
-  "updatedAt": "2026-12-05T08:38:13.012Z"
+  "updatedAt": "2026-12-05T08:38:13.012Z",
+  "lastVerified": "2026-12-05T10:37:28.088Z",
+  "qualityScore": 78
 }

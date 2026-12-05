@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.couchbase.com/products/capella/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-05T08:38:10.947Z",
-  "updatedAt": "2026-12-05T08:38:10.947Z"
+  "updatedAt": "2026-12-05T08:38:10.947Z",
+  "lastVerified": "2026-12-05T10:24:06.687Z",
+  "qualityScore": 52
 }

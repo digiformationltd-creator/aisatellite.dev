@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://apiflash.com"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-05T08:38:10.950Z",
-  "updatedAt": "2026-12-05T08:38:10.950Z"
+  "updatedAt": "2026-12-05T08:38:10.950Z",
+  "lastVerified": "2026-12-05T10:21:10.156Z",
+  "qualityScore": 52
 }

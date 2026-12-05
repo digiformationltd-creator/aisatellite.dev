@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://rocketgit.com"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-05T08:38:10.938Z",
-  "updatedAt": "2026-12-05T08:38:10.938Z"
+  "updatedAt": "2026-12-05T08:38:10.938Z",
+  "lastVerified": "2026-12-05T10:37:50.509Z",
+  "qualityScore": 52
 }

@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://docs.part-db.de/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-05T08:38:11.254Z",
-  "updatedAt": "2026-12-05T08:38:11.254Z"
+  "updatedAt": "2026-12-05T08:38:11.254Z",
+  "lastVerified": "2026-12-05T10:35:34.523Z",
+  "qualityScore": 52
 }

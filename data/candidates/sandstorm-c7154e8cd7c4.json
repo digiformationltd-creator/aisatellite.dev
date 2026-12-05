@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://sandstorm.io/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-05T08:38:11.256Z",
-  "updatedAt": "2026-12-05T08:38:11.256Z"
+  "updatedAt": "2026-12-05T08:38:11.256Z",
+  "lastVerified": "2026-12-05T10:38:15.559Z",
+  "qualityScore": 52
 }

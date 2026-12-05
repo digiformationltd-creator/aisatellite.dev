@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.brainboard.co"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-05T08:38:10.937Z",
-  "updatedAt": "2026-12-05T08:38:10.937Z"
+  "updatedAt": "2026-12-05T08:38:10.937Z",
+  "lastVerified": "2026-12-05T10:22:20.276Z",
+  "qualityScore": 52
 }

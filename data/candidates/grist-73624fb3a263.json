@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://getgrist.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-05T08:38:11.255Z",
-  "updatedAt": "2026-12-05T08:38:11.255Z"
+  "updatedAt": "2026-12-05T08:38:11.255Z",
+  "lastVerified": "2026-12-05T10:29:01.181Z",
+  "qualityScore": 52
 }

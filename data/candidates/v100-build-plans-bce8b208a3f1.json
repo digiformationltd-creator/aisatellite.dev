@@ -27,7 +27,9 @@
   "evidenceUrls": [
     "https://github.com/James328/v100-build-plans"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-05T08:38:12.541Z",
-  "updatedAt": "2026-12-05T08:38:12.541Z"
+  "updatedAt": "2026-12-05T08:38:12.541Z",
+  "lastVerified": "2026-12-05T10:42:42.886Z",
+  "qualityScore": 75
 }

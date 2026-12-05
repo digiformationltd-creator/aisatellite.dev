@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://hightouch.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-05T08:38:10.949Z",
-  "updatedAt": "2026-12-05T08:38:10.949Z"
+  "updatedAt": "2026-12-05T08:38:10.949Z",
+  "lastVerified": "2026-12-05T10:29:23.489Z",
+  "qualityScore": 52
 }

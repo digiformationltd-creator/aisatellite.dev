@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://1pxsolidblack.pl/jarr-en.html"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-05T08:38:11.253Z",
-  "updatedAt": "2026-12-05T08:38:11.253Z"
+  "updatedAt": "2026-12-05T08:38:11.253Z",
+  "lastVerified": "2026-12-05T10:30:49.567Z",
+  "qualityScore": 52
 }

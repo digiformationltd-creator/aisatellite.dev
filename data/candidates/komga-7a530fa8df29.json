@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://komga.org"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-05T08:38:11.252Z",
-  "updatedAt": "2026-12-05T08:38:11.252Z"
+  "updatedAt": "2026-12-05T08:38:11.252Z",
+  "lastVerified": "2026-12-05T10:31:21.348Z",
+  "qualityScore": 52
 }

@@ -25,7 +25,9 @@
   "evidenceUrls": [
     "https://github.com/xinrui-z/free-llm"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-05T08:38:12.092Z",
-  "updatedAt": "2026-12-05T08:38:12.092Z"
+  "updatedAt": "2026-12-05T08:38:12.092Z",
+  "lastVerified": "2026-12-05T10:27:41.467Z",
+  "qualityScore": 91
 }

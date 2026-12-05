@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.tesults.com"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-05T08:38:10.940Z",
-  "updatedAt": "2026-12-05T08:38:10.940Z"
+  "updatedAt": "2026-12-05T08:38:10.940Z",
+  "lastVerified": "2026-12-05T10:41:31.398Z",
+  "qualityScore": 52
 }

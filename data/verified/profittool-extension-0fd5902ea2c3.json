@@ -1,0 +1,35 @@
+{
+  "id": "profittool-extension-0fd5902ea2c3",
+  "canonicalUrl": "https://github.com/DaniyalIsOg/profittool-extension",
+  "name": "profittool-extension",
+  "description": "ProfitTool Chrome extension — 250+ free SEO, developer & AI tools in your browser. https://profittool.io",
+  "category": "free-ai-tools",
+  "tags": [
+    "ai-tools",
+    "browser-extension",
+    "chrome-extension",
+    "developer-tools",
+    "free-tools",
+    "javascript",
+    "manifest-v3",
+    "seo-tools"
+  ],
+  "repositoryUrl": "https://github.com/DaniyalIsOg/profittool-extension",
+  "officialUrl": "https://profittool.io",
+  "documentationUrl": "https://profittool.io",
+  "licenseSpdx": "MIT",
+  "licenseEvidenceUrl": "https://github.com/DaniyalIsOg/profittool-extension/blob/main/LICENSE",
+  "freeClassification": "open_source",
+  "freeTierLimitations": [],
+  "githubStars": 0,
+  "githubForks": 0,
+  "lastRepositoryUpdate": "2026-12-04T17:53:46Z",
+  "evidenceUrls": [
+    "https://github.com/DaniyalIsOg/profittool-extension"
+  ],
+  "status": "verified",
+  "discoveredAt": "2026-12-05T08:38:12.092Z",
+  "updatedAt": "2026-12-05T08:38:12.092Z",
+  "lastVerified": "2026-12-05T10:36:36.299Z",
+  "qualityScore": 89
+}

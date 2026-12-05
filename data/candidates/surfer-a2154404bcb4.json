@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://git.cloudron.io/cloudron/surfer"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-05T08:38:11.253Z",
-  "updatedAt": "2026-12-05T08:38:11.253Z"
+  "updatedAt": "2026-12-05T08:38:11.253Z",
+  "lastVerified": "2026-12-05T10:40:48.620Z",
+  "qualityScore": 52
 }

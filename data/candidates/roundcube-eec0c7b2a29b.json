@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://roundcube.net"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-05T08:38:11.251Z",
-  "updatedAt": "2026-12-05T08:38:11.251Z"
+  "updatedAt": "2026-12-05T08:38:11.251Z",
+  "lastVerified": "2026-12-05T10:37:52.615Z",
+  "qualityScore": 52
 }

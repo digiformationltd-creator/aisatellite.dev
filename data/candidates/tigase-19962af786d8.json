@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://tigase.net/xmpp-server"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-05T08:38:11.251Z",
-  "updatedAt": "2026-12-05T08:38:11.251Z"
+  "updatedAt": "2026-12-05T08:38:11.251Z",
+  "lastVerified": "2026-12-05T10:41:40.178Z",
+  "qualityScore": 52
 }

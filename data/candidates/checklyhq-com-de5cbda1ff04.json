@@ -14,8 +14,10 @@
   "evidenceUrls": [
     "https://checklyhq.com"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-05T08:38:10.943Z",
   "updatedAt": "2026-12-05T08:38:13.013Z",
-  "githubStars": 0
+  "githubStars": 0,
+  "lastVerified": "2026-12-05T10:23:00.739Z",
+  "qualityScore": 52
 }

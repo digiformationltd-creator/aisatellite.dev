@@ -2,7 +2,7 @@
   "id": "saetta-4c6c7f9047ab",
   "canonicalUrl": "https://github.com/antonellof/saetta",
   "name": "saetta",
-  "description": "A fully native local coding agent in C, combining an inference engine and agent harness in a single runtime. A complete port of Pi, built for Apple Silicon (M1+ with 32 GB RAM or more), supporting Qwen3.8, Inkling 2 Mini, and a growing range of open coding models.",
+  "description": "A fully native local coding agent in C, combining an inference engine and agent harness in a single runtime. A complete port of Pi, built for Apple Silicon (M1+ with 32 GB RAM or more), running Qwen4-35B-A3B with 1M context, plus Qwen3.8, Inkling 2 Mini and a growing range of open coding models.",
   "category": "local-llm",
   "tags": [
     "apple-silicon",
@@ -20,25 +20,25 @@
     "metal",
     "mlx",
     "openai-api",
-    "peft",
     "pi-agent",
     "qwen",
-    "qwen3"
+    "qwen3",
+    "qwen4"
   ],
   "repositoryUrl": "https://github.com/antonellof/saetta",
   "officialUrl": "https://saetta.dev",
   "documentationUrl": "https://saetta.dev",
   "freeClassification": "unknown",
   "freeTierLimitations": [],
-  "githubStars": 21,
+  "githubStars": 25,
   "githubForks": 0,
-  "lastRepositoryUpdate": "2026-11-29T08:05:08Z",
+  "lastRepositoryUpdate": "2026-12-05T07:34:46Z",
   "evidenceUrls": [
     "https://github.com/antonellof/saetta"
   ],
   "status": "verified",
-  "discoveredAt": "2026-11-29T08:09:11.980Z",
-  "updatedAt": "2026-11-29T08:09:11.980Z",
-  "lastVerified": "2026-12-04T03:13:42.145Z",
+  "discoveredAt": "2026-12-05T08:38:12.541Z",
+  "updatedAt": "2026-12-05T08:38:12.541Z",
+  "lastVerified": "2026-12-05T10:38:08.876Z",
   "qualityScore": 77
 }

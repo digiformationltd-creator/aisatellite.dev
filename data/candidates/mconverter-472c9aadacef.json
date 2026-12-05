@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://mconverter.eu/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-05T08:38:10.948Z",
-  "updatedAt": "2026-12-05T08:38:10.948Z"
+  "updatedAt": "2026-12-05T08:38:10.948Z",
+  "lastVerified": "2026-12-05T10:32:58.552Z",
+  "qualityScore": 52
 }

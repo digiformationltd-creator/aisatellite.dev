@@ -15,8 +15,10 @@
   "evidenceUrls": [
     "https://nominatim.org/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-05T08:38:11.254Z",
   "updatedAt": "2026-12-05T08:38:13.015Z",
-  "githubStars": 0
+  "githubStars": 0,
+  "lastVerified": "2026-12-05T10:34:11.617Z",
+  "qualityScore": 52
 }

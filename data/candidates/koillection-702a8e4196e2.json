@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://koillection.github.io/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-05T08:38:11.255Z",
-  "updatedAt": "2026-12-05T08:38:11.255Z"
+  "updatedAt": "2026-12-05T08:38:11.255Z",
+  "lastVerified": "2026-12-05T10:31:21.192Z",
+  "qualityScore": 52
 }

@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://imgcompress.karimzouine.com"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-05T08:38:11.255Z",
-  "updatedAt": "2026-12-05T08:38:11.255Z"
+  "updatedAt": "2026-12-05T08:38:11.255Z",
+  "lastVerified": "2026-12-05T10:30:10.138Z",
+  "qualityScore": 52
 }

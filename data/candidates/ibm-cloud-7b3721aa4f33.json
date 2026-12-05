@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.ibm.com/cloud/free/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-05T08:38:10.937Z",
-  "updatedAt": "2026-12-05T08:38:10.937Z"
+  "updatedAt": "2026-12-05T08:38:10.937Z",
+  "lastVerified": "2026-12-05T10:30:03.012Z",
+  "qualityScore": 47
 }
