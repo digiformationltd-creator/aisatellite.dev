@@ -1,0 +1,31 @@
+{
+  "id": "open-source-inference-engines-bd360b35b03b",
+  "canonicalUrl": "https://github.com/bajor/open-source-inference-engines",
+  "name": "open-source-inference-engines",
+  "description": "Curated catalog of open-source inference engines: LLM serving, local runtimes, compilers, model servers and more.",
+  "category": "local-llm",
+  "tags": [
+    "curated-list",
+    "inference-engine",
+    "llm-inference",
+    "llm-serving",
+    "machine-learning",
+    "model-serving"
+  ],
+  "repositoryUrl": "https://github.com/bajor/open-source-inference-engines",
+  "officialUrl": "https://bajor.github.io/open-source-inference-engines/",
+  "documentationUrl": "https://bajor.github.io/open-source-inference-engines/",
+  "licenseSpdx": "MIT",
+  "licenseEvidenceUrl": "https://github.com/bajor/open-source-inference-engines/blob/main/LICENSE",
+  "freeClassification": "open_source",
+  "freeTierLimitations": [],
+  "githubStars": 0,
+  "githubForks": 0,
+  "lastRepositoryUpdate": "2026-12-05T08:18:19Z",
+  "evidenceUrls": [
+    "https://github.com/bajor/open-source-inference-engines"
+  ],
+  "status": "discovered",
+  "discoveredAt": "2026-12-05T08:38:12.541Z",
+  "updatedAt": "2026-12-05T08:38:12.541Z"
+}

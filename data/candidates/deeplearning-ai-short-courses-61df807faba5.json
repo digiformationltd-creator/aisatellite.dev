@@ -14,8 +14,7 @@
   "evidenceUrls": [
     "https://www.deeplearning.ai/short-courses/"
   ],
-  "status": "rejected",
-  "discoveredAt": "2026-12-04T01:37:21.961Z",
-  "updatedAt": "2026-12-04T01:37:21.961Z",
-  "rejectionReason": "Canonical link unreachable; No license information provided. Public availability does not imply open source.; Ineligible classification: unknown"
+  "status": "discovered",
+  "discoveredAt": "2026-12-05T08:38:10.944Z",
+  "updatedAt": "2026-12-05T08:38:10.944Z"
 }

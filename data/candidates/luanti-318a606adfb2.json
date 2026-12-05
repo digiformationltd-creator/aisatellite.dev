@@ -14,9 +14,7 @@
   "evidenceUrls": [
     "https://www.luanti.org/"
   ],
-  "status": "verified",
-  "discoveredAt": "2026-12-04T01:37:22.563Z",
-  "updatedAt": "2026-12-04T01:37:22.563Z",
-  "lastVerified": "2026-12-04T03:08:02.968Z",
-  "qualityScore": 52
+  "status": "discovered",
+  "discoveredAt": "2026-12-05T08:38:11.253Z",
+  "updatedAt": "2026-12-05T08:38:11.253Z"
 }

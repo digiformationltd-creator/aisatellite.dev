@@ -1,0 +1,29 @@
+{
+  "id": "aidex-ae877f5923b7",
+  "canonicalUrl": "https://github.com/yacb2/aidex",
+  "name": "aidex",
+  "description": "Developer experience toolkit for organizing AI coding assistant ecosystems — skills, documentation structure, and project context.",
+  "category": "ai-coding",
+  "tags": [
+    "agentic-workflows",
+    "ai-agents",
+    "ai-coding",
+    "claude-code",
+    "claude-skills",
+    "developer-tools"
+  ],
+  "repositoryUrl": "https://github.com/yacb2/aidex",
+  "licenseSpdx": "MIT",
+  "licenseEvidenceUrl": "https://github.com/yacb2/aidex/blob/main/LICENSE",
+  "freeClassification": "open_source",
+  "freeTierLimitations": [],
+  "githubStars": 2,
+  "githubForks": 0,
+  "lastRepositoryUpdate": "2026-12-05T07:10:06Z",
+  "evidenceUrls": [
+    "https://github.com/yacb2/aidex"
+  ],
+  "status": "discovered",
+  "discoveredAt": "2026-12-05T08:38:13.012Z",
+  "updatedAt": "2026-12-05T08:38:13.012Z"
+}

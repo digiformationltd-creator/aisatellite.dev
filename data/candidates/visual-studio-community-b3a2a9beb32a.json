@@ -14,9 +14,7 @@
   "evidenceUrls": [
     "https://visualstudio.microsoft.com/vs/community/"
   ],
-  "status": "verified",
-  "discoveredAt": "2026-12-04T01:37:21.966Z",
-  "updatedAt": "2026-12-04T01:37:21.966Z",
-  "lastVerified": "2026-12-04T03:18:52.135Z",
-  "qualityScore": 52
+  "status": "discovered",
+  "discoveredAt": "2026-12-05T08:38:10.949Z",
+  "updatedAt": "2026-12-05T08:38:10.949Z"
 }

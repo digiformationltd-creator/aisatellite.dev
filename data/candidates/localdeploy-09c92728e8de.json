@@ -2,18 +2,23 @@
   "id": "localdeploy-09c92728e8de",
   "canonicalUrl": "https://github.com/oney-erge/LocalDeploy",
   "name": "LocalDeploy",
-  "description": "Find, deploy, manage, and benchmark local AI models for your hardware across Ollama, llama.cpp, and compatible runtimes.",
+  "description": "Find the local AI models that fit your machine, run them in one click, and connect them to your tools through OpenAI, Anthropic and Ollama-compatible APIs.",
   "category": "local-llm",
   "tags": [
+    "coding-agents",
+    "developer-tools",
     "gguf",
     "gpu",
+    "huggingface",
     "llama-cpp",
+    "llm",
     "llm-benchmarking",
     "llm-evaluation",
     "llm-inference",
     "local-ai",
     "local-llm",
     "ollama",
+    "open-source",
     "openai-compatible-api",
     "self-hosted",
     "vram",
@@ -28,13 +33,11 @@
   "freeTierLimitations": [],
   "githubStars": 0,
   "githubForks": 0,
-  "lastRepositoryUpdate": "2026-11-14T01:11:01Z",
+  "lastRepositoryUpdate": "2026-12-05T08:36:16Z",
   "evidenceUrls": [
     "https://github.com/oney-erge/LocalDeploy"
   ],
-  "status": "verified",
-  "discoveredAt": "2026-11-14T07:12:47.692Z",
-  "updatedAt": "2026-11-14T07:12:47.692Z",
-  "lastVerified": "2026-12-04T03:07:40.921Z",
-  "qualityScore": 89
+  "status": "discovered",
+  "discoveredAt": "2026-12-05T08:38:12.541Z",
+  "updatedAt": "2026-12-05T08:38:12.541Z"
 }

@@ -1,0 +1,20 @@
+{
+  "id": "fasthook-87128d35e310",
+  "canonicalUrl": "https://www.fasthook.io/",
+  "name": "FastHook",
+  "description": "Connect your apps to automate tasks. The free plan includes 5,000 credits per month and supports up to 3 active workflows.",
+  "category": "free-tools",
+  "tags": [
+    "free-tools",
+    "free-for-dev"
+  ],
+  "officialUrl": "https://www.fasthook.io/",
+  "freeClassification": "unknown",
+  "freeTierLimitations": [],
+  "evidenceUrls": [
+    "https://www.fasthook.io/"
+  ],
+  "status": "discovered",
+  "discoveredAt": "2026-12-05T08:38:10.946Z",
+  "updatedAt": "2026-12-05T08:38:10.946Z"
+}

@@ -16,10 +16,8 @@
     "https://aptabase.com",
     "https://aptabase.com/"
   ],
-  "status": "verified",
-  "discoveredAt": "2026-12-04T01:37:22.560Z",
-  "updatedAt": "2026-12-04T01:37:24.350Z",
-  "githubStars": 0,
-  "lastVerified": "2026-12-04T02:56:46.320Z",
-  "qualityScore": 57
+  "status": "discovered",
+  "discoveredAt": "2026-12-05T08:38:11.250Z",
+  "updatedAt": "2026-12-05T08:38:13.014Z",
+  "githubStars": 0
 }

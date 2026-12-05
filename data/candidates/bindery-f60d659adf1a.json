@@ -14,9 +14,7 @@
   "evidenceUrls": [
     "https://github.com/jarynclouatre/bindery"
   ],
-  "status": "verified",
-  "discoveredAt": "2026-12-04T01:37:22.562Z",
-  "updatedAt": "2026-12-04T01:37:22.562Z",
-  "lastVerified": "2026-12-04T02:57:30.284Z",
-  "qualityScore": 55
+  "status": "discovered",
+  "discoveredAt": "2026-12-05T08:38:11.252Z",
+  "updatedAt": "2026-12-05T08:38:11.252Z"
 }

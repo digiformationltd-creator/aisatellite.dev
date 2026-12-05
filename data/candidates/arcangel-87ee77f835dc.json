@@ -1,0 +1,31 @@
+{
+  "id": "arcangel-87ee77f835dc",
+  "canonicalUrl": "https://github.com/itstxl/arcangel",
+  "name": "arcangel",
+  "description": "Fast local LLMs for Intel Arc GPUs (B570/B580/B50/B60/B70, Lunar Lake 140V): SYCL engine with kernels tuned per model, expert offloading, speculative decoding, OpenAI-compatible server, one-command installer (native or Docker)",
+  "category": "local-llm",
+  "tags": [
+    "battlemage",
+    "intel-arc",
+    "llm-inference",
+    "local-llm",
+    "lunar-lake",
+    "mixture-of-experts",
+    "opencode",
+    "sycl"
+  ],
+  "repositoryUrl": "https://github.com/itstxl/arcangel",
+  "licenseSpdx": "MIT",
+  "licenseEvidenceUrl": "https://github.com/itstxl/arcangel/blob/main/LICENSE",
+  "freeClassification": "open_source",
+  "freeTierLimitations": [],
+  "githubStars": 42,
+  "githubForks": 6,
+  "lastRepositoryUpdate": "2026-12-05T08:33:15Z",
+  "evidenceUrls": [
+    "https://github.com/itstxl/arcangel"
+  ],
+  "status": "discovered",
+  "discoveredAt": "2026-12-05T08:38:12.541Z",
+  "updatedAt": "2026-12-05T08:38:12.541Z"
+}

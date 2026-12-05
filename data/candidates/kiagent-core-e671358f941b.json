@@ -2,7 +2,7 @@
   "id": "kiagent-core-e671358f941b",
   "canonicalUrl": "https://github.com/edjafarov/kiagent-core",
   "name": "kiagent-core",
-  "description": "kiagent-core — open-source personal AI brain — local, open source, speaks MCP",
+  "description": "kiagent-core — an open-source AI operating system for your personal data — local, private, speaks MCP",
   "category": "local-llm",
   "tags": [
     "llm",
@@ -20,13 +20,11 @@
   "freeTierLimitations": [],
   "githubStars": 7,
   "githubForks": 0,
-  "lastRepositoryUpdate": "2026-11-11T06:22:02Z",
+  "lastRepositoryUpdate": "2026-12-05T08:08:06Z",
   "evidenceUrls": [
     "https://github.com/edjafarov/kiagent-core"
   ],
-  "status": "verified",
-  "discoveredAt": "2026-11-11T07:22:41.291Z",
-  "updatedAt": "2026-11-11T07:22:41.291Z",
-  "lastVerified": "2026-12-04T03:06:31.672Z",
-  "qualityScore": 89
+  "status": "discovered",
+  "discoveredAt": "2026-12-05T08:38:12.541Z",
+  "updatedAt": "2026-12-05T08:38:12.541Z"
 }
