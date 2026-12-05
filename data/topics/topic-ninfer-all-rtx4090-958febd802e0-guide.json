@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-ninfer-all-rtx4090-958febd802e0-guide",
+  "title": "How to Deploy ninfer-all-rtx4090 in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-ninfer-all-rtx4090-production",
+  "category": "local-llm",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for ninfer-all-rtx4090.",
+  "targetKeywords": [
+    "ninfer-all-rtx4090",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://github.com/spk-c/ninfer-all-rtx4090"
+  ],
+  "priorityScore": 95,
+  "contentGapRationale": "High developer demand for self-hosting ninfer-all-rtx4090 with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2026-12-05T13:00:09.647Z"
+}

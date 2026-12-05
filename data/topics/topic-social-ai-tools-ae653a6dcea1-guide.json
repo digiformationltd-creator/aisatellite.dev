@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-social-ai-tools-ae653a6dcea1-guide",
+  "title": "How to Deploy social-ai-tools in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-social-ai-tools-production",
+  "category": "free-ai-tools",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for social-ai-tools.",
+  "targetKeywords": [
+    "social-ai-tools",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://github.com/social-ai-tools/social-ai-tools"
+  ],
+  "priorityScore": 85,
+  "contentGapRationale": "High developer demand for self-hosting social-ai-tools with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2026-12-05T13:00:09.648Z"
+}

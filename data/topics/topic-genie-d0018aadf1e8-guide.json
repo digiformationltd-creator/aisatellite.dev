@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-genie-d0018aadf1e8-guide",
+  "title": "How to Deploy genie in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-genie-production",
+  "category": "local-llm",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for genie.",
+  "targetKeywords": [
+    "genie",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://github.com/gpustack/genie"
+  ],
+  "priorityScore": 88,
+  "contentGapRationale": "High developer demand for self-hosting genie with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2026-12-05T13:00:09.646Z"
+}
