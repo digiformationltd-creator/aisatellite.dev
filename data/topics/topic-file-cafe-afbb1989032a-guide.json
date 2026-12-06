@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-file-cafe-afbb1989032a-guide",
+  "title": "How to Deploy file.cafe in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-file-cafe-production",
+  "category": "free-tools",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for file.cafe.",
+  "targetKeywords": [
+    "file.cafe",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://file.cafe/"
+  ],
+  "priorityScore": 62,
+  "contentGapRationale": "High developer demand for self-hosting file.cafe with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2026-12-06T12:56:55.814Z"
+}

@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-sloptotal-795303f2edcd-guide",
+  "title": "How to Deploy SlopTotal in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-sloptotal-production",
+  "category": "free-tools",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for SlopTotal.",
+  "targetKeywords": [
+    "SlopTotal",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://sloptotal.com"
+  ],
+  "priorityScore": 62,
+  "contentGapRationale": "High developer demand for self-hosting SlopTotal with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2026-12-06T12:56:55.817Z"
+}

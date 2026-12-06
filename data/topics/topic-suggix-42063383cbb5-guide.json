@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-suggix-42063383cbb5-guide",
+  "title": "How to Deploy Suggix in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-suggix-production",
+  "category": "free-tools",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for Suggix.",
+  "targetKeywords": [
+    "Suggix",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://www.suggix.com/"
+  ],
+  "priorityScore": 62,
+  "contentGapRationale": "High developer demand for self-hosting Suggix with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2026-12-06T12:56:55.817Z"
+}

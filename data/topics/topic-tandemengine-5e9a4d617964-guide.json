@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-tandemengine-5e9a4d617964-guide",
+  "title": "How to Deploy TandemEngine in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-tandemengine-production",
+  "category": "local-llm",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for TandemEngine.",
+  "targetKeywords": [
+    "TandemEngine",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://github.com/TandemLLM/TandemEngine"
+  ],
+  "priorityScore": 95,
+  "contentGapRationale": "High developer demand for self-hosting TandemEngine with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2026-12-06T12:56:55.817Z"
+}

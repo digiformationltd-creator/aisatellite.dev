@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-deeplearning-ai-short-courses-61df807faba5-guide",
+  "title": "How to Deploy DeepLearning.AI Short Courses in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-deeplearning-ai-short-courses-production",
+  "category": "free-tools",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for DeepLearning.AI Short Courses.",
+  "targetKeywords": [
+    "DeepLearning.AI Short Courses",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://www.deeplearning.ai/short-courses/"
+  ],
+  "priorityScore": 62,
+  "contentGapRationale": "High developer demand for self-hosting DeepLearning.AI Short Courses with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2026-12-06T12:56:55.813Z"
+}
