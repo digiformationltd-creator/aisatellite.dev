@@ -14,9 +14,7 @@
   "evidenceUrls": [
     "https://verimail.io/"
   ],
-  "status": "verified",
-  "discoveredAt": "2026-12-05T08:38:10.945Z",
-  "updatedAt": "2026-12-05T08:38:10.945Z",
-  "lastVerified": "2026-12-05T10:42:51.574Z",
-  "qualityScore": 52
+  "status": "discovered",
+  "discoveredAt": "2026-12-06T08:24:11.409Z",
+  "updatedAt": "2026-12-06T08:24:11.409Z"
 }

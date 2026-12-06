@@ -1,0 +1,36 @@
+{
+  "id": "tokenwatt-90f49a002299",
+  "canonicalUrl": "https://github.com/PatthamonCharaschimpleekul/tokenwatt",
+  "name": "tokenwatt",
+  "description": "Is your local LLM memory-bandwidth bound or power-capped? Roofline + joules per token for Ollama on NVIDIA. Claude Code plugin + CLI.",
+  "category": "local-llm",
+  "tags": [
+    "benchmark",
+    "claude-code",
+    "claude-code-plugin",
+    "energy-efficiency",
+    "gpu",
+    "green-ai",
+    "llm",
+    "llm-inference",
+    "mcp",
+    "memory-bandwidth",
+    "nvidia",
+    "ollama",
+    "roofline"
+  ],
+  "repositoryUrl": "https://github.com/PatthamonCharaschimpleekul/tokenwatt",
+  "licenseSpdx": "MIT",
+  "licenseEvidenceUrl": "https://github.com/PatthamonCharaschimpleekul/tokenwatt/blob/main/LICENSE",
+  "freeClassification": "open_source",
+  "freeTierLimitations": [],
+  "githubStars": 0,
+  "githubForks": 0,
+  "lastRepositoryUpdate": "2026-12-06T06:06:13Z",
+  "evidenceUrls": [
+    "https://github.com/PatthamonCharaschimpleekul/tokenwatt"
+  ],
+  "status": "discovered",
+  "discoveredAt": "2026-12-06T08:24:12.388Z",
+  "updatedAt": "2026-12-06T08:24:12.388Z"
+}

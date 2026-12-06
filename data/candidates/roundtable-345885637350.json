@@ -1,0 +1,28 @@
+{
+  "id": "roundtable-345885637350",
+  "canonicalUrl": "https://github.com/Terra47/RoundTable",
+  "name": "RoundTable",
+  "description": "Markdown kit that guides an AI coding assistant: read the context once, ask before acting, keep memory only with approval. Adapters for Claude Code (tested), Codex and Cursor. EN, PT, ES.",
+  "category": "ai-coding",
+  "tags": [
+    "agents-md",
+    "ai-coding",
+    "claude-code",
+    "context-engineering",
+    "cursor-rules",
+    "prompt-engineering",
+    "vibe-coding"
+  ],
+  "repositoryUrl": "https://github.com/Terra47/RoundTable",
+  "freeClassification": "unknown",
+  "freeTierLimitations": [],
+  "githubStars": 1,
+  "githubForks": 0,
+  "lastRepositoryUpdate": "2026-12-06T06:49:49Z",
+  "evidenceUrls": [
+    "https://github.com/Terra47/RoundTable"
+  ],
+  "status": "discovered",
+  "discoveredAt": "2026-12-06T08:24:12.793Z",
+  "updatedAt": "2026-12-06T08:24:12.793Z"
+}

@@ -14,9 +14,7 @@
   "evidenceUrls": [
     "https://azure.microsoft.com/services/iot-hub/"
   ],
-  "status": "verified",
-  "discoveredAt": "2026-12-05T08:38:10.937Z",
-  "updatedAt": "2026-12-05T08:38:10.937Z",
-  "lastVerified": "2026-12-05T10:33:14.797Z",
-  "qualityScore": 47
+  "status": "discovered",
+  "discoveredAt": "2026-12-06T08:24:11.400Z",
+  "updatedAt": "2026-12-06T08:24:11.400Z"
 }

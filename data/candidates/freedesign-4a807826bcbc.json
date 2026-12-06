@@ -23,15 +23,13 @@
   "licenseEvidenceUrl": "https://github.com/AIPMAndy/FreeDesign/blob/main/LICENSE",
   "freeClassification": "open_source",
   "freeTierLimitations": [],
-  "githubStars": 79,
+  "githubStars": 80,
   "githubForks": 7,
   "lastRepositoryUpdate": "2026-12-05T02:11:40Z",
   "evidenceUrls": [
     "https://github.com/AIPMAndy/FreeDesign"
   ],
-  "status": "verified",
-  "discoveredAt": "2026-12-05T08:38:12.092Z",
-  "updatedAt": "2026-12-05T08:38:12.092Z",
-  "lastVerified": "2026-12-05T10:27:42.864Z",
-  "qualityScore": 91
+  "status": "discovered",
+  "discoveredAt": "2026-12-06T08:24:11.901Z",
+  "updatedAt": "2026-12-06T08:24:11.901Z"
 }

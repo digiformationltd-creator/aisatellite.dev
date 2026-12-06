@@ -14,9 +14,7 @@
   "evidenceUrls": [
     "https://developers.cloudflare.com/queues/"
   ],
-  "status": "verified",
-  "discoveredAt": "2026-12-05T08:38:10.937Z",
-  "updatedAt": "2026-12-05T08:38:10.937Z",
-  "lastVerified": "2026-12-05T10:37:04.200Z",
-  "qualityScore": 47
+  "status": "discovered",
+  "discoveredAt": "2026-12-06T08:24:11.401Z",
+  "updatedAt": "2026-12-06T08:24:11.401Z"
 }

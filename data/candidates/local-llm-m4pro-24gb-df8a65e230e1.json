@@ -1,0 +1,38 @@
+{
+  "id": "local-llm-m4pro-24gb-df8a65e230e1",
+  "canonicalUrl": "https://github.com/Expeller99/local-llm-m4pro-24gb",
+  "name": "local-llm-m4pro-24gb",
+  "description": "What fits in 24 GB: a reproducible, statistically tested study of local LLMs on Apple M4 Pro — speed, memory, context, energy and paired accuracy (RU/EN). Multi-token prediction +42%, prompt caching on a hybrid model, practical model and settings recommendations.",
+  "category": "local-llm",
+  "tags": [
+    "apple-silicon",
+    "benchmark",
+    "energy-efficiency",
+    "llama-cpp",
+    "llm",
+    "llm-evaluation",
+    "llm-inference",
+    "lm-studio",
+    "local-llm",
+    "macbook",
+    "multi-token-prediction",
+    "quantization",
+    "qwen",
+    "reproducible-research",
+    "speculative-decoding"
+  ],
+  "repositoryUrl": "https://github.com/Expeller99/local-llm-m4pro-24gb",
+  "licenseSpdx": "MIT",
+  "licenseEvidenceUrl": "https://github.com/Expeller99/local-llm-m4pro-24gb/blob/main/LICENSE",
+  "freeClassification": "open_source",
+  "freeTierLimitations": [],
+  "githubStars": 0,
+  "githubForks": 0,
+  "lastRepositoryUpdate": "2026-12-06T04:53:47Z",
+  "evidenceUrls": [
+    "https://github.com/Expeller99/local-llm-m4pro-24gb"
+  ],
+  "status": "discovered",
+  "discoveredAt": "2026-12-06T08:24:12.388Z",
+  "updatedAt": "2026-12-06T08:24:12.388Z"
+}

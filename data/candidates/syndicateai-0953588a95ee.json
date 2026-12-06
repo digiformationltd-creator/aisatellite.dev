@@ -1,0 +1,38 @@
+{
+  "id": "syndicateai-0953588a95ee",
+  "canonicalUrl": "https://github.com/willmartAQE/SyndicateAI",
+  "name": "SyndicateAI",
+  "description": "Local-first AI coding assistant & Cursor/Copilot alternative (macOS, Windows, Linux). Powered by Tauri, Rust & Ollama with E2E encrypted distributed micro-tasks.",
+  "category": "ai-coding",
+  "tags": [
+    "ai-coding",
+    "coding-assistant",
+    "copilot-alternative",
+    "cursor-alternative",
+    "decentralized-ai",
+    "desktop-app",
+    "developer-tools",
+    "distributed-computing",
+    "e2e-encryption",
+    "local-llm",
+    "ollama",
+    "privacy-first",
+    "rust",
+    "tauri",
+    "vibe-coding"
+  ],
+  "repositoryUrl": "https://github.com/willmartAQE/SyndicateAI",
+  "officialUrl": "https://willmartaqe.github.io/SyndicateAI/",
+  "documentationUrl": "https://willmartaqe.github.io/SyndicateAI/",
+  "freeClassification": "unknown",
+  "freeTierLimitations": [],
+  "githubStars": 3,
+  "githubForks": 1,
+  "lastRepositoryUpdate": "2026-12-06T08:19:33Z",
+  "evidenceUrls": [
+    "https://github.com/willmartAQE/SyndicateAI"
+  ],
+  "status": "discovered",
+  "discoveredAt": "2026-12-06T08:24:12.793Z",
+  "updatedAt": "2026-12-06T08:24:12.793Z"
+}

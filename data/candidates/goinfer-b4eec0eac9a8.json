@@ -30,15 +30,13 @@
   "licenseEvidenceUrl": "https://github.com/townsendmerino/goinfer/blob/main/LICENSE",
   "freeClassification": "open_source",
   "freeTierLimitations": [],
-  "githubStars": 30,
+  "githubStars": 31,
   "githubForks": 9,
-  "lastRepositoryUpdate": "2026-12-05T07:16:34Z",
+  "lastRepositoryUpdate": "2026-12-06T07:52:22Z",
   "evidenceUrls": [
     "https://github.com/townsendmerino/goinfer"
   ],
-  "status": "verified",
-  "discoveredAt": "2026-12-05T08:38:12.541Z",
-  "updatedAt": "2026-12-05T08:38:12.541Z",
-  "lastVerified": "2026-12-05T10:28:47.935Z",
-  "qualityScore": 80
+  "status": "discovered",
+  "discoveredAt": "2026-12-06T08:24:12.388Z",
+  "updatedAt": "2026-12-06T08:24:12.388Z"
 }
