@@ -2,7 +2,7 @@
   "id": "helium-a8b5869409cd",
   "canonicalUrl": "https://www.heliumedu.com/",
   "name": "Helium",
-  "description": "Color-coded student planner for classes, homework, grades, and notes with smart notifications and multi-device sync. ([Demo](https://app.heliumedu.com), [Source Code](https://github.com/HeliumEdu/platform)) `MIT` `Python/Docker`",
+  "description": "Color-coded student planner for classes, homework, grades, and notes with smart notifications and multi-device sync. ([Demo](https://app.heliumedu.com), [Source Code](https://github.com/inertlabs/platform)) `MIT` `Python/Docker`",
   "category": "free-tools",
   "tags": [
     "free-tools",
@@ -15,8 +15,8 @@
     "https://www.heliumedu.com"
   ],
   "status": "verified",
-  "discoveredAt": "2026-12-05T08:38:11.254Z",
-  "updatedAt": "2026-12-05T08:38:11.254Z",
-  "lastVerified": "2026-12-05T10:29:13.820Z",
+  "discoveredAt": "2026-12-06T08:24:11.437Z",
+  "updatedAt": "2026-12-06T08:24:11.437Z",
+  "lastVerified": "2026-12-06T10:09:03.290Z",
   "qualityScore": 52
 }

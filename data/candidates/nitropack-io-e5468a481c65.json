@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://nitropack.io/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-06T08:24:11.411Z",
-  "updatedAt": "2026-12-06T08:24:11.411Z"
+  "updatedAt": "2026-12-06T08:24:11.411Z",
+  "lastVerified": "2026-12-06T10:13:53.068Z",
+  "qualityScore": 52
 }

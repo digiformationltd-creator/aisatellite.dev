@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://github.com/gchq/CyberChef"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-06T08:24:11.437Z",
-  "updatedAt": "2026-12-06T08:24:11.437Z"
+  "updatedAt": "2026-12-06T08:24:11.437Z",
+  "lastVerified": "2026-12-06T10:04:25.063Z",
+  "qualityScore": 55
 }

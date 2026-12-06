@@ -2,7 +2,7 @@
   "id": "concrete-5-cms-48ccc9a753d8",
   "canonicalUrl": "https://www.concretecms.com/",
   "name": "Concrete 5 CMS",
-  "description": "Open source content management system. ([Source Code](https://github.com/concretecms/concretecms)) `MIT` `PHP`",
+  "description": "Content management system with in-page WYSIWYG editing, granular permissions and versioned approval workflows. ([Source Code](https://github.com/concretecms/concretecms)) `MIT` `PHP`",
   "category": "free-tools",
   "tags": [
     "free-tools",
@@ -15,8 +15,8 @@
     "https://www.concretecms.com"
   ],
   "status": "verified",
-  "discoveredAt": "2026-12-05T08:38:11.252Z",
-  "updatedAt": "2026-12-05T08:38:11.252Z",
-  "lastVerified": "2026-12-05T10:23:53.294Z",
+  "discoveredAt": "2026-12-06T08:24:11.434Z",
+  "updatedAt": "2026-12-06T08:24:11.434Z",
+  "lastVerified": "2026-12-06T10:03:55.470Z",
   "qualityScore": 52
 }

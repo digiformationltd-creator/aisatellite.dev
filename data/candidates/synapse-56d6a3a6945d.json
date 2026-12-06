@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://element-hq.github.io/synapse/latest/index.html"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-06T08:24:11.433Z",
-  "updatedAt": "2026-12-06T08:24:11.433Z"
+  "updatedAt": "2026-12-06T08:24:11.433Z",
+  "lastVerified": "2026-12-06T10:20:48.954Z",
+  "qualityScore": 52
 }

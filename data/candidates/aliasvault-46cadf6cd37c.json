@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.aliasvault.net"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-06T08:24:11.438Z",
-  "updatedAt": "2026-12-06T08:24:11.438Z"
+  "updatedAt": "2026-12-06T08:24:11.438Z",
+  "lastVerified": "2026-12-06T10:01:02.298Z",
+  "qualityScore": 52
 }

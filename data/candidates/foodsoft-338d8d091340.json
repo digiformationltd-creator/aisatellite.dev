@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://foodcoops.net/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-06T08:24:11.434Z",
-  "updatedAt": "2026-12-06T08:24:11.434Z"
+  "updatedAt": "2026-12-06T08:24:11.434Z",
+  "lastVerified": "2026-12-06T10:07:12.004Z",
+  "qualityScore": 52
 }

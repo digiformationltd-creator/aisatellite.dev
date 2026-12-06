@@ -16,8 +16,10 @@
     "https://glitchtip.com/",
     "https://glitchtip.com"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-06T08:24:11.439Z",
   "updatedAt": "2026-12-06T08:24:12.796Z",
-  "githubStars": 0
+  "githubStars": 0,
+  "lastVerified": "2026-12-06T10:08:27.983Z",
+  "qualityScore": 57
 }

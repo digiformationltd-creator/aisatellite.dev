@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.huaweicloud.com/intl/en-us/product/dns.html"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-06T08:24:11.410Z",
-  "updatedAt": "2026-12-06T08:24:11.410Z"
+  "updatedAt": "2026-12-06T08:24:11.410Z",
+  "lastVerified": "2026-12-06T10:09:36.218Z",
+  "qualityScore": 47
 }

@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.cheezypizza.in"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-06T08:24:11.435Z",
-  "updatedAt": "2026-12-06T08:24:11.435Z"
+  "updatedAt": "2026-12-06T08:24:11.435Z",
+  "lastVerified": "2026-12-06T10:03:06.441Z",
+  "qualityScore": 52
 }

@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://sendpulse.com"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-06T08:24:11.409Z",
-  "updatedAt": "2026-12-06T08:24:11.409Z"
+  "updatedAt": "2026-12-06T08:24:11.409Z",
+  "lastVerified": "2026-12-06T10:18:27.565Z",
+  "qualityScore": 52
 }

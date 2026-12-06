@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://rustrak.github.io/rustrak/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-06T08:24:11.439Z",
-  "updatedAt": "2026-12-06T08:24:11.439Z"
+  "updatedAt": "2026-12-06T08:24:11.439Z",
+  "lastVerified": "2026-12-06T10:17:51.819Z",
+  "qualityScore": 52
 }

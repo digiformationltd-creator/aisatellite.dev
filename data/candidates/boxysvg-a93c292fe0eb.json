@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://boxy-svg.com"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-06T08:24:11.412Z",
-  "updatedAt": "2026-12-06T08:24:11.412Z"
+  "updatedAt": "2026-12-06T08:24:11.412Z",
+  "lastVerified": "2026-12-06T10:02:30.935Z",
+  "qualityScore": 52
 }

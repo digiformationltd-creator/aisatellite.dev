@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.sender.net"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-06T08:24:11.409Z",
-  "updatedAt": "2026-12-06T08:24:11.409Z"
+  "updatedAt": "2026-12-06T08:24:11.409Z",
+  "lastVerified": "2026-12-06T10:18:25.952Z",
+  "qualityScore": 52
 }

@@ -27,19 +27,21 @@
     "speculative-decoding"
   ],
   "repositoryUrl": "https://github.com/kr4ckhe4d/local-llm-benchmarks",
+  "officialUrl": "https://covfefe.au/",
+  "documentationUrl": "https://covfefe.au/",
   "licenseSpdx": "MIT",
   "licenseEvidenceUrl": "https://github.com/kr4ckhe4d/local-llm-benchmarks/blob/main/LICENSE",
   "freeClassification": "open_source",
   "freeTierLimitations": [],
-  "githubStars": 18,
+  "githubStars": 21,
   "githubForks": 2,
-  "lastRepositoryUpdate": "2026-11-27T08:47:43Z",
+  "lastRepositoryUpdate": "2026-12-06T08:01:20Z",
   "evidenceUrls": [
     "https://github.com/kr4ckhe4d/local-llm-benchmarks"
   ],
   "status": "verified",
-  "discoveredAt": "2026-11-27T09:18:01.394Z",
-  "updatedAt": "2026-11-27T09:18:01.394Z",
-  "lastVerified": "2026-12-05T10:32:09.255Z",
-  "qualityScore": 80
+  "discoveredAt": "2026-12-06T08:24:12.388Z",
+  "updatedAt": "2026-12-06T08:24:12.388Z",
+  "lastVerified": "2026-12-06T10:11:54.467Z",
+  "qualityScore": 91
 }

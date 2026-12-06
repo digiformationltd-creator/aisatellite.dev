@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://coralproject.net/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-06T08:24:11.433Z",
-  "updatedAt": "2026-12-06T08:24:11.433Z"
+  "updatedAt": "2026-12-06T08:24:11.433Z",
+  "lastVerified": "2026-12-06T10:04:06.157Z",
+  "qualityScore": 52
 }

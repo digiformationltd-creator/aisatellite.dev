@@ -1,0 +1,22 @@
+{
+  "id": "spacebin-fec05e0c1cbb",
+  "canonicalUrl": "https://spaceb.in/",
+  "name": "Spacebin",
+  "description": "Pastebin server with server-side syntax highlighting, a JavaScript-free interface, password-encrypted pastes, collections and optional user accounts. ([Demo](https://spaceb.in), [Source Code](https://github.com/lukewhrit/spacebin)) `Apache-2.0` `Go/Docker`",
+  "category": "free-tools",
+  "tags": [
+    "free-tools",
+    "awesome-selfhosted"
+  ],
+  "officialUrl": "https://spaceb.in",
+  "freeClassification": "unknown",
+  "freeTierLimitations": [],
+  "evidenceUrls": [
+    "https://spaceb.in"
+  ],
+  "status": "verified",
+  "discoveredAt": "2026-12-06T08:24:11.438Z",
+  "updatedAt": "2026-12-06T08:24:11.438Z",
+  "lastVerified": "2026-12-06T10:19:43.607Z",
+  "qualityScore": 52
+}

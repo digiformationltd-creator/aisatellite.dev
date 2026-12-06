@@ -37,7 +37,9 @@
   "evidenceUrls": [
     "https://github.com/soulsteads/soulsteads-model-router"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-06T08:24:12.388Z",
-  "updatedAt": "2026-12-06T08:24:12.388Z"
+  "updatedAt": "2026-12-06T08:24:12.388Z",
+  "lastVerified": "2026-12-06T10:19:42.081Z",
+  "qualityScore": 89
 }

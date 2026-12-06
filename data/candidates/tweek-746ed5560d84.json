@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://tweek.so/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-06T08:24:11.411Z",
-  "updatedAt": "2026-12-06T08:24:11.411Z"
+  "updatedAt": "2026-12-06T08:24:11.411Z",
+  "lastVerified": "2026-12-06T10:22:10.091Z",
+  "qualityScore": 52
 }

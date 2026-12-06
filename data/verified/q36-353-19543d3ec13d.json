@@ -1,0 +1,31 @@
+{
+  "id": "q36-353-19543d3ec13d",
+  "canonicalUrl": "https://github.com/pca3-ai/q36-353",
+  "name": "q36-353",
+  "description": "20.4 GB Qwen3.6 on a 16 GiB M4 Mac mini. A PCA³ reference implementation for hardware-aware local inference on Apple Silicon.",
+  "category": "local-llm",
+  "tags": [
+    "apple-silicon",
+    "hardware-aware",
+    "llm-inference",
+    "local-llm",
+    "memory-efficiency",
+    "metal",
+    "pca3",
+    "qwen"
+  ],
+  "repositoryUrl": "https://github.com/pca3-ai/q36-353",
+  "freeClassification": "unknown",
+  "freeTierLimitations": [],
+  "githubStars": 0,
+  "githubForks": 0,
+  "lastRepositoryUpdate": "2026-12-06T05:12:11Z",
+  "evidenceUrls": [
+    "https://github.com/pca3-ai/q36-353"
+  ],
+  "status": "verified",
+  "discoveredAt": "2026-12-06T08:24:12.388Z",
+  "updatedAt": "2026-12-06T08:24:12.388Z",
+  "lastVerified": "2026-12-06T10:16:36.849Z",
+  "qualityScore": 64
+}

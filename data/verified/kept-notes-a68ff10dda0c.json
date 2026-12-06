@@ -2,7 +2,7 @@
   "id": "kept-notes-a68ff10dda0c",
   "canonicalUrl": "https://keepitkept.xyz/",
   "name": "Kept Notes",
-  "description": "A notes app built for quick capture: text notes, checklists, images, drawings, links, attachments, labels, colors, and reminders (alternative to Google Keep). ([Source Code](https://github.com/ericerkz/kept)) `AGPL-3.0/MIT` `Nodejs/Docker`",
+  "description": "Note-taking app for text notes, checklists, images, drawings, links and attachments, organized with labels and colors, with reminders (alternative to Google Keep). ([Source Code](https://github.com/ericerkz/kept)) `AGPL-3.0/MIT` `Nodejs/Docker`",
   "category": "free-tools",
   "tags": [
     "free-tools",
@@ -15,8 +15,8 @@
     "https://keepitkept.xyz"
   ],
   "status": "verified",
-  "discoveredAt": "2026-12-05T08:38:11.256Z",
-  "updatedAt": "2026-12-05T08:38:11.256Z",
-  "lastVerified": "2026-12-05T10:31:11.030Z",
+  "discoveredAt": "2026-12-06T08:24:11.439Z",
+  "updatedAt": "2026-12-06T08:24:11.439Z",
+  "lastVerified": "2026-12-06T10:10:55.722Z",
   "qualityScore": 52
 }

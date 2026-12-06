@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://alf.io/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-06T08:24:11.433Z",
-  "updatedAt": "2026-12-06T08:24:11.433Z"
+  "updatedAt": "2026-12-06T08:24:11.433Z",
+  "lastVerified": "2026-12-06T10:00:57.395Z",
+  "qualityScore": 52
 }

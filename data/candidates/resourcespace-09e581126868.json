@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.resourcespace.com"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-06T08:24:11.436Z",
-  "updatedAt": "2026-12-06T08:24:11.436Z"
+  "updatedAt": "2026-12-06T08:24:11.436Z",
+  "lastVerified": "2026-12-06T10:17:25.782Z",
+  "qualityScore": 52
 }

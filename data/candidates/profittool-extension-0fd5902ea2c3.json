@@ -27,7 +27,9 @@
   "evidenceUrls": [
     "https://github.com/DaniyalIsOg/profittool-extension"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-06T08:24:11.901Z",
-  "updatedAt": "2026-12-06T08:24:11.901Z"
+  "updatedAt": "2026-12-06T08:24:11.901Z",
+  "lastVerified": "2026-12-06T10:16:19.285Z",
+  "qualityScore": 89
 }

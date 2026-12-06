@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.figma.com"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-06T08:24:11.412Z",
-  "updatedAt": "2026-12-06T08:24:11.412Z"
+  "updatedAt": "2026-12-06T08:24:11.412Z",
+  "lastVerified": "2026-12-06T10:06:44.628Z",
+  "qualityScore": 52
 }

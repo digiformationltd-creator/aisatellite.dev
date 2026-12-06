@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://mikebgrep.github.io/forkapi/latest/clients/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-06T08:24:11.438Z",
-  "updatedAt": "2026-12-06T08:24:11.438Z"
+  "updatedAt": "2026-12-06T08:24:11.438Z",
+  "lastVerified": "2026-12-06T10:07:13.845Z",
+  "qualityScore": 52
 }

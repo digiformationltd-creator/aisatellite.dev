@@ -1,0 +1,22 @@
+{
+  "id": "sloptotal-795303f2edcd",
+  "canonicalUrl": "https://sloptotal.com/",
+  "name": "SlopTotal",
+  "description": "Detect AI-generated text by running 23 open detectors on your own hardware and showing every engine's score. ([Demo](https://sloptotal.com), [Source Code](https://github.com/pablocaeg/sloptotal)) `MIT` `Python/Docker`",
+  "category": "free-tools",
+  "tags": [
+    "free-tools",
+    "awesome-selfhosted"
+  ],
+  "officialUrl": "https://sloptotal.com",
+  "freeClassification": "unknown",
+  "freeTierLimitations": [],
+  "evidenceUrls": [
+    "https://sloptotal.com"
+  ],
+  "status": "verified",
+  "discoveredAt": "2026-12-06T08:24:11.436Z",
+  "updatedAt": "2026-12-06T08:24:11.436Z",
+  "lastVerified": "2026-12-06T10:19:16.949Z",
+  "qualityScore": 52
+}

@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://codekeep.io"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-06T08:24:11.404Z",
-  "updatedAt": "2026-12-06T08:24:11.404Z"
+  "updatedAt": "2026-12-06T08:24:11.404Z",
+  "lastVerified": "2026-12-06T10:03:38.539Z",
+  "qualityScore": 52
 }

@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://formfeed.dev"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-06T08:24:11.402Z",
-  "updatedAt": "2026-12-06T08:24:11.402Z"
+  "updatedAt": "2026-12-06T08:24:11.402Z",
+  "lastVerified": "2026-12-06T10:07:17.511Z",
+  "qualityScore": 52
 }

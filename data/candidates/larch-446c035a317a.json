@@ -31,7 +31,9 @@
   "evidenceUrls": [
     "https://github.com/Arkaya-Labs/Larch"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-06T08:24:12.388Z",
-  "updatedAt": "2026-12-06T08:24:12.388Z"
+  "updatedAt": "2026-12-06T08:24:12.388Z",
+  "lastVerified": "2026-12-06T10:11:15.142Z",
+  "qualityScore": 78
 }
