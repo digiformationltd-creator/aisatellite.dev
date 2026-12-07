@@ -1,0 +1,329 @@
+{
+  "checkedAt": "2026-12-07T01:27:23.803Z",
+  "totalMonitored": 2831,
+  "healthyCount": 2767,
+  "brokenLinkCount": 63,
+  "staleCount": 1,
+  "flaggedItems": [
+    {
+      "id": "015-f3e54b549d12",
+      "url": "https://send.fudaoyuan.icu/",
+      "issue": "Broken or unreachable URL: Timeout"
+    },
+    {
+      "id": "10minutemail-74b917b86894",
+      "url": "https://10minutemail.com/",
+      "issue": "Broken or unreachable URL: Timeout"
+    },
+    {
+      "id": "aastro-94af853b28d8",
+      "url": "https://voidrunner3074.github.io/aastro-docs",
+      "issue": "Broken or unreachable URL: HTTP 404"
+    },
+    {
+      "id": "androidfilehost-d7cc4e3985fa",
+      "url": "https://androidfilehost.com/",
+      "issue": "Broken or unreachable URL: Timeout"
+    },
+    {
+      "id": "archivesspace-9b0c6d6344ef",
+      "url": "https://archivesspace.org/",
+      "issue": "Broken or unreachable URL: HTTP 403"
+    },
+    {
+      "id": "asciinema-a0669104baed",
+      "url": "https://asciinema.org/",
+      "issue": "Broken or unreachable URL: fetch failed"
+    },
+    {
+      "id": "binder-3ad9b43aa690",
+      "url": "https://mybinder.org/",
+      "issue": "Broken or unreachable URL: HTTP 403"
+    },
+    {
+      "id": "clyocloud-4bcd0d3278a6",
+      "url": "https://clyo.cloud/",
+      "issue": "Broken or unreachable URL: HTTP 503"
+    },
+    {
+      "id": "compare-json-ec05d16935d1",
+      "url": "https://comparejson.com/",
+      "issue": "Broken or unreachable URL: Timeout"
+    },
+    {
+      "id": "deeplearning-ai-short-courses-61df807faba5",
+      "url": "https://www.deeplearning.ai/short-courses",
+      "issue": "Broken or unreachable URL: HTTP 403"
+    },
+    {
+      "id": "dspace-b4a51bafb936",
+      "url": "http://www.dspace.org/",
+      "issue": "Broken or unreachable URL: HTTP 403"
+    },
+    {
+      "id": "emailqo-email-infrastructure-grader-016975b22045",
+      "url": "https://emailqo.com/email-grader",
+      "issue": "Broken or unreachable URL: fetch failed"
+    },
+    {
+      "id": "f-droid-917b7a93466e",
+      "url": "https://f-droid.org/",
+      "issue": "Broken or unreachable URL: Timeout"
+    },
+    {
+      "id": "fabform-9161cc535c79",
+      "url": "https://fabform.io/",
+      "issue": "Broken or unreachable URL: fetch failed"
+    },
+    {
+      "id": "financial-data-dfefd0ee5044",
+      "url": "https://financialdata.net/",
+      "issue": "Broken or unreachable URL: HTTP 403"
+    },
+    {
+      "id": "focus-flow-57df9ae96cda",
+      "url": "https://github.com/francesco-gaglione/focus_flow_cloud",
+      "issue": "Broken or unreachable URL: HTTP 404"
+    },
+    {
+      "id": "formsubmit-co-0fe317c8304a",
+      "url": "https://formsubmit.co/",
+      "issue": "Broken or unreachable URL: HTTP 521"
+    },
+    {
+      "id": "freetools-site-2ca7ad704cf3",
+      "url": "https://freetools.site/",
+      "issue": "Broken or unreachable URL: HTTP 403"
+    },
+    {
+      "id": "friendica-3d75c422c393",
+      "url": "https://friendi.ca/",
+      "issue": "Broken or unreachable URL: fetch failed"
+    },
+    {
+      "id": "funkwhale-637d81d6c715",
+      "url": "https://dev.funkwhale.audio/funkwhale",
+      "issue": "Broken or unreachable URL: HTTP 502"
+    },
+    {
+      "id": "geokeo-api-84ff1631f6ef",
+      "url": "https://geokeo.com/",
+      "issue": "Broken or unreachable URL: Timeout"
+    },
+    {
+      "id": "holistic-dev-01adc3212116",
+      "url": "https://holistic.dev/",
+      "issue": "Broken or unreachable URL: HTTP 502"
+    },
+    {
+      "id": "howuku-com-33555eb3c57e",
+      "url": "https://howuku.com/",
+      "issue": "Broken or unreachable URL: Timeout"
+    },
+    {
+      "id": "hyperkitty-7fb3a8b1b14b",
+      "url": "https://wiki.list.org/HyperKitty",
+      "issue": "Broken or unreachable URL: HTTP 503"
+    },
+    {
+      "id": "isitdownstatus-com-9e6c3e06d70b",
+      "url": "https://isitdownstatus.com/",
+      "issue": "Broken or unreachable URL: HTTP 429"
+    },
+    {
+      "id": "libraries-io-0e079a30121a",
+      "url": "https://libraries.io/",
+      "issue": "Broken or unreachable URL: HTTP 403"
+    },
+    {
+      "id": "libreserver-f6c1276ee8cd",
+      "url": "https://libreserver.org/",
+      "issue": "Broken or unreachable URL: Timeout"
+    },
+    {
+      "id": "localit-cab1ba5e3032",
+      "url": "https://localit.io/",
+      "issue": "Broken or unreachable URL: Timeout"
+    },
+    {
+      "id": "localxpose-27e04047d5de",
+      "url": "https://localxpose.io/",
+      "issue": "Broken or unreachable URL: fetch failed"
+    },
+    {
+      "id": "lyssna-4992c7513b55",
+      "url": "https://www.lyssna.com/",
+      "issue": "Broken or unreachable URL: fetch failed"
+    },
+    {
+      "id": "middleware-efbf680491d9",
+      "url": "https://middlewarehq.com/",
+      "issue": "Broken or unreachable URL: fetch failed"
+    },
+    {
+      "id": "mobilizon-0b65fa61b02c",
+      "url": "https://mobilizon.org/",
+      "issue": "Broken or unreachable URL: fetch failed"
+    },
+    {
+      "id": "moode-audio-37ecf528699f",
+      "url": "https://moodeaudio.org/",
+      "issue": "Broken or unreachable URL: Timeout"
+    },
+    {
+      "id": "nirvati-0efbab6d6a0f",
+      "url": "https://nirvati.org/",
+      "issue": "Broken or unreachable URL: HTTP 502"
+    },
+    {
+      "id": "ollama-local-ai-offline-504ef72b0432",
+      "url": "https://github.com/thejarasal780-ship-it/ollama-local-ai-offline",
+      "issue": "Broken or unreachable URL: HTTP 404"
+    },
+    {
+      "id": "ox-llm-d5b59e9cefb3",
+      "url": "https://github.com/oxstack/ox-llm",
+      "issue": "Broken or unreachable URL: HTTP 404"
+    },
+    {
+      "id": "pangolin-ceaa2605381f",
+      "url": "https://digpangolin.com/",
+      "issue": "Broken or unreachable URL: fetch failed"
+    },
+    {
+      "id": "parsivex-0164438f84b9",
+      "url": "https://www.parsivex.com/",
+      "issue": "Broken or unreachable URL: HTTP 402"
+    },
+    {
+      "id": "passbolt-72115844f3a6",
+      "url": "https://www.passbolt.com/",
+      "issue": "Broken or unreachable URL: HTTP 403"
+    },
+    {
+      "id": "pipedream-com-6cf97d5fa87a",
+      "url": "https://pipedream.com/",
+      "issue": "Broken or unreachable URL: HTTP 503"
+    },
+    {
+      "id": "quassel-irc-d47c76b95d4a",
+      "url": "https://quassel-irc.org/",
+      "issue": "Broken or unreachable URL: fetch failed"
+    },
+    {
+      "id": "quidlo-timesheets-f6346011eaa0",
+      "url": "https://www.quidlo.com/timesheets",
+      "issue": "Broken or unreachable URL: HTTP 404"
+    },
+    {
+      "id": "requestbin-com-45737b893230",
+      "url": "https://requestbin.com/",
+      "issue": "Broken or unreachable URL: HTTP 503"
+    },
+    {
+      "id": "ruttl-com-a342e17f7b9d",
+      "url": "https://ruttl.com/",
+      "issue": "Broken or unreachable URL: fetch failed"
+    },
+    {
+      "id": "sflow-ab8325ee13ae",
+      "url": "https://sflow.io/",
+      "issue": "Broken or unreachable URL: Timeout"
+    },
+    {
+      "id": "signupvet-99c8b3bf1fb0",
+      "url": "https://www.signupvet.com/",
+      "issue": "Broken or unreachable URL: fetch failed"
+    },
+    {
+      "id": "sikkerkey-f19f383fed5d",
+      "url": "https://sikkerkey.com/",
+      "issue": "Broken or unreachable URL: HTTP 530"
+    },
+    {
+      "id": "smarttoolzai-free-tools-edb31d70a39b",
+      "url": "https://github.com/cbandarac58-del/smarttoolzai-free-tools",
+      "issue": "Broken or unreachable URL: HTTP 404"
+    },
+    {
+      "id": "splainly-014c73ab2922",
+      "url": "https://splainly.app/",
+      "issue": "Broken or unreachable URL: fetch failed"
+    },
+    {
+      "id": "squid-6b7d90833cc6",
+      "url": "http://www.squid-cache.org/",
+      "issue": "Broken or unreachable URL: fetch failed"
+    },
+    {
+      "id": "substack-a6f7d6026320",
+      "url": "https://substack.com/",
+      "issue": "Broken or unreachable URL: HTTP 403"
+    },
+    {
+      "id": "supermaven-ac0597b5f458",
+      "url": "https://www.supermaven.com/",
+      "issue": "Broken or unreachable URL: HTTP 402"
+    },
+    {
+      "id": "synadia-com-552cc358fd78",
+      "url": "https://synadia.com/ngs",
+      "issue": "Broken or unreachable URL: fetch failed"
+    },
+    {
+      "id": "terrateam-fe2718301651",
+      "url": "https://terrateam.io/",
+      "issue": "Broken or unreachable URL: fetch failed"
+    },
+    {
+      "id": "test-stale-tool",
+      "url": "https://aisatellite.pages.dev",
+      "issue": "Verification is older than 90 days (Last verified: 2026-07-24). Enters re-verification queue."
+    },
+    {
+      "id": "test-stale-tool",
+      "url": "https://aisatellite.pages.dev",
+      "issue": "Broken or unreachable URL: fetch failed"
+    },
+    {
+      "id": "tiki-da2dacb4fe40",
+      "url": "https://tiki.org/HomePage",
+      "issue": "Broken or unreachable URL: HTTP 403"
+    },
+    {
+      "id": "tinacms-96540ade8adf",
+      "url": "https://tina.io/",
+      "issue": "Broken or unreachable URL: fetch failed"
+    },
+    {
+      "id": "toggled-dev-05998fc940c2",
+      "url": "https://www.toggled.dev/",
+      "issue": "Broken or unreachable URL: fetch failed"
+    },
+    {
+      "id": "tool-idempotency-test",
+      "url": "https://github.com/org/test-tool",
+      "issue": "Broken or unreachable URL: HTTP 404"
+    },
+    {
+      "id": "tools-9650098d6b5e",
+      "url": "https://github.com/cbandarac58-del/tools",
+      "issue": "Broken or unreachable URL: HTTP 404"
+    },
+    {
+      "id": "tracks-e749ca376db3",
+      "url": "https://www.getontracks.org/",
+      "issue": "Broken or unreachable URL: fetch failed"
+    },
+    {
+      "id": "uuid-generator-3d65ff1f46de",
+      "url": "https://newuuid.com/",
+      "issue": "Broken or unreachable URL: HTTP 403"
+    },
+    {
+      "id": "vibe-pilot-d222ab3f20ef",
+      "url": "https://github.com/Gatsuke/vibe-pilot",
+      "issue": "Broken or unreachable URL: HTTP 404"
+    }
+  ]
+}
