@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-syndicateai-0953588a95ee-guide",
+  "title": "How to Deploy SyndicateAI in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-syndicateai-production",
+  "category": "ai-coding",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for SyndicateAI.",
+  "targetKeywords": [
+    "SyndicateAI",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://github.com/willmartAQE/SyndicateAI"
+  ],
+  "priorityScore": 85,
+  "contentGapRationale": "High developer demand for self-hosting SyndicateAI with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2026-12-07T14:47:18.091Z"
+}

@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-spacebin-fec05e0c1cbb-guide",
+  "title": "How to Deploy Spacebin in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-spacebin-production",
+  "category": "free-tools",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for Spacebin.",
+  "targetKeywords": [
+    "Spacebin",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://spaceb.in"
+  ],
+  "priorityScore": 62,
+  "contentGapRationale": "High developer demand for self-hosting Spacebin with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2026-12-07T14:47:18.091Z"
+}

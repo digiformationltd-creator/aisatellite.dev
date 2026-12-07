@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-tokenwatt-90f49a002299-guide",
+  "title": "How to Deploy tokenwatt in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-tokenwatt-production",
+  "category": "local-llm",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for tokenwatt.",
+  "targetKeywords": [
+    "tokenwatt",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://github.com/PatthamonCharaschimpleekul/tokenwatt"
+  ],
+  "priorityScore": 88,
+  "contentGapRationale": "High developer demand for self-hosting tokenwatt with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2026-12-07T14:47:18.092Z"
+}

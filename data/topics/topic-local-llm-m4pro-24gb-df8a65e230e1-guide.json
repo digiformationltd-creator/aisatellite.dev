@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-local-llm-m4pro-24gb-df8a65e230e1-guide",
+  "title": "How to Deploy local-llm-m4pro-24gb in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-local-llm-m4pro-24gb-production",
+  "category": "local-llm",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for local-llm-m4pro-24gb.",
+  "targetKeywords": [
+    "local-llm-m4pro-24gb",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://github.com/Expeller99/local-llm-m4pro-24gb"
+  ],
+  "priorityScore": 88,
+  "contentGapRationale": "High developer demand for self-hosting local-llm-m4pro-24gb with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2026-12-07T14:47:18.089Z"
+}

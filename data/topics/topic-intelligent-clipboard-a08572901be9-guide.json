@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-intelligent-clipboard-a08572901be9-guide",
+  "title": "How to Deploy intelligent-clipboard in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-intelligent-clipboard-production",
+  "category": "ai-coding",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for intelligent-clipboard.",
+  "targetKeywords": [
+    "intelligent-clipboard",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://github.com/davidleonstr/intelligent-clipboard"
+  ],
+  "priorityScore": 88,
+  "contentGapRationale": "High developer demand for self-hosting intelligent-clipboard with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2026-12-07T14:47:18.089Z"
+}
