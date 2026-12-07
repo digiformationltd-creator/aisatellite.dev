@@ -14,9 +14,7 @@
   "evidenceUrls": [
     "https://github.com/marketplace/graphql-inspector"
   ],
-  "status": "verified",
-  "discoveredAt": "2026-12-06T08:24:11.411Z",
-  "updatedAt": "2026-12-06T08:24:11.411Z",
-  "lastVerified": "2026-12-06T10:08:47.965Z",
-  "qualityScore": 55
+  "status": "discovered",
+  "discoveredAt": "2026-12-07T09:15:20.678Z",
+  "updatedAt": "2026-12-07T09:15:20.678Z"
 }

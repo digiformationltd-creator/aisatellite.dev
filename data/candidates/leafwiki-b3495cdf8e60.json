@@ -14,9 +14,7 @@
   "evidenceUrls": [
     "https://github.com/perber/leafwiki"
   ],
-  "status": "verified",
-  "discoveredAt": "2026-12-06T08:24:11.439Z",
-  "updatedAt": "2026-12-06T08:24:11.439Z",
-  "lastVerified": "2026-12-06T10:11:17.900Z",
-  "qualityScore": 55
+  "status": "discovered",
+  "discoveredAt": "2026-12-07T09:15:20.717Z",
+  "updatedAt": "2026-12-07T09:15:20.717Z"
 }

@@ -14,9 +14,7 @@
   "evidenceUrls": [
     "https://aws.amazon.com/dynamodb/"
   ],
-  "status": "verified",
-  "discoveredAt": "2026-12-06T08:24:11.400Z",
-  "updatedAt": "2026-12-06T08:24:11.400Z",
-  "lastVerified": "2026-12-06T10:05:44.476Z",
-  "qualityScore": 47
+  "status": "discovered",
+  "discoveredAt": "2026-12-07T09:15:20.663Z",
+  "updatedAt": "2026-12-07T09:15:20.663Z"
 }

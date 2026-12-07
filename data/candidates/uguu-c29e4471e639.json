@@ -14,9 +14,7 @@
   "evidenceUrls": [
     "https://github.com/nokonoko/uguu"
   ],
-  "status": "verified",
-  "discoveredAt": "2026-12-06T08:24:11.435Z",
-  "updatedAt": "2026-12-06T08:24:11.435Z",
-  "lastVerified": "2026-12-06T10:22:13.575Z",
-  "qualityScore": 55
+  "status": "discovered",
+  "discoveredAt": "2026-12-07T09:15:20.711Z",
+  "updatedAt": "2026-12-07T09:15:20.711Z"
 }

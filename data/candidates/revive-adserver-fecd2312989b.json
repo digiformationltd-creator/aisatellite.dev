@@ -14,9 +14,7 @@
   "evidenceUrls": [
     "https://www.revive-adserver.com/"
   ],
-  "status": "verified",
-  "discoveredAt": "2026-12-06T08:24:11.437Z",
-  "updatedAt": "2026-12-06T08:24:11.437Z",
-  "lastVerified": "2026-12-06T10:17:29.611Z",
-  "qualityScore": 52
+  "status": "discovered",
+  "discoveredAt": "2026-12-07T09:15:20.714Z",
+  "updatedAt": "2026-12-07T09:15:20.714Z"
 }
