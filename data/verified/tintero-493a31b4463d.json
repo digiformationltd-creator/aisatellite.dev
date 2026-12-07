@@ -1,0 +1,34 @@
+{
+  "id": "tintero-493a31b4463d",
+  "canonicalUrl": "https://github.com/GodGMN/tintero",
+  "name": "tintero",
+  "description": "Local inference server for open-weight LLMs on NVIDIA, AMD, and Apple Silicon, across Linux, Windows, and macOS.",
+  "category": "local-llm",
+  "tags": [
+    "amd",
+    "cuda",
+    "gfx1100",
+    "hip",
+    "inkling",
+    "llm-inference",
+    "mixture-of-experts",
+    "nvidia",
+    "rocm"
+  ],
+  "repositoryUrl": "https://github.com/GodGMN/tintero",
+  "licenseSpdx": "MIT",
+  "licenseEvidenceUrl": "https://github.com/GodGMN/tintero/blob/main/LICENSE",
+  "freeClassification": "open_source",
+  "freeTierLimitations": [],
+  "githubStars": 20,
+  "githubForks": 5,
+  "lastRepositoryUpdate": "2026-12-07T07:22:01Z",
+  "evidenceUrls": [
+    "https://github.com/GodGMN/tintero"
+  ],
+  "status": "verified",
+  "discoveredAt": "2026-12-07T09:15:21.953Z",
+  "updatedAt": "2026-12-07T09:15:21.953Z",
+  "lastVerified": "2026-12-07T11:28:59.808Z",
+  "qualityScore": 80
+}

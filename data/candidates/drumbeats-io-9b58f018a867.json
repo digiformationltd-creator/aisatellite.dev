@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://drumbeats.io/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-07T09:15:20.673Z",
-  "updatedAt": "2026-12-07T09:15:20.673Z"
+  "updatedAt": "2026-12-07T09:15:20.673Z",
+  "lastVerified": "2026-12-07T11:12:49.938Z",
+  "qualityScore": 52
 }

@@ -14,8 +14,10 @@
   "evidenceUrls": [
     "https://www.pubnub.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-07T09:15:20.677Z",
   "updatedAt": "2026-12-07T09:15:22.521Z",
-  "githubStars": 0
+  "githubStars": 0,
+  "lastVerified": "2026-12-07T11:23:48.733Z",
+  "qualityScore": 52
 }

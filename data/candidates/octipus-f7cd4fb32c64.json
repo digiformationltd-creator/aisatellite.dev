@@ -39,7 +39,9 @@
   "evidenceUrls": [
     "https://github.com/PatriceA/octipus"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-07T09:15:22.519Z",
-  "updatedAt": "2026-12-07T09:15:22.519Z"
+  "updatedAt": "2026-12-07T09:15:22.519Z",
+  "lastVerified": "2026-12-07T11:21:27.324Z",
+  "qualityScore": 89
 }

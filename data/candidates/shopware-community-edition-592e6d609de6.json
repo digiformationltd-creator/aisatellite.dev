@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.shopware.com/en/community/community-edition/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-07T09:15:20.710Z",
-  "updatedAt": "2026-12-07T09:15:20.710Z"
+  "updatedAt": "2026-12-07T09:15:20.710Z",
+  "lastVerified": "2026-12-07T11:26:14.160Z",
+  "qualityScore": 52
 }

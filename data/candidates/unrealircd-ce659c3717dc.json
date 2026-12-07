@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.unrealircd.org/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-07T09:15:20.708Z",
-  "updatedAt": "2026-12-07T09:15:20.708Z"
+  "updatedAt": "2026-12-07T09:15:20.708Z",
+  "lastVerified": "2026-12-07T11:29:44.165Z",
+  "qualityScore": 52
 }

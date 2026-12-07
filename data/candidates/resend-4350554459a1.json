@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://resend.com"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-07T09:15:20.675Z",
-  "updatedAt": "2026-12-07T09:15:20.675Z"
+  "updatedAt": "2026-12-07T09:15:20.675Z",
+  "lastVerified": "2026-12-07T11:24:42.938Z",
+  "qualityScore": 52
 }

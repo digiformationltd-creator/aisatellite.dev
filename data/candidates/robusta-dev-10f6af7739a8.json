@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://home.robusta.dev/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-07T09:15:20.673Z",
-  "updatedAt": "2026-12-07T09:15:20.673Z"
+  "updatedAt": "2026-12-07T09:15:20.673Z",
+  "lastVerified": "2026-12-07T11:24:52.902Z",
+  "qualityScore": 52
 }

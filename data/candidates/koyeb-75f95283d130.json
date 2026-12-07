@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.koyeb.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-07T09:15:20.677Z",
-  "updatedAt": "2026-12-07T09:15:20.677Z"
+  "updatedAt": "2026-12-07T09:15:20.677Z",
+  "lastVerified": "2026-12-07T11:18:16.229Z",
+  "qualityScore": 52
 }

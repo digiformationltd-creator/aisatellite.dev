@@ -31,7 +31,9 @@
   "evidenceUrls": [
     "https://github.com/DroBov1Tya/dusk_code"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-07T09:15:22.519Z",
-  "updatedAt": "2026-12-07T09:15:22.519Z"
+  "updatedAt": "2026-12-07T09:15:22.519Z",
+  "lastVerified": "2026-12-07T11:12:52.763Z",
+  "qualityScore": 89
 }

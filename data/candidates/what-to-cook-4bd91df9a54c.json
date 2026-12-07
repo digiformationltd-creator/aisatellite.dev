@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://github.com/kassner/whattocook"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-07T09:15:20.715Z",
-  "updatedAt": "2026-12-07T09:15:20.715Z"
+  "updatedAt": "2026-12-07T09:15:20.715Z",
+  "lastVerified": "2026-12-07T11:30:50.076Z",
+  "qualityScore": 55
 }

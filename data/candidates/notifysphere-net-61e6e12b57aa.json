@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://notifysphere.net/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-07T09:15:20.670Z",
-  "updatedAt": "2026-12-07T09:15:20.670Z"
+  "updatedAt": "2026-12-07T09:15:20.670Z",
+  "lastVerified": "2026-12-07T11:21:20.389Z",
+  "qualityScore": 52
 }

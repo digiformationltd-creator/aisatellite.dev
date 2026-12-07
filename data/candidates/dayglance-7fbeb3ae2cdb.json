@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://dayglance.app"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-07T09:15:20.716Z",
-  "updatedAt": "2026-12-07T09:15:20.716Z"
+  "updatedAt": "2026-12-07T09:15:20.716Z",
+  "lastVerified": "2026-12-07T11:11:45.944Z",
+  "qualityScore": 52
 }

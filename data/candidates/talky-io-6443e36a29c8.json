@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://talky.io/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-07T09:15:20.667Z",
-  "updatedAt": "2026-12-07T09:15:20.667Z"
+  "updatedAt": "2026-12-07T09:15:20.667Z",
+  "lastVerified": "2026-12-07T11:28:20.202Z",
+  "qualityScore": 52
 }

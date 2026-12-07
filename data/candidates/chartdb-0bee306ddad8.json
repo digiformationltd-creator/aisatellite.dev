@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://chartdb.io/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-07T09:15:20.710Z",
-  "updatedAt": "2026-12-07T09:15:20.710Z"
+  "updatedAt": "2026-12-07T09:15:20.710Z",
+  "lastVerified": "2026-12-07T11:10:07.348Z",
+  "qualityScore": 52
 }

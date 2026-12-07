@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://aws.amazon.com/codecommit/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-07T09:15:20.662Z",
-  "updatedAt": "2026-12-07T09:15:20.662Z"
+  "updatedAt": "2026-12-07T09:15:20.662Z",
+  "lastVerified": "2026-12-07T11:10:45.228Z",
+  "qualityScore": 52
 }

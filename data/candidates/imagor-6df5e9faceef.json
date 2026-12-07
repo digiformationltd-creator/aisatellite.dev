@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://github.com/cshum/imagor"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-07T09:15:20.715Z",
-  "updatedAt": "2026-12-07T09:15:20.715Z"
+  "updatedAt": "2026-12-07T09:15:20.715Z",
+  "lastVerified": "2026-12-07T11:17:06.916Z",
+  "qualityScore": 55
 }

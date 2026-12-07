@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://publora.com"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-07T09:15:20.665Z",
-  "updatedAt": "2026-12-07T09:15:20.665Z"
+  "updatedAt": "2026-12-07T09:15:20.665Z",
+  "lastVerified": "2026-12-07T11:23:48.636Z",
+  "qualityScore": 52
 }

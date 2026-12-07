@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://disease.sh/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-07T09:15:20.664Z",
-  "updatedAt": "2026-12-07T09:15:20.664Z"
+  "updatedAt": "2026-12-07T09:15:20.664Z",
+  "lastVerified": "2026-12-07T11:12:21.578Z",
+  "qualityScore": 52
 }

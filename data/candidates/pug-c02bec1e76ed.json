@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://pug.sh"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-07T09:15:20.681Z",
-  "updatedAt": "2026-12-07T09:15:20.681Z"
+  "updatedAt": "2026-12-07T09:15:20.681Z",
+  "lastVerified": "2026-12-07T11:23:49.136Z",
+  "qualityScore": 52
 }

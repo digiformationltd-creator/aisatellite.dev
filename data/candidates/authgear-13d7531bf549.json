@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.authgear.com"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-07T09:15:20.669Z",
-  "updatedAt": "2026-12-07T09:15:20.669Z"
+  "updatedAt": "2026-12-07T09:15:20.669Z",
+  "lastVerified": "2026-12-07T11:08:28.723Z",
+  "qualityScore": 52
 }

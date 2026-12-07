@@ -2,7 +2,7 @@
   "id": "ever-gauzy-7edae09db9ec",
   "canonicalUrl": "https://gauzy.co/",
   "name": "Ever Gauzy",
-  "description": "Open business management platform for collaborative, on-demand and sharing economies (ERP/CRM/HRM/ATS/PM). ([Demo](https://demo.gauzy.co), [Source Code](https://github.com/ever-co/ever-gauzy)) `AGPL-3.0` `Docker/Nodejs`",
+  "description": "Open business management platform for collaborative, on-demand and sharing economies (ERP/CRM/HRM/ATS/PM). ([Demo](https://demo.gauzy.co), [Source Code](https://github.com/ever-co/gauzy)) `AGPL-3.0` `Docker/Nodejs`",
   "category": "free-tools",
   "tags": [
     "free-tools",
@@ -15,8 +15,8 @@
     "https://gauzy.co"
   ],
   "status": "verified",
-  "discoveredAt": "2026-12-06T08:24:11.439Z",
-  "updatedAt": "2026-12-06T08:24:11.439Z",
-  "lastVerified": "2026-12-06T10:06:24.460Z",
+  "discoveredAt": "2026-12-07T09:15:20.717Z",
+  "updatedAt": "2026-12-07T09:15:20.717Z",
+  "lastVerified": "2026-12-07T11:13:36.279Z",
   "qualityScore": 52
 }

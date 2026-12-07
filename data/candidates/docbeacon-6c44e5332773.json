@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://docbeacon.io"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-07T09:15:20.681Z",
-  "updatedAt": "2026-12-07T09:15:20.681Z"
+  "updatedAt": "2026-12-07T09:15:20.681Z",
+  "lastVerified": "2026-12-07T11:12:31.661Z",
+  "qualityScore": 52
 }

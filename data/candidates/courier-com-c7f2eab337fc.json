@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.courier.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-07T09:15:20.670Z",
-  "updatedAt": "2026-12-07T09:15:20.670Z"
+  "updatedAt": "2026-12-07T09:15:20.670Z",
+  "lastVerified": "2026-12-07T11:11:20.464Z",
+  "qualityScore": 52
 }

@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://airtrail.johan.ohly.dk"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-07T09:15:20.713Z",
-  "updatedAt": "2026-12-07T09:15:20.713Z"
+  "updatedAt": "2026-12-07T09:15:20.713Z",
+  "lastVerified": "2026-12-07T11:07:37.637Z",
+  "qualityScore": 52
 }

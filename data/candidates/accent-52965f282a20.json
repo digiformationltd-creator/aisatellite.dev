@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.accent.reviews/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-07T09:15:20.716Z",
-  "updatedAt": "2026-12-07T09:15:20.716Z"
+  "updatedAt": "2026-12-07T09:15:20.716Z",
+  "lastVerified": "2026-12-07T11:07:21.299Z",
+  "qualityScore": 52
 }

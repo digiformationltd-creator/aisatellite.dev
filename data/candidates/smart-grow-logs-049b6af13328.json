@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://logs.smart-grow.app/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-07T09:15:20.672Z",
-  "updatedAt": "2026-12-07T09:15:20.672Z"
+  "updatedAt": "2026-12-07T09:15:20.672Z",
+  "lastVerified": "2026-12-07T11:26:44.134Z",
+  "qualityScore": 52
 }

@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://wso2.com/asgardeo"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-07T09:15:20.669Z",
-  "updatedAt": "2026-12-07T09:15:20.669Z"
+  "updatedAt": "2026-12-07T09:15:20.669Z",
+  "lastVerified": "2026-12-07T11:08:23.000Z",
+  "qualityScore": 52
 }

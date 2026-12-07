@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://drupalcommerce.org"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-07T09:15:20.710Z",
-  "updatedAt": "2026-12-07T09:15:20.710Z"
+  "updatedAt": "2026-12-07T09:15:20.710Z",
+  "lastVerified": "2026-12-07T11:12:51.099Z",
+  "qualityScore": 52
 }

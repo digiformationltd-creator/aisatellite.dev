@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://emaillabs.io/en"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-07T09:15:20.674Z",
-  "updatedAt": "2026-12-07T09:15:20.674Z"
+  "updatedAt": "2026-12-07T09:15:20.674Z",
+  "lastVerified": "2026-12-07T11:13:11.704Z",
+  "qualityScore": 52
 }

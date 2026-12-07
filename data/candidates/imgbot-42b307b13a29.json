@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://github.com/marketplace/imgbot"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-07T09:15:20.679Z",
-  "updatedAt": "2026-12-07T09:15:20.679Z"
+  "updatedAt": "2026-12-07T09:15:20.679Z",
+  "lastVerified": "2026-12-07T11:17:07.685Z",
+  "qualityScore": 55
 }

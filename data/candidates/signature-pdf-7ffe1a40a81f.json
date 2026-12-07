@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://github.com/24eme/signaturepdf"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-07T09:15:20.710Z",
-  "updatedAt": "2026-12-07T09:15:20.710Z"
+  "updatedAt": "2026-12-07T09:15:20.710Z",
+  "lastVerified": "2026-12-07T11:26:19.664Z",
+  "qualityScore": 55
 }
