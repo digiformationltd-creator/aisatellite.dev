@@ -1,0 +1,20 @@
+{
+  "id": "formkove-c96ab644d8ec",
+  "canonicalUrl": "https://formkove.com/",
+  "name": "Formkove",
+  "description": "Form backend for HTML and JS forms with AI spam filtering, honeypot and Turnstile support, email notifications, CSV exports, and a hosted MCP server. Free tier includes 300 submissions/month plus a 50-submission trial of AI tags, routing, and integrations (Slack, Teams, Discord, Sheets, webhooks, and more).",
+  "category": "free-tools",
+  "tags": [
+    "free-tools",
+    "free-for-dev"
+  ],
+  "officialUrl": "https://formkove.com/",
+  "freeClassification": "unknown",
+  "freeTierLimitations": [],
+  "evidenceUrls": [
+    "https://formkove.com/"
+  ],
+  "status": "discovered",
+  "discoveredAt": "2026-12-08T11:29:43.437Z",
+  "updatedAt": "2026-12-08T11:29:43.437Z"
+}

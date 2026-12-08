@@ -1,0 +1,37 @@
+{
+  "id": "omni-local-llm-e2277ed8deee",
+  "canonicalUrl": "https://github.com/matteoespo/omni-local-llm",
+  "name": "omni-local-llm",
+  "description": "Which local LLM can your machine run? Find the right GGUF quant for your GPU, download it, and serve Ollama, llama.cpp, vLLM and LM Studio behind one OpenAI-compatible API.",
+  "category": "local-llm",
+  "tags": [
+    "cli",
+    "fastapi",
+    "gguf",
+    "huggingface",
+    "llama-cpp",
+    "llm",
+    "llm-inference",
+    "lm-studio",
+    "local-llm",
+    "ollama",
+    "openai-api",
+    "python",
+    "quantization",
+    "vllm"
+  ],
+  "repositoryUrl": "https://github.com/matteoespo/omni-local-llm",
+  "licenseSpdx": "MIT",
+  "licenseEvidenceUrl": "https://github.com/matteoespo/omni-local-llm/blob/main/LICENSE",
+  "freeClassification": "open_source",
+  "freeTierLimitations": [],
+  "githubStars": 0,
+  "githubForks": 2,
+  "lastRepositoryUpdate": "2026-12-08T11:28:05Z",
+  "evidenceUrls": [
+    "https://github.com/matteoespo/omni-local-llm"
+  ],
+  "status": "discovered",
+  "discoveredAt": "2026-12-08T11:29:45.006Z",
+  "updatedAt": "2026-12-08T11:29:45.006Z"
+}

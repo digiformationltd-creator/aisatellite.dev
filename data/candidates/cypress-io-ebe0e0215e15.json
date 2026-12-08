@@ -14,9 +14,7 @@
   "evidenceUrls": [
     "https://www.cypress.io/"
   ],
-  "status": "verified",
-  "discoveredAt": "2026-12-07T09:15:20.668Z",
-  "updatedAt": "2026-12-07T09:15:20.668Z",
-  "lastVerified": "2026-12-07T11:11:33.643Z",
-  "qualityScore": 52
+  "status": "discovered",
+  "discoveredAt": "2026-12-08T11:29:43.430Z",
+  "updatedAt": "2026-12-08T11:29:43.430Z"
 }

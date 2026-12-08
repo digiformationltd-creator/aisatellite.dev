@@ -1,0 +1,43 @@
+{
+  "id": "ai-rulebook-fd4baeb33653",
+  "canonicalUrl": "https://github.com/anefzaoui/ai-rulebook",
+  "name": "ai-rulebook",
+  "description": "Rules and prompts for AI coding assistants, learned from their mistakes: work rules for one assistant, and one tested prompt per subagent role (24) from ~1,070 real agent runs. Claude Code, Cursor, Copilot, Codex.",
+  "category": "ai-coding",
+  "tags": [
+    "agentic-coding",
+    "ai-agents",
+    "ai-coding",
+    "ai-safety",
+    "best-practices",
+    "claude",
+    "claude-code",
+    "code-review",
+    "codex",
+    "coding-agent",
+    "copilot",
+    "cursor",
+    "developer-tools",
+    "llm",
+    "multi-agent",
+    "prompt-engineering",
+    "prompts",
+    "rules",
+    "subagents",
+    "system-prompt"
+  ],
+  "repositoryUrl": "https://github.com/anefzaoui/ai-rulebook",
+  "licenseSpdx": "CC-BY-4.0",
+  "licenseEvidenceUrl": "https://github.com/anefzaoui/ai-rulebook/blob/main/LICENSE",
+  "freeClassification": "open_source",
+  "freeTierLimitations": [],
+  "githubStars": 15,
+  "githubForks": 4,
+  "lastRepositoryUpdate": "2026-12-08T11:21:00Z",
+  "evidenceUrls": [
+    "https://github.com/anefzaoui/ai-rulebook"
+  ],
+  "status": "discovered",
+  "discoveredAt": "2026-12-08T11:29:45.608Z",
+  "updatedAt": "2026-12-08T11:29:45.608Z"
+}

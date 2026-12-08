@@ -35,9 +35,7 @@
   "evidenceUrls": [
     "https://github.com/wikimint/.github"
   ],
-  "status": "verified",
-  "discoveredAt": "2026-12-07T09:15:21.351Z",
-  "updatedAt": "2026-12-07T09:15:21.351Z",
-  "lastVerified": "2026-12-07T11:15:29.310Z",
-  "qualityScore": 75
+  "status": "discovered",
+  "discoveredAt": "2026-12-08T11:29:44.406Z",
+  "updatedAt": "2026-12-08T11:29:44.406Z"
 }

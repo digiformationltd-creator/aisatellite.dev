@@ -1,0 +1,32 @@
+{
+  "id": "skillbundle-c9889e3aa996",
+  "canonicalUrl": "https://github.com/joncoronel/skillbundle",
+  "name": "skillbundle",
+  "description": "Find and compare AI coding assistant skills, then save them as bundles for your stack.",
+  "category": "ai-coding",
+  "tags": [
+    "agent-skills",
+    "ai-coding",
+    "base-ui",
+    "claude-code",
+    "convex",
+    "cursor",
+    "nextjs"
+  ],
+  "repositoryUrl": "https://github.com/joncoronel/skillbundle",
+  "officialUrl": "https://skillbundle.dev",
+  "documentationUrl": "https://skillbundle.dev",
+  "licenseSpdx": "MIT",
+  "licenseEvidenceUrl": "https://github.com/joncoronel/skillbundle/blob/main/LICENSE",
+  "freeClassification": "open_source",
+  "freeTierLimitations": [],
+  "githubStars": 3,
+  "githubForks": 1,
+  "lastRepositoryUpdate": "2026-12-08T11:29:13Z",
+  "evidenceUrls": [
+    "https://github.com/joncoronel/skillbundle"
+  ],
+  "status": "discovered",
+  "discoveredAt": "2026-12-08T11:29:45.608Z",
+  "updatedAt": "2026-12-08T11:29:45.608Z"
+}

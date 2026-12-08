@@ -14,8 +14,7 @@
   "evidenceUrls": [
     "https://geokeo.com"
   ],
-  "status": "rejected",
-  "discoveredAt": "2026-12-07T09:15:20.680Z",
-  "updatedAt": "2026-12-07T09:15:20.680Z",
-  "rejectionReason": "Canonical link unreachable; No license information provided. Public availability does not imply open source.; Ineligible classification: unknown"
+  "status": "discovered",
+  "discoveredAt": "2026-12-08T11:29:43.441Z",
+  "updatedAt": "2026-12-08T11:29:43.441Z"
 }

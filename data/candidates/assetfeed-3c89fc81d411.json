@@ -1,0 +1,20 @@
+{
+  "id": "assetfeed-3c89fc81d411",
+  "canonicalUrl": "https://assetfeed.com/models",
+  "name": "AssetFeed",
+  "description": "AI text detection, OCR, text embeddings, reranking and finance news classification models. Our free plan includes 100 credits and our AI models in the browser are free for some requests.",
+  "category": "free-tools",
+  "tags": [
+    "free-tools",
+    "free-for-dev"
+  ],
+  "officialUrl": "https://assetfeed.com/models",
+  "freeClassification": "unknown",
+  "freeTierLimitations": [],
+  "evidenceUrls": [
+    "https://assetfeed.com/models"
+  ],
+  "status": "discovered",
+  "discoveredAt": "2026-12-08T11:29:43.427Z",
+  "updatedAt": "2026-12-08T11:29:43.427Z"
+}
