@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-dotnet-pilot-bedb953b6937-guide",
+  "title": "How to Deploy dotnet-pilot in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-dotnet-pilot-production",
+  "category": "ai-coding",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for dotnet-pilot.",
+  "targetKeywords": [
+    "dotnet-pilot",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://github.com/zdanovichnick/dotnet-pilot"
+  ],
+  "priorityScore": 88,
+  "contentGapRationale": "High developer demand for self-hosting dotnet-pilot with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2026-12-08T15:14:03.955Z"
+}

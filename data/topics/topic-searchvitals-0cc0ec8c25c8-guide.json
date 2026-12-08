@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-searchvitals-0cc0ec8c25c8-guide",
+  "title": "How to Deploy SearchVitals in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-searchvitals-production",
+  "category": "free-tools",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for SearchVitals.",
+  "targetKeywords": [
+    "SearchVitals",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://searchvitals.com"
+  ],
+  "priorityScore": 62,
+  "contentGapRationale": "High developer demand for self-hosting SearchVitals with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2026-12-08T15:14:03.957Z"
+}

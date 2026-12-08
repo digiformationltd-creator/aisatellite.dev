@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-skillbundle-c9889e3aa996-guide",
+  "title": "How to Deploy skillbundle in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-skillbundle-production",
+  "category": "ai-coding",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for skillbundle.",
+  "targetKeywords": [
+    "skillbundle",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://github.com/joncoronel/skillbundle"
+  ],
+  "priorityScore": 95,
+  "contentGapRationale": "High developer demand for self-hosting skillbundle with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2026-12-08T15:14:03.957Z"
+}

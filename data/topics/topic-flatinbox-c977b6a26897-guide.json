@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-flatinbox-c977b6a26897-guide",
+  "title": "How to Deploy FlatInbox in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-flatinbox-production",
+  "category": "free-tools",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for FlatInbox.",
+  "targetKeywords": [
+    "FlatInbox",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://flatinbox.com"
+  ],
+  "priorityScore": 62,
+  "contentGapRationale": "High developer demand for self-hosting FlatInbox with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2026-12-08T15:14:03.955Z"
+}

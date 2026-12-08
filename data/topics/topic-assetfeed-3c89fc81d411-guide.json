@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-assetfeed-3c89fc81d411-guide",
+  "title": "How to Deploy AssetFeed in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-assetfeed-production",
+  "category": "free-tools",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for AssetFeed.",
+  "targetKeywords": [
+    "AssetFeed",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://assetfeed.com/models"
+  ],
+  "priorityScore": 62,
+  "contentGapRationale": "High developer demand for self-hosting AssetFeed with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2026-12-08T15:14:03.954Z"
+}

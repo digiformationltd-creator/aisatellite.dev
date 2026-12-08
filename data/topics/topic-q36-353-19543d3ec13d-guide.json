@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-q36-353-19543d3ec13d-guide",
+  "title": "How to Deploy q36-353 in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-q36-353-production",
+  "category": "local-llm",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for q36-353.",
+  "targetKeywords": [
+    "q36-353",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://github.com/pca3-ai/q36-353"
+  ],
+  "priorityScore": 74,
+  "contentGapRationale": "High developer demand for self-hosting q36-353 with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2026-12-08T15:14:03.957Z"
+}
