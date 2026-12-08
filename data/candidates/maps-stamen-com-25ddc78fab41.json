@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://maps.stamen.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-08T11:29:43.441Z",
-  "updatedAt": "2026-12-08T11:29:43.441Z"
+  "updatedAt": "2026-12-08T11:29:43.441Z",
+  "lastVerified": "2026-12-08T13:06:44.791Z",
+  "qualityScore": 52
 }

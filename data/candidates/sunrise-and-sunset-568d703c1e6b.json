@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://sunrisesunset.io/api/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-08T11:29:43.444Z",
-  "updatedAt": "2026-12-08T11:29:43.444Z"
+  "updatedAt": "2026-12-08T11:29:43.444Z",
+  "lastVerified": "2026-12-08T13:13:49.628Z",
+  "qualityScore": 52
 }

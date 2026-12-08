@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://dashy.to/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-08T11:29:43.579Z",
-  "updatedAt": "2026-12-08T11:29:43.579Z"
+  "updatedAt": "2026-12-08T11:29:43.579Z",
+  "lastVerified": "2026-12-08T12:59:15.112Z",
+  "qualityScore": 52
 }

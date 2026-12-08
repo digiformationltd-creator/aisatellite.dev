@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://calendarific.com"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-08T11:29:43.427Z",
-  "updatedAt": "2026-12-08T11:29:43.427Z"
+  "updatedAt": "2026-12-08T11:29:43.427Z",
+  "lastVerified": "2026-12-08T12:57:43.586Z",
+  "qualityScore": 52
 }

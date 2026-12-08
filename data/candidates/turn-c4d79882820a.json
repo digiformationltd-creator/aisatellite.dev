@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://developers.cloudflare.com/calls/turn/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-08T11:29:43.426Z",
-  "updatedAt": "2026-12-08T11:29:43.426Z"
+  "updatedAt": "2026-12-08T11:29:43.426Z",
+  "lastVerified": "2026-12-08T13:15:32.572Z",
+  "qualityScore": 52
 }

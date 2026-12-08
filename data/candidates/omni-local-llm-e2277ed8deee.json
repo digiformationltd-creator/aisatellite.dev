@@ -31,7 +31,9 @@
   "evidenceUrls": [
     "https://github.com/matteoespo/omni-local-llm"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-08T11:29:45.006Z",
-  "updatedAt": "2026-12-08T11:29:45.006Z"
+  "updatedAt": "2026-12-08T11:29:45.006Z",
+  "lastVerified": "2026-12-08T13:08:15.653Z",
+  "qualityScore": 78
 }

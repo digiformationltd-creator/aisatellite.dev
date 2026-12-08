@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://jsontotable.org"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-08T11:29:43.427Z",
-  "updatedAt": "2026-12-08T11:29:43.427Z"
+  "updatedAt": "2026-12-08T11:29:43.427Z",
+  "lastVerified": "2026-12-08T13:04:40.791Z",
+  "qualityScore": 52
 }

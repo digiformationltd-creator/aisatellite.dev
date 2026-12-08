@@ -2,7 +2,7 @@
   "id": "certavert-324bfca484b4",
   "canonicalUrl": "https://certavert.com/monitoring",
   "name": "CertAvert",
-  "description": "Monitor SSL/TLS certificates on any port, checks expiry, chain problems, revocation, host mismatch. Monitor 15 domains free, get expiry notifications, email, Slack or Discord. No credit card required for signup.",
+  "description": "Monitor SSL/TLS certificates on any port, checks expiry, chain problems, revocation, host mismatch. Monitor 25 domains with all features free, get expiry notifications, email, Slack, Teams or Discord. No credit card required for signup.",
   "category": "free-tools",
   "tags": [
     "free-tools",
@@ -15,8 +15,8 @@
     "https://certavert.com/monitoring"
   ],
   "status": "verified",
-  "discoveredAt": "2026-12-07T09:15:20.669Z",
-  "updatedAt": "2026-12-07T09:15:20.669Z",
-  "lastVerified": "2026-12-07T11:09:55.720Z",
+  "discoveredAt": "2026-12-08T11:29:43.431Z",
+  "updatedAt": "2026-12-08T11:29:43.431Z",
+  "lastVerified": "2026-12-08T12:57:52.484Z",
   "qualityScore": 52
 }

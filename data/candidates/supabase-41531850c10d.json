@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://supabase.com"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-08T11:29:43.438Z",
-  "updatedAt": "2026-12-08T11:29:43.438Z"
+  "updatedAt": "2026-12-08T11:29:43.438Z",
+  "lastVerified": "2026-12-08T13:13:50.595Z",
+  "qualityScore": 52
 }

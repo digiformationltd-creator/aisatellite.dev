@@ -26,7 +26,9 @@
   "evidenceUrls": [
     "https://github.com/joncoronel/skillbundle"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-08T11:29:45.608Z",
-  "updatedAt": "2026-12-08T11:29:45.608Z"
+  "updatedAt": "2026-12-08T11:29:45.608Z",
+  "lastVerified": "2026-12-08T13:12:50.112Z",
+  "qualityScore": 89
 }

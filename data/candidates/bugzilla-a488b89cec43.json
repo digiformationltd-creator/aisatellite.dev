@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.bugzilla.org/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-08T11:29:43.581Z",
-  "updatedAt": "2026-12-08T11:29:43.581Z"
+  "updatedAt": "2026-12-08T11:29:43.581Z",
+  "lastVerified": "2026-12-08T12:57:32.815Z",
+  "qualityScore": 52
 }

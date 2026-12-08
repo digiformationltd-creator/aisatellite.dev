@@ -1,0 +1,40 @@
+{
+  "id": "pocketllm-6c9242bbffd1",
+  "canonicalUrl": "https://github.com/blorpleapp/PocketLLM",
+  "name": "PocketLLM",
+  "description": "🚀 A powerful Flutter-based AI chat application that lets you run LLMs directly on your mobile device or connect to local model servers. Features offline model execution, Ollama/LLMStudio integration, and a beautiful modern UI. Privacy-focused, cross-platform, and fully open source.",
+  "category": "local-llm",
+  "tags": [
+    "flutter",
+    "flutter-desktop",
+    "flutter-mobile",
+    "llm",
+    "llm-framework",
+    "llm-inference",
+    "local-llm",
+    "local-llm-integration",
+    "ollama",
+    "ollama-api",
+    "ollama-app",
+    "ollama-gui",
+    "ollama-interface",
+    "ollama-ui",
+    "self-hosted"
+  ],
+  "repositoryUrl": "https://github.com/blorpleapp/PocketLLM",
+  "officialUrl": "https://pocketllm-ai.vercel.app/",
+  "documentationUrl": "https://pocketllm-ai.vercel.app/",
+  "freeClassification": "unknown",
+  "freeTierLimitations": [],
+  "githubStars": 75,
+  "githubForks": 14,
+  "lastRepositoryUpdate": "2026-12-08T10:36:13Z",
+  "evidenceUrls": [
+    "https://github.com/blorpleapp/PocketLLM"
+  ],
+  "status": "verified",
+  "discoveredAt": "2026-12-08T11:29:45.006Z",
+  "updatedAt": "2026-12-08T11:29:45.006Z",
+  "lastVerified": "2026-12-08T13:09:44.789Z",
+  "qualityScore": 77
+}

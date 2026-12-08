@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://otterwiki.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-08T11:29:43.581Z",
-  "updatedAt": "2026-12-08T11:29:43.581Z"
+  "updatedAt": "2026-12-08T11:29:43.581Z",
+  "lastVerified": "2026-12-08T13:08:56.698Z",
+  "qualityScore": 52
 }

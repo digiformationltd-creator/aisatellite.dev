@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://radicale.org/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-08T11:29:43.574Z",
-  "updatedAt": "2026-12-08T11:29:43.574Z"
+  "updatedAt": "2026-12-08T11:29:43.574Z",
+  "lastVerified": "2026-12-08T13:10:37.872Z",
+  "qualityScore": 52
 }

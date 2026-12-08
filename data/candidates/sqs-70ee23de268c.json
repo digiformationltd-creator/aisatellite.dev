@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://aws.amazon.com/sqs/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-08T11:29:43.425Z",
-  "updatedAt": "2026-12-08T11:29:43.425Z"
+  "updatedAt": "2026-12-08T11:29:43.425Z",
+  "lastVerified": "2026-12-08T13:13:27.700Z",
+  "qualityScore": 52
 }

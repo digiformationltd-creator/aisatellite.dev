@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://pingpong.one/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-08T11:29:43.435Z",
-  "updatedAt": "2026-12-08T11:29:43.435Z"
+  "updatedAt": "2026-12-08T11:29:43.435Z",
+  "lastVerified": "2026-12-08T13:09:32.157Z",
+  "qualityScore": 52
 }

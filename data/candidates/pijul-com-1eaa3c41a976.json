@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://pijul.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-08T11:29:43.426Z",
-  "updatedAt": "2026-12-08T11:29:43.426Z"
+  "updatedAt": "2026-12-08T11:29:43.426Z",
+  "lastVerified": "2026-12-08T13:09:28.726Z",
+  "qualityScore": 52
 }

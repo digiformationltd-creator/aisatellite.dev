@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://clerk.com"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-08T11:29:43.432Z",
-  "updatedAt": "2026-12-08T11:29:43.432Z"
+  "updatedAt": "2026-12-08T11:29:43.432Z",
+  "lastVerified": "2026-12-08T12:58:09.369Z",
+  "qualityScore": 52
 }

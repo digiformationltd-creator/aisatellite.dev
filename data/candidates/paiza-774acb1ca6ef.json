@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://paiza.cloud/en/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-08T11:29:43.442Z",
-  "updatedAt": "2026-12-08T11:29:43.442Z"
+  "updatedAt": "2026-12-08T11:29:43.442Z",
+  "lastVerified": "2026-12-08T13:09:08.855Z",
+  "qualityScore": 52
 }

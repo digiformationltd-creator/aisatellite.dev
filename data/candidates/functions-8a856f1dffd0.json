@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://azure.microsoft.com/services/functions/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-08T11:29:43.425Z",
-  "updatedAt": "2026-12-08T11:29:43.425Z"
+  "updatedAt": "2026-12-08T11:29:43.425Z",
+  "lastVerified": "2026-12-08T13:02:02.729Z",
+  "qualityScore": 47
 }

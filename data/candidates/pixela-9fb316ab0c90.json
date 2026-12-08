@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://pixe.la/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-08T11:29:43.428Z",
-  "updatedAt": "2026-12-08T11:29:43.428Z"
+  "updatedAt": "2026-12-08T11:29:43.428Z",
+  "lastVerified": "2026-12-08T13:09:35.565Z",
+  "qualityScore": 52
 }

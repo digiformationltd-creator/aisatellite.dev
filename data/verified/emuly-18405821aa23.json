@@ -1,0 +1,22 @@
+{
+  "id": "emuly-18405821aa23",
+  "canonicalUrl": "https://emuly.xyz/",
+  "name": "Emuly",
+  "description": "Run an Android emulator for free in the cloud. It uses your free GitHub Codespaces allowance.",
+  "category": "free-tools",
+  "tags": [
+    "free-tools",
+    "free-for-dev"
+  ],
+  "officialUrl": "https://emuly.xyz",
+  "freeClassification": "unknown",
+  "freeTierLimitations": [],
+  "evidenceUrls": [
+    "https://emuly.xyz"
+  ],
+  "status": "verified",
+  "discoveredAt": "2026-12-08T11:29:43.430Z",
+  "updatedAt": "2026-12-08T11:29:43.430Z",
+  "lastVerified": "2026-12-08T13:00:38.831Z",
+  "qualityScore": 52
+}

@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://file.cafe/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-08T11:29:43.440Z",
-  "updatedAt": "2026-12-08T11:29:43.440Z"
+  "updatedAt": "2026-12-08T11:29:43.440Z",
+  "lastVerified": "2026-12-08T13:01:15.355Z",
+  "qualityScore": 52
 }

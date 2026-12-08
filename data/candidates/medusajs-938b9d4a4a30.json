@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://medusajs.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-08T11:29:43.576Z",
-  "updatedAt": "2026-12-08T11:29:43.576Z"
+  "updatedAt": "2026-12-08T11:29:43.576Z",
+  "lastVerified": "2026-12-08T13:06:54.503Z",
+  "qualityScore": 52
 }

@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://clicky.com"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-08T11:29:43.443Z",
-  "updatedAt": "2026-12-08T11:29:43.443Z"
+  "updatedAt": "2026-12-08T11:29:43.443Z",
+  "lastVerified": "2026-12-08T12:58:11.011Z",
+  "qualityScore": 52
 }

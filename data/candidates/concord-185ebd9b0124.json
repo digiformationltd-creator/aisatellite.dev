@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.concord.tech/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-08T11:29:43.444Z",
-  "updatedAt": "2026-12-08T11:29:43.444Z"
+  "updatedAt": "2026-12-08T11:29:43.444Z",
+  "lastVerified": "2026-12-08T12:58:45.135Z",
+  "qualityScore": 52
 }

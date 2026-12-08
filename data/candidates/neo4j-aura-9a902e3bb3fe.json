@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://neo4j.com/cloud/aura/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-08T11:29:43.439Z",
-  "updatedAt": "2026-12-08T11:29:43.439Z"
+  "updatedAt": "2026-12-08T11:29:43.439Z",
+  "lastVerified": "2026-12-08T13:07:47.030Z",
+  "qualityScore": 52
 }

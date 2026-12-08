@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.influxdata.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-08T11:29:43.439Z",
-  "updatedAt": "2026-12-08T11:29:43.439Z"
+  "updatedAt": "2026-12-08T11:29:43.439Z",
+  "lastVerified": "2026-12-08T13:04:09.070Z",
+  "qualityScore": 52
 }

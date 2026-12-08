@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://configcat.com"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-08T11:29:43.437Z",
-  "updatedAt": "2026-12-08T11:29:43.437Z"
+  "updatedAt": "2026-12-08T11:29:43.437Z",
+  "lastVerified": "2026-12-08T12:58:46.354Z",
+  "qualityScore": 52
 }

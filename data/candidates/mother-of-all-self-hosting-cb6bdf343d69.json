@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://github.com/mother-of-all-self-hosting/mash-playbook"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-08T11:29:43.580Z",
-  "updatedAt": "2026-12-08T11:29:43.580Z"
+  "updatedAt": "2026-12-08T11:29:43.580Z",
+  "lastVerified": "2026-12-08T13:07:30.158Z",
+  "qualityScore": 55
 }

@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.backblaze.com/b2/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-08T11:29:43.439Z",
-  "updatedAt": "2026-12-08T11:29:43.439Z"
+  "updatedAt": "2026-12-08T11:29:43.439Z",
+  "lastVerified": "2026-12-08T12:57:01.479Z",
+  "qualityScore": 52
 }

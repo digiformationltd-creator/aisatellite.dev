@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://frigate.video/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-08T11:29:43.581Z",
-  "updatedAt": "2026-12-08T11:29:43.581Z"
+  "updatedAt": "2026-12-08T11:29:43.581Z",
+  "lastVerified": "2026-12-08T13:02:01.077Z",
+  "qualityScore": 52
 }

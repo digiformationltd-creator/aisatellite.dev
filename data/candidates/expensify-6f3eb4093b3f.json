@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.expensify.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-08T11:29:43.443Z",
-  "updatedAt": "2026-12-08T11:29:43.443Z"
+  "updatedAt": "2026-12-08T11:29:43.443Z",
+  "lastVerified": "2026-12-08T13:01:03.736Z",
+  "qualityScore": 52
 }

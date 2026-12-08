@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://azure.microsoft.com/services/notification-hubs/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-08T11:29:43.426Z",
-  "updatedAt": "2026-12-08T11:29:43.426Z"
+  "updatedAt": "2026-12-08T11:29:43.426Z",
+  "lastVerified": "2026-12-08T13:08:03.291Z",
+  "qualityScore": 47
 }

@@ -1,0 +1,31 @@
+{
+  "id": "llm-server-controller-78f0ef93c828",
+  "canonicalUrl": "https://github.com/dmitrymaxs/LLM_Server_Controller",
+  "name": "LLM_Server_Controller",
+  "description": "GUI shell for running local LLM on desktop",
+  "category": "local-llm",
+  "tags": [
+    "llm",
+    "llm-agents",
+    "llm-inference",
+    "llm-tools"
+  ],
+  "repositoryUrl": "https://github.com/dmitrymaxs/LLM_Server_Controller",
+  "officialUrl": "https://llm-server.github.io/",
+  "documentationUrl": "https://llm-server.github.io/",
+  "licenseSpdx": "MIT",
+  "licenseEvidenceUrl": "https://github.com/dmitrymaxs/LLM_Server_Controller/blob/main/LICENSE",
+  "freeClassification": "open_source",
+  "freeTierLimitations": [],
+  "githubStars": 0,
+  "githubForks": 0,
+  "lastRepositoryUpdate": "2026-12-08T10:51:27Z",
+  "evidenceUrls": [
+    "https://github.com/dmitrymaxs/LLM_Server_Controller"
+  ],
+  "status": "verified",
+  "discoveredAt": "2026-12-08T11:29:45.006Z",
+  "updatedAt": "2026-12-08T11:29:45.006Z",
+  "lastVerified": "2026-12-08T13:05:53.274Z",
+  "qualityScore": 89
+}

@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://doppio.sh/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-08T11:29:43.427Z",
-  "updatedAt": "2026-12-08T11:29:43.427Z"
+  "updatedAt": "2026-12-08T11:29:43.427Z",
+  "lastVerified": "2026-12-08T13:00:06.139Z",
+  "qualityScore": 52
 }

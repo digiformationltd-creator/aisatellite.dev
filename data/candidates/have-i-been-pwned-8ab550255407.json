@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://haveibeenpwned.com"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-08T11:29:43.431Z",
-  "updatedAt": "2026-12-08T11:29:43.431Z"
+  "updatedAt": "2026-12-08T11:29:43.431Z",
+  "lastVerified": "2026-12-08T13:03:20.211Z",
+  "qualityScore": 52
 }

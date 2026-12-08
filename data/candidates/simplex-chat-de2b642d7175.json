@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://github.com/simplex-chat/simplex-chat"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-08T11:29:43.574Z",
-  "updatedAt": "2026-12-08T11:29:43.574Z"
+  "updatedAt": "2026-12-08T11:29:43.574Z",
+  "lastVerified": "2026-12-08T13:12:39.086Z",
+  "qualityScore": 55
 }

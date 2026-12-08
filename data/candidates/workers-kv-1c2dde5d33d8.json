@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://developers.cloudflare.com/kv"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-08T11:29:43.426Z",
-  "updatedAt": "2026-12-08T11:29:43.426Z"
+  "updatedAt": "2026-12-08T11:29:43.426Z",
+  "lastVerified": "2026-12-08T13:16:52.332Z",
+  "qualityScore": 52
 }

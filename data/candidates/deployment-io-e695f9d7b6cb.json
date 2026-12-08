@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://deployment.io"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-08T11:29:43.426Z",
-  "updatedAt": "2026-12-08T11:29:43.426Z"
+  "updatedAt": "2026-12-08T11:29:43.426Z",
+  "lastVerified": "2026-12-08T12:59:30.575Z",
+  "qualityScore": 52
 }

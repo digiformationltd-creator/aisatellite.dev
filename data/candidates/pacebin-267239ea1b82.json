@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://git.crueter.xyz/crueter/pacebin"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-08T11:29:43.579Z",
-  "updatedAt": "2026-12-08T11:29:43.579Z"
+  "updatedAt": "2026-12-08T11:29:43.579Z",
+  "lastVerified": "2026-12-08T13:09:04.788Z",
+  "qualityScore": 52
 }

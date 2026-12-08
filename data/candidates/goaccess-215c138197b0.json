@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "http://goaccess.io/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-08T11:29:43.573Z",
-  "updatedAt": "2026-12-08T11:29:43.573Z"
+  "updatedAt": "2026-12-08T11:29:43.573Z",
+  "lastVerified": "2026-12-08T13:02:55.253Z",
+  "qualityScore": 52
 }

@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://lastest.cloud"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-08T11:29:43.430Z",
-  "updatedAt": "2026-12-08T11:29:43.430Z"
+  "updatedAt": "2026-12-08T11:29:43.430Z",
+  "lastVerified": "2026-12-08T13:05:14.892Z",
+  "qualityScore": 52
 }

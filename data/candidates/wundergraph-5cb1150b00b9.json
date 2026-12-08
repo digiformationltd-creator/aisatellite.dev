@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://cloud.wundergraph.com"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-08T11:29:43.438Z",
-  "updatedAt": "2026-12-08T11:29:43.438Z"
+  "updatedAt": "2026-12-08T11:29:43.438Z",
+  "lastVerified": "2026-12-08T13:16:55.811Z",
+  "qualityScore": 52
 }

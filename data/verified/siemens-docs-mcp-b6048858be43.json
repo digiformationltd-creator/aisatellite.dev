@@ -28,16 +28,15 @@
   "licenseEvidenceUrl": "https://github.com/Czarnak/siemens-docs-mcp/blob/main/LICENSE",
   "freeClassification": "open_source",
   "freeTierLimitations": [],
-  "githubStars": 2,
+  "githubStars": 3,
   "githubForks": 1,
-  "lastRepositoryUpdate": "2026-11-07T00:31:33Z",
+  "lastRepositoryUpdate": "2026-12-08T05:47:05Z",
   "evidenceUrls": [
     "https://github.com/Czarnak/siemens-docs-mcp"
   ],
   "status": "verified",
-  "discoveredAt": "2026-11-07T06:43:51.899Z",
-  "updatedAt": "2026-11-07T06:43:51.899Z",
-  "lastVerified": "2026-12-07T11:26:18.288Z",
-  "qualityScore": 78,
-  "rejectionReason": "Canonical link unreachable"
+  "discoveredAt": "2026-12-08T11:29:45.608Z",
+  "updatedAt": "2026-12-08T11:29:45.608Z",
+  "lastVerified": "2026-12-08T13:12:31.653Z",
+  "qualityScore": 78
 }

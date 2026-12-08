@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://github.com/brufdev/many-notes"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-08T11:29:43.579Z",
-  "updatedAt": "2026-12-08T11:29:43.579Z"
+  "updatedAt": "2026-12-08T11:29:43.579Z",
+  "lastVerified": "2026-12-08T13:06:44.306Z",
+  "qualityScore": 55
 }
