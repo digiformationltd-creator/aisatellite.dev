@@ -1,0 +1,41 @@
+{
+  "id": "iron-mem-ebca086a75b2",
+  "canonicalUrl": "https://github.com/BMC-INC/Iron-mem",
+  "name": "Iron-mem",
+  "description": "Persistent, source-backed memory for AI coding assistants. Local-first Rust CLI, MCP server, REST API, and governed retrieval.",
+  "category": "ai-coding",
+  "tags": [
+    "ai-coding",
+    "aigovernance",
+    "claude-code",
+    "cli",
+    "context-management",
+    "copilot",
+    "cursor",
+    "developer-tools",
+    "governance",
+    "local-first",
+    "mcp-server",
+    "memory",
+    "rust",
+    "sqlite",
+    "vector-database",
+    "vector-search"
+  ],
+  "repositoryUrl": "https://github.com/BMC-INC/Iron-mem",
+  "officialUrl": "https://github.com/BMC-INC/Iron-mem#readme",
+  "documentationUrl": "https://github.com/BMC-INC/Iron-mem#readme",
+  "licenseSpdx": "Apache-2.0",
+  "licenseEvidenceUrl": "https://github.com/BMC-INC/Iron-mem/blob/main/LICENSE",
+  "freeClassification": "open_source",
+  "freeTierLimitations": [],
+  "githubStars": 6,
+  "githubForks": 0,
+  "lastRepositoryUpdate": "2026-12-09T10:34:10Z",
+  "evidenceUrls": [
+    "https://github.com/BMC-INC/Iron-mem"
+  ],
+  "status": "discovered",
+  "discoveredAt": "2026-12-09T12:11:23.959Z",
+  "updatedAt": "2026-12-09T12:11:23.959Z"
+}

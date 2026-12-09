@@ -31,15 +31,13 @@
   "licenseEvidenceUrl": "https://github.com/opensetlabs/openset-llm/blob/main/LICENSE",
   "freeClassification": "open_source",
   "freeTierLimitations": [],
-  "githubStars": 1928,
-  "githubForks": 186,
-  "lastRepositoryUpdate": "2026-11-27T09:13:10Z",
+  "githubStars": 3605,
+  "githubForks": 417,
+  "lastRepositoryUpdate": "2026-12-09T11:57:20Z",
   "evidenceUrls": [
     "https://github.com/opensetlabs/openset-llm"
   ],
-  "status": "verified",
-  "discoveredAt": "2026-11-27T09:18:01.394Z",
-  "updatedAt": "2026-11-27T09:18:01.394Z",
-  "lastVerified": "2026-12-08T13:08:41.284Z",
-  "qualityScore": 83
+  "status": "discovered",
+  "discoveredAt": "2026-12-09T12:11:23.171Z",
+  "updatedAt": "2026-12-09T12:11:23.171Z"
 }

@@ -14,9 +14,7 @@
   "evidenceUrls": [
     "https://hex.tech/"
   ],
-  "status": "verified",
-  "discoveredAt": "2026-12-08T11:29:43.427Z",
-  "updatedAt": "2026-12-08T11:29:43.427Z",
-  "lastVerified": "2026-12-08T13:03:28.065Z",
-  "qualityScore": 52
+  "status": "discovered",
+  "discoveredAt": "2026-12-09T12:11:21.519Z",
+  "updatedAt": "2026-12-09T12:11:21.519Z"
 }

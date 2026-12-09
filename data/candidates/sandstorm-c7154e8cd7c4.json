@@ -2,7 +2,7 @@
   "id": "sandstorm-c7154e8cd7c4",
   "canonicalUrl": "https://sandstorm.io/",
   "name": "Sandstorm",
-  "description": "Personal server for running apps on your own hardware easily and securely. ([Demo](https://demo.sandstorm.io/), [Source Code](https://github.com/sandstorm-io/sandstorm)) `Apache-2.0` `C++/Shell`",
+  "description": "Personal server for running apps on your own hardware easily and securely. ([Demo](https://demo.sandstorm.io/), [Source Code](https://github.com/sandstorm-org/sandstorm)) `Apache-2.0` `C++/Shell`",
   "category": "free-tools",
   "tags": [
     "free-tools",
@@ -14,9 +14,7 @@
   "evidenceUrls": [
     "https://sandstorm.io/"
   ],
-  "status": "verified",
-  "discoveredAt": "2026-12-08T11:29:43.580Z",
-  "updatedAt": "2026-12-08T11:29:43.580Z",
-  "lastVerified": "2026-12-08T13:11:39.949Z",
-  "qualityScore": 52
+  "status": "discovered",
+  "discoveredAt": "2026-12-09T12:11:21.561Z",
+  "updatedAt": "2026-12-09T12:11:21.561Z"
 }

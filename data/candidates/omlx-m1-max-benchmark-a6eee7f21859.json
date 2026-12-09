@@ -2,7 +2,7 @@
   "id": "omlx-m1-max-benchmark-a6eee7f21859",
   "canonicalUrl": "https://github.com/mahirfatih/omlx-m1-max-benchmark",
   "name": "omlx-m1-max-benchmark",
-  "description": "Benchmark of 10 local LLMs on oMLX (Apple M1 Max, 64 GB): decode throughput, coding correctness, repository analysis, hallucination and red-team, with tuned inference profiles.",
+  "description": "Benchmark of 11 local LLMs on oMLX (Apple M1 Max, 64 GB): decode throughput, coding correctness, repository analysis, hallucination, long-context memory and red-team, with tuned inference profiles.",
   "category": "local-llm",
   "tags": [
     "apple-silicon",
@@ -25,19 +25,19 @@
     "uncensored"
   ],
   "repositoryUrl": "https://github.com/mahirfatih/omlx-m1-max-benchmark",
+  "officialUrl": "https://omlx.ai",
+  "documentationUrl": "https://omlx.ai",
   "licenseSpdx": "MIT",
   "licenseEvidenceUrl": "https://github.com/mahirfatih/omlx-m1-max-benchmark/blob/main/LICENSE",
   "freeClassification": "open_source",
   "freeTierLimitations": [],
   "githubStars": 0,
   "githubForks": 0,
-  "lastRepositoryUpdate": "2026-12-02T22:15:09Z",
+  "lastRepositoryUpdate": "2026-12-09T12:10:29Z",
   "evidenceUrls": [
     "https://github.com/mahirfatih/omlx-m1-max-benchmark"
   ],
-  "status": "verified",
-  "discoveredAt": "2026-12-02T22:15:39.513Z",
-  "updatedAt": "2026-12-02T22:15:39.513Z",
-  "lastVerified": "2026-12-08T13:08:15.219Z",
-  "qualityScore": 78
+  "status": "discovered",
+  "discoveredAt": "2026-12-09T12:11:23.171Z",
+  "updatedAt": "2026-12-09T12:11:23.171Z"
 }

@@ -1,0 +1,20 @@
+{
+  "id": "solta-ff0d3cd3490f",
+  "canonicalUrl": "https://solta.now/",
+  "name": "Solta",
+  "description": "Solta turns a file into a site with its own link. Paste HTML, drop a folder or a PDF, and share it. The MCP connector lets Claude, ChatGPT and any other AI app that supports MCP publish and update sites for you. The free plan includes 2 live sites, 100 MB of storage and uploads up to 10 MB. Publishing works without an account.",
+  "category": "free-tools",
+  "tags": [
+    "free-tools",
+    "free-for-dev"
+  ],
+  "officialUrl": "https://solta.now",
+  "freeClassification": "unknown",
+  "freeTierLimitations": [],
+  "evidenceUrls": [
+    "https://solta.now"
+  ],
+  "status": "discovered",
+  "discoveredAt": "2026-12-09T12:11:21.527Z",
+  "updatedAt": "2026-12-09T12:11:21.527Z"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "ai-statusline-42c3b1d3ddfb",
+  "canonicalUrl": "https://github.com/mstuart/ai-statusline",
+  "name": "ai-statusline",
+  "description": "Customizable status line for AI coding assistants - real-time display of model, tokens, cost, git status, and more",
+  "category": "ai-coding",
+  "tags": [
+    "ai-coding",
+    "claude-code",
+    "cli",
+    "coding-agents",
+    "cost-optimization",
+    "developer-tools",
+    "llm",
+    "monitoring",
+    "rust",
+    "statusline",
+    "terminal",
+    "token-tracking"
+  ],
+  "repositoryUrl": "https://github.com/mstuart/ai-statusline",
+  "licenseSpdx": "MIT",
+  "licenseEvidenceUrl": "https://github.com/mstuart/ai-statusline/blob/main/LICENSE",
+  "freeClassification": "open_source",
+  "freeTierLimitations": [],
+  "githubStars": 0,
+  "githubForks": 0,
+  "lastRepositoryUpdate": "2026-12-09T09:39:02Z",
+  "evidenceUrls": [
+    "https://github.com/mstuart/ai-statusline"
+  ],
+  "status": "discovered",
+  "discoveredAt": "2026-12-09T12:11:23.959Z",
+  "updatedAt": "2026-12-09T12:11:23.959Z"
+}

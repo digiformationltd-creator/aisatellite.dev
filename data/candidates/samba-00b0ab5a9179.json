@@ -14,9 +14,7 @@
   "evidenceUrls": [
     "https://www.samba.org/"
   ],
-  "status": "verified",
-  "discoveredAt": "2026-12-08T11:29:43.576Z",
-  "updatedAt": "2026-12-08T11:29:43.576Z",
-  "lastVerified": "2026-12-08T13:11:39.031Z",
-  "qualityScore": 52
+  "status": "discovered",
+  "discoveredAt": "2026-12-09T12:11:21.557Z",
+  "updatedAt": "2026-12-09T12:11:21.557Z"
 }
