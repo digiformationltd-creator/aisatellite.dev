@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://github.com/spl0k/supysonic"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-09T12:11:21.559Z",
-  "updatedAt": "2026-12-09T12:11:21.559Z"
+  "updatedAt": "2026-12-09T12:11:21.559Z",
+  "lastVerified": "2026-12-09T14:46:49.231Z",
+  "qualityScore": 55
 }

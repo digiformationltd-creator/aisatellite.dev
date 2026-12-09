@@ -14,9 +14,10 @@
   "evidenceUrls": [
     "https://sslip.io/"
   ],
-  "status": "verified",
+  "status": "rejected",
   "discoveredAt": "2026-11-14T07:12:46.630Z",
   "updatedAt": "2026-11-14T07:12:46.630Z",
   "lastVerified": "2026-12-08T13:13:31.042Z",
-  "qualityScore": 52
+  "qualityScore": 52,
+  "rejectionReason": "Canonical link unreachable; No license information provided. Public availability does not imply open source.; Ineligible classification: unknown"
 }

@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.atlassian.com/software/confluence"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-09T12:11:21.527Z",
-  "updatedAt": "2026-12-09T12:11:21.527Z"
+  "updatedAt": "2026-12-09T12:11:21.527Z",
+  "lastVerified": "2026-12-09T14:29:10.687Z",
+  "qualityScore": 52
 }

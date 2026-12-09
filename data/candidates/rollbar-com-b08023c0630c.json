@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://rollbar.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-09T12:11:21.524Z",
-  "updatedAt": "2026-12-09T12:11:21.524Z"
+  "updatedAt": "2026-12-09T12:11:21.524Z",
+  "lastVerified": "2026-12-09T14:43:56.549Z",
+  "qualityScore": 52
 }

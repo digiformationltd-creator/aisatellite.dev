@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://joplinapp.org/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-09T12:11:21.560Z",
-  "updatedAt": "2026-12-09T12:11:21.560Z"
+  "updatedAt": "2026-12-09T12:11:21.560Z",
+  "lastVerified": "2026-12-09T14:36:35.145Z",
+  "qualityScore": 52
 }

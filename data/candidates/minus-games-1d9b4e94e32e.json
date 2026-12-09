@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://accessory.github.io/minus_games_user_guide"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-09T12:11:21.558Z",
-  "updatedAt": "2026-12-09T12:11:21.558Z"
+  "updatedAt": "2026-12-09T12:11:21.558Z",
+  "lastVerified": "2026-12-09T14:39:13.119Z",
+  "qualityScore": 52
 }

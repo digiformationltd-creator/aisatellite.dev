@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.vpn.net/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-09T12:11:21.527Z",
-  "updatedAt": "2026-12-09T12:11:21.527Z"
+  "updatedAt": "2026-12-09T12:11:21.527Z",
+  "lastVerified": "2026-12-09T14:34:36.157Z",
+  "qualityScore": 52
 }

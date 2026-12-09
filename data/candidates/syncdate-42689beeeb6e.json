@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://syncdate.app"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-09T12:11:21.530Z",
-  "updatedAt": "2026-12-09T12:11:21.530Z"
+  "updatedAt": "2026-12-09T12:11:21.530Z",
+  "lastVerified": "2026-12-09T14:47:08.277Z",
+  "qualityScore": 52
 }

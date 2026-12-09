@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://github.com/sharevb/it-tools"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-09T12:11:21.559Z",
-  "updatedAt": "2026-12-09T12:11:21.559Z"
+  "updatedAt": "2026-12-09T12:11:21.559Z",
+  "lastVerified": "2026-12-09T14:36:26.853Z",
+  "qualityScore": 55
 }

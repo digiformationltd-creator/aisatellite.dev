@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://logto.io/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-09T12:11:21.522Z",
-  "updatedAt": "2026-12-09T12:11:21.522Z"
+  "updatedAt": "2026-12-09T12:11:21.522Z",
+  "lastVerified": "2026-12-09T14:38:19.741Z",
+  "qualityScore": 52
 }

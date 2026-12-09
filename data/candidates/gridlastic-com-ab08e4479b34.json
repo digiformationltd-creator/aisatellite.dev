@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.gridlastic.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-09T12:11:21.521Z",
-  "updatedAt": "2026-12-09T12:11:21.521Z"
+  "updatedAt": "2026-12-09T12:11:21.521Z",
+  "lastVerified": "2026-12-09T14:34:21.055Z",
+  "qualityScore": 52
 }

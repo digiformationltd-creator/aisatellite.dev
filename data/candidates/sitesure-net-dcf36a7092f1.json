@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://sitesure.net"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-09T12:11:21.524Z",
-  "updatedAt": "2026-12-09T12:11:21.524Z"
+  "updatedAt": "2026-12-09T12:11:21.524Z",
+  "lastVerified": "2026-12-09T14:45:30.524Z",
+  "qualityScore": 52
 }

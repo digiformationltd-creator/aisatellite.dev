@@ -21,15 +21,15 @@
   "licenseEvidenceUrl": "https://github.com/hudagraph/app-quality/blob/main/LICENSE",
   "freeClassification": "open_source",
   "freeTierLimitations": [],
-  "githubStars": 0,
-  "githubForks": 0,
-  "lastRepositoryUpdate": "2026-11-28T08:26:08Z",
+  "githubStars": 33,
+  "githubForks": 4,
+  "lastRepositoryUpdate": "2026-12-09T10:30:26Z",
   "evidenceUrls": [
     "https://github.com/hudagraph/app-quality"
   ],
   "status": "verified",
-  "discoveredAt": "2026-11-28T08:35:22.759Z",
-  "updatedAt": "2026-11-28T08:35:22.759Z",
-  "lastVerified": "2026-12-08T12:56:27.430Z",
-  "qualityScore": 78
+  "discoveredAt": "2026-12-09T12:11:23.959Z",
+  "updatedAt": "2026-12-09T12:11:23.959Z",
+  "lastVerified": "2026-12-09T14:26:31.267Z",
+  "qualityScore": 80
 }

@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://virgilsecurity.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-09T12:11:21.522Z",
-  "updatedAt": "2026-12-09T12:11:21.522Z"
+  "updatedAt": "2026-12-09T12:11:21.522Z",
+  "lastVerified": "2026-12-09T14:49:25.077Z",
+  "qualityScore": 52
 }

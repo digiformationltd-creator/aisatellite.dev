@@ -2,7 +2,7 @@
   "id": "ragon-afd180b2c148",
   "canonicalUrl": "https://github.com/dreamference/ragon",
   "name": "ragon",
-  "description": "Frontier AI on hardware you own. Open-source coding agent that runs fully local on DGX Spark and compatible machines.",
+  "description": "Frontier AI on hardware you own. Fully compatible with Claude and OpenAI. An OpenAI Codex fork that runs fully local on DGX Spark and compatible machines.",
   "category": "local-llm",
   "tags": [
     "ai-agent",
@@ -27,15 +27,15 @@
   "licenseEvidenceUrl": "https://github.com/dreamference/ragon/blob/main/LICENSE",
   "freeClassification": "open_source",
   "freeTierLimitations": [],
-  "githubStars": 41,
+  "githubStars": 42,
   "githubForks": 0,
-  "lastRepositoryUpdate": "2026-12-08T11:27:08Z",
+  "lastRepositoryUpdate": "2026-12-09T12:10:11Z",
   "evidenceUrls": [
     "https://github.com/dreamference/ragon"
   ],
   "status": "verified",
-  "discoveredAt": "2026-12-08T11:29:45.006Z",
-  "updatedAt": "2026-12-08T11:29:45.006Z",
-  "lastVerified": "2026-12-08T13:10:39.156Z",
+  "discoveredAt": "2026-12-09T12:11:23.171Z",
+  "updatedAt": "2026-12-09T12:11:23.171Z",
+  "lastVerified": "2026-12-09T14:43:16.257Z",
   "qualityScore": 80
 }

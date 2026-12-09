@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.deeplearning.ai/short-courses/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-09T12:11:21.525Z",
-  "updatedAt": "2026-12-09T12:11:21.525Z"
+  "updatedAt": "2026-12-09T12:11:21.525Z",
+  "lastVerified": "2026-12-09T14:29:55.556Z",
+  "qualityScore": 52
 }

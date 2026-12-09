@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.inspector.dev"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-09T12:11:21.524Z",
-  "updatedAt": "2026-12-09T12:11:21.524Z"
+  "updatedAt": "2026-12-09T12:11:21.524Z",
+  "lastVerified": "2026-12-09T14:36:01.864Z",
+  "qualityScore": 52
 }

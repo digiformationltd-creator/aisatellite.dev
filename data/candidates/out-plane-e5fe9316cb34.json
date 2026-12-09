@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://outplane.com"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-09T12:11:21.527Z",
-  "updatedAt": "2026-12-09T12:11:21.527Z"
+  "updatedAt": "2026-12-09T12:11:21.527Z",
+  "lastVerified": "2026-12-09T14:41:13.954Z",
+  "qualityScore": 52
 }

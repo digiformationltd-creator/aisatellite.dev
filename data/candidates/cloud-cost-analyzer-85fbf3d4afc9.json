@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://cca.dragonfractal.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-09T12:11:21.518Z",
-  "updatedAt": "2026-12-09T12:11:21.518Z"
+  "updatedAt": "2026-12-09T12:11:21.518Z",
+  "lastVerified": "2026-12-09T14:28:40.308Z",
+  "qualityScore": 52
 }

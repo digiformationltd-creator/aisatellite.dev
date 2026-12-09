@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://ofbiz.apache.org/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-09T12:11:21.561Z",
-  "updatedAt": "2026-12-09T12:11:21.561Z"
+  "updatedAt": "2026-12-09T12:11:21.561Z",
+  "lastVerified": "2026-12-09T14:40:17.113Z",
+  "qualityScore": 52
 }

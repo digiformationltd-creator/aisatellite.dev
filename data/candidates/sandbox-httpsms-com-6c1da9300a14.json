@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://sandbox.httpsms.com"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-09T12:11:21.531Z",
-  "updatedAt": "2026-12-09T12:11:21.531Z"
+  "updatedAt": "2026-12-09T12:11:21.531Z",
+  "lastVerified": "2026-12-09T14:44:25.652Z",
+  "qualityScore": 52
 }

@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://ctlogs.dev/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-09T12:11:21.521Z",
-  "updatedAt": "2026-12-09T12:11:21.521Z"
+  "updatedAt": "2026-12-09T12:11:21.521Z",
+  "lastVerified": "2026-12-09T14:29:32.573Z",
+  "qualityScore": 52
 }

@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://codeberg.org/stv0g/gose"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-09T12:11:21.557Z",
-  "updatedAt": "2026-12-09T12:11:21.557Z"
+  "updatedAt": "2026-12-09T12:11:21.557Z",
+  "lastVerified": "2026-12-09T14:34:14.041Z",
+  "qualityScore": 52
 }

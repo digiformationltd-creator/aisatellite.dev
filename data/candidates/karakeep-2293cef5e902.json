@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://karakeep.app/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-09T12:11:21.554Z",
-  "updatedAt": "2026-12-09T12:11:21.554Z"
+  "updatedAt": "2026-12-09T12:11:21.554Z",
+  "lastVerified": "2026-12-09T14:36:50.096Z",
+  "qualityScore": 52
 }

@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://whatthediff.ai"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-09T12:11:21.520Z",
-  "updatedAt": "2026-12-09T12:11:21.520Z"
+  "updatedAt": "2026-12-09T12:11:21.520Z",
+  "lastVerified": "2026-12-09T14:49:57.165Z",
+  "qualityScore": 52
 }

@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://feathery.io"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-09T12:11:21.526Z",
-  "updatedAt": "2026-12-09T12:11:21.526Z"
+  "updatedAt": "2026-12-09T12:11:21.526Z",
+  "lastVerified": "2026-12-09T14:31:58.076Z",
+  "qualityScore": 52
 }

@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://docs.fittrackee.org/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-09T12:11:21.558Z",
-  "updatedAt": "2026-12-09T12:11:21.558Z"
+  "updatedAt": "2026-12-09T12:11:21.558Z",
+  "lastVerified": "2026-12-09T14:32:11.507Z",
+  "qualityScore": 52
 }

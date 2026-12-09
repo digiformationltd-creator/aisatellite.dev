@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://foss.heptapod.net/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-09T12:11:21.518Z",
-  "updatedAt": "2026-12-09T12:11:21.518Z"
+  "updatedAt": "2026-12-09T12:11:21.518Z",
+  "lastVerified": "2026-12-09T14:34:54.306Z",
+  "qualityScore": 52
 }

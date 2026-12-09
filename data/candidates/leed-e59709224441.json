@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://github.com/LeedRSS/Leed"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-09T12:11:21.557Z",
-  "updatedAt": "2026-12-09T12:11:21.557Z"
+  "updatedAt": "2026-12-09T12:11:21.557Z",
+  "lastVerified": "2026-12-09T14:37:17.123Z",
+  "qualityScore": 55
 }

@@ -14,8 +14,10 @@
   "evidenceUrls": [
     "https://onesignal.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-09T12:11:21.527Z",
   "updatedAt": "2026-12-09T12:11:23.960Z",
-  "githubStars": 0
+  "githubStars": 0,
+  "lastVerified": "2026-12-09T14:40:24.656Z",
+  "qualityScore": 52
 }

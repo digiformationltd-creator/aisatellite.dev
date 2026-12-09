@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://zoho.com/cliq"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-09T12:11:21.518Z",
-  "updatedAt": "2026-12-09T12:11:21.518Z"
+  "updatedAt": "2026-12-09T12:11:21.518Z",
+  "lastVerified": "2026-12-09T14:28:38.718Z",
+  "qualityScore": 52
 }

@@ -28,7 +28,9 @@
   "evidenceUrls": [
     "https://github.com/ameztrix-droid/awesome-ai-tools"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-09T12:11:22.360Z",
-  "updatedAt": "2026-12-09T12:11:22.360Z"
+  "updatedAt": "2026-12-09T12:11:22.360Z",
+  "lastVerified": "2026-12-09T14:26:59.868Z",
+  "qualityScore": 89
 }

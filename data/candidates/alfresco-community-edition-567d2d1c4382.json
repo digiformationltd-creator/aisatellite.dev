@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.alfresco.com/products/community/download"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-09T12:11:21.556Z",
-  "updatedAt": "2026-12-09T12:11:21.556Z"
+  "updatedAt": "2026-12-09T12:11:21.556Z",
+  "lastVerified": "2026-12-09T14:25:57.971Z",
+  "qualityScore": 52
 }

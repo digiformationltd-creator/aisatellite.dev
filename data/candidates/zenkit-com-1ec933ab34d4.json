@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://zenkit.com"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-09T12:11:21.528Z",
-  "updatedAt": "2026-12-09T12:11:21.528Z"
+  "updatedAt": "2026-12-09T12:11:21.528Z",
+  "lastVerified": "2026-12-09T14:50:30.776Z",
+  "qualityScore": 52
 }

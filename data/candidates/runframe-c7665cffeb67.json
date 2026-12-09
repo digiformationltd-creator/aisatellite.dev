@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://runframe.io/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-09T12:11:21.524Z",
-  "updatedAt": "2026-12-09T12:11:21.524Z"
+  "updatedAt": "2026-12-09T12:11:21.524Z",
+  "lastVerified": "2026-12-09T14:44:07.379Z",
+  "qualityScore": 52
 }

@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://xcloud.host"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-09T12:11:21.524Z",
-  "updatedAt": "2026-12-09T12:11:21.524Z"
+  "updatedAt": "2026-12-09T12:11:21.524Z",
+  "lastVerified": "2026-12-09T14:50:15.818Z",
+  "qualityScore": 52
 }

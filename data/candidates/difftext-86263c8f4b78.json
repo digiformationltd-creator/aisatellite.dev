@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://difftext.com"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-09T12:11:21.520Z",
-  "updatedAt": "2026-12-09T12:11:21.520Z"
+  "updatedAt": "2026-12-09T12:11:21.520Z",
+  "lastVerified": "2026-12-09T14:30:14.902Z",
+  "qualityScore": 52
 }

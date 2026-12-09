@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://chyrplite.net"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-09T12:11:21.554Z",
-  "updatedAt": "2026-12-09T12:11:21.554Z"
+  "updatedAt": "2026-12-09T12:11:21.554Z",
+  "lastVerified": "2026-12-09T14:28:27.956Z",
+  "qualityScore": 52
 }

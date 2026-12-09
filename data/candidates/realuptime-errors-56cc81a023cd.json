@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://realuptime.io/errors"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-09T12:11:21.524Z",
-  "updatedAt": "2026-12-09T12:11:21.524Z"
+  "updatedAt": "2026-12-09T12:11:21.524Z",
+  "lastVerified": "2026-12-09T14:43:23.638Z",
+  "qualityScore": 52
 }

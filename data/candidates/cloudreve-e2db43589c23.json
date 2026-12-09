@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://cloudreve.org/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-09T12:11:21.557Z",
-  "updatedAt": "2026-12-09T12:11:21.557Z"
+  "updatedAt": "2026-12-09T12:11:21.557Z",
+  "lastVerified": "2026-12-09T14:28:47.728Z",
+  "qualityScore": 52
 }

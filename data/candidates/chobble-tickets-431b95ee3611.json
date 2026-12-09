@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://tickets.chobble.com"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-09T12:11:21.554Z",
-  "updatedAt": "2026-12-09T12:11:21.554Z"
+  "updatedAt": "2026-12-09T12:11:21.554Z",
+  "lastVerified": "2026-12-09T14:28:25.143Z",
+  "qualityScore": 52
 }

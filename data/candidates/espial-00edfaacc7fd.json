@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://github.com/jonschoning/espial"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-09T12:11:21.554Z",
-  "updatedAt": "2026-12-09T12:11:21.554Z"
+  "updatedAt": "2026-12-09T12:11:21.554Z",
+  "lastVerified": "2026-12-09T14:31:39.729Z",
+  "qualityScore": 55
 }

@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://fess.codelibs.org/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-09T12:11:21.561Z",
-  "updatedAt": "2026-12-09T12:11:21.561Z"
+  "updatedAt": "2026-12-09T12:11:21.561Z",
+  "lastVerified": "2026-12-09T14:32:00.991Z",
+  "qualityScore": 52
 }

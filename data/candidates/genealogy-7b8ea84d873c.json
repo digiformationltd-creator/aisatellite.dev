@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://genealogy.kreaweb.be/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-09T12:11:21.558Z",
-  "updatedAt": "2026-12-09T12:11:21.558Z"
+  "updatedAt": "2026-12-09T12:11:21.558Z",
+  "lastVerified": "2026-12-09T14:33:25.265Z",
+  "qualityScore": 52
 }

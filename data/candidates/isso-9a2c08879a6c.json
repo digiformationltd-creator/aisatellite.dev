@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://isso-comments.de/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-09T12:11:21.555Z",
-  "updatedAt": "2026-12-09T12:11:21.555Z"
+  "updatedAt": "2026-12-09T12:11:21.555Z",
+  "lastVerified": "2026-12-09T14:36:26.308Z",
+  "qualityScore": 52
 }

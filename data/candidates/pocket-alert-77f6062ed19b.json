@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://pocketalert.app"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-09T12:11:21.524Z",
-  "updatedAt": "2026-12-09T12:11:21.524Z"
+  "updatedAt": "2026-12-09T12:11:21.524Z",
+  "lastVerified": "2026-12-09T14:42:10.348Z",
+  "qualityScore": 52
 }

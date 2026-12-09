@@ -37,7 +37,9 @@
   "evidenceUrls": [
     "https://github.com/mahirfatih/omlx-m1-max-benchmark"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-09T12:11:23.171Z",
-  "updatedAt": "2026-12-09T12:11:23.171Z"
+  "updatedAt": "2026-12-09T12:11:23.171Z",
+  "lastVerified": "2026-12-09T14:40:21.255Z",
+  "qualityScore": 89
 }

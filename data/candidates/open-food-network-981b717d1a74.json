@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.openfoodnetwork.org/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-09T12:11:21.556Z",
-  "updatedAt": "2026-12-09T12:11:21.556Z"
+  "updatedAt": "2026-12-09T12:11:21.556Z",
+  "lastVerified": "2026-12-09T14:40:35.692Z",
+  "qualityScore": 52
 }

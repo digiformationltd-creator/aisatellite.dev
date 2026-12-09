@@ -29,7 +29,9 @@
   "evidenceUrls": [
     "https://github.com/mstuart/ai-statusline"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-09T12:11:23.959Z",
-  "updatedAt": "2026-12-09T12:11:23.959Z"
+  "updatedAt": "2026-12-09T12:11:23.959Z",
+  "lastVerified": "2026-12-09T14:25:46.783Z",
+  "qualityScore": 78
 }

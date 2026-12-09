@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://smtpfa.st/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-09T12:11:21.526Z",
-  "updatedAt": "2026-12-09T12:11:21.526Z"
+  "updatedAt": "2026-12-09T12:11:21.526Z",
+  "lastVerified": "2026-12-09T14:45:41.234Z",
+  "qualityScore": 52
 }

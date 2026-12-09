@@ -1,0 +1,30 @@
+{
+  "id": "limbo-492c6f535f56",
+  "canonicalUrl": "https://github.com/ITERFORM/Limbo",
+  "name": "Limbo",
+  "description": "From-scratch C++20/CUDA inference engine for consumer hardware. Runs models beyond VRAM limits through native quantized execution, unified CPU/GPU memory planning, long-context serving and verified speculative decoding. Built for Ariadne. No external inference runtime. Limbo makes constrained hardware capable of more than its VRAM suggests.",
+  "category": "local-llm",
+  "tags": [
+    "agent-orchestration",
+    "agentic",
+    "llm",
+    "llm-evaluation",
+    "llm-inference",
+    "llm-tools",
+    "local"
+  ],
+  "repositoryUrl": "https://github.com/ITERFORM/Limbo",
+  "freeClassification": "unknown",
+  "freeTierLimitations": [],
+  "githubStars": 3,
+  "githubForks": 1,
+  "lastRepositoryUpdate": "2026-12-09T10:57:38Z",
+  "evidenceUrls": [
+    "https://github.com/ITERFORM/Limbo"
+  ],
+  "status": "verified",
+  "discoveredAt": "2026-12-09T12:11:23.171Z",
+  "updatedAt": "2026-12-09T12:11:23.171Z",
+  "lastVerified": "2026-12-09T14:37:34.179Z",
+  "qualityScore": 64
+}

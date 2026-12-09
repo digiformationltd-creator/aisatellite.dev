@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://paca-ai.org"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-09T12:11:21.561Z",
-  "updatedAt": "2026-12-09T12:11:21.561Z"
+  "updatedAt": "2026-12-09T12:11:21.561Z",
+  "lastVerified": "2026-12-09T14:41:22.248Z",
+  "qualityScore": 52
 }

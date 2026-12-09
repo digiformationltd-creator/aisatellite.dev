@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.suprsend.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-09T12:11:21.524Z",
-  "updatedAt": "2026-12-09T12:11:21.524Z"
+  "updatedAt": "2026-12-09T12:11:21.524Z",
+  "lastVerified": "2026-12-09T14:46:48.686Z",
+  "qualityScore": 52
 }

@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://g3-project.readthedocs.io/projects/g3proxy/en/latest/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-09T12:11:21.561Z",
-  "updatedAt": "2026-12-09T12:11:21.561Z"
+  "updatedAt": "2026-12-09T12:11:21.561Z",
+  "lastVerified": "2026-12-09T14:33:12.260Z",
+  "qualityScore": 52
 }

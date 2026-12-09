@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://github.com/psi-4ward/psitransfer"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-09T12:11:21.557Z",
-  "updatedAt": "2026-12-09T12:11:21.557Z"
+  "updatedAt": "2026-12-09T12:11:21.557Z",
+  "lastVerified": "2026-12-09T14:42:42.801Z",
+  "qualityScore": 55
 }

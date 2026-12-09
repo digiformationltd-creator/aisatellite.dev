@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://codehooks.io/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-09T12:11:21.527Z",
-  "updatedAt": "2026-12-09T12:11:21.527Z"
+  "updatedAt": "2026-12-09T12:11:21.527Z",
+  "lastVerified": "2026-12-09T14:28:57.844Z",
+  "qualityScore": 52
 }

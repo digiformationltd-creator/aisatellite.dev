@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://inboxkitten.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-09T12:11:21.525Z",
-  "updatedAt": "2026-12-09T12:11:21.525Z"
+  "updatedAt": "2026-12-09T12:11:21.525Z",
+  "lastVerified": "2026-12-09T14:35:57.426Z",
+  "qualityScore": 52
 }

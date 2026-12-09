@@ -1,0 +1,43 @@
+{
+  "id": "qwanto-6539e891253f",
+  "canonicalUrl": "https://github.com/SaifHu98/Qwanto",
+  "name": "Qwanto",
+  "description": "Verifiable tiered-memory (VRAM → RAM → NVMe mmap) local LLM runtime in C11 & CUDA. Runs .qwn, split .gguf (35B–55B MoE+PLE on 12 GB VRAM), & HuggingFace models with CUDA Graphs, AVX-512 VNNI, OpenAI/Anthropic APIs & fail-closed SHA-256.",
+  "category": "local-llm",
+  "tags": [
+    "anthropic-api",
+    "avx2",
+    "avx512",
+    "c",
+    "cuda",
+    "cuda-graphs",
+    "gguf",
+    "llm-inference",
+    "local-llm",
+    "mmap",
+    "moe",
+    "nvme-mmap",
+    "openai-api",
+    "openai-compatible",
+    "quantization",
+    "react",
+    "safetensors",
+    "tiered-memory"
+  ],
+  "repositoryUrl": "https://github.com/SaifHu98/Qwanto",
+  "licenseSpdx": "Apache-2.0",
+  "licenseEvidenceUrl": "https://github.com/SaifHu98/Qwanto/blob/main/LICENSE",
+  "freeClassification": "open_source",
+  "freeTierLimitations": [],
+  "githubStars": 2,
+  "githubForks": 0,
+  "lastRepositoryUpdate": "2026-12-09T11:11:29Z",
+  "evidenceUrls": [
+    "https://github.com/SaifHu98/Qwanto"
+  ],
+  "status": "verified",
+  "discoveredAt": "2026-12-09T12:11:23.171Z",
+  "updatedAt": "2026-12-09T12:11:23.171Z",
+  "lastVerified": "2026-12-09T14:43:10.750Z",
+  "qualityScore": 78
+}

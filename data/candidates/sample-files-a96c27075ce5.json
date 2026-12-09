@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://mzeeshan.me/tools/sample-files"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-09T12:11:21.521Z",
-  "updatedAt": "2026-12-09T12:11:21.521Z"
+  "updatedAt": "2026-12-09T12:11:21.521Z",
+  "lastVerified": "2026-12-09T14:44:25.374Z",
+  "qualityScore": 52
 }

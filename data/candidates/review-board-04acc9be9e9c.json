@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.reviewboard.org/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-09T12:11:21.562Z",
-  "updatedAt": "2026-12-09T12:11:21.562Z"
+  "updatedAt": "2026-12-09T12:11:21.562Z",
+  "lastVerified": "2026-12-09T14:43:48.821Z",
+  "qualityScore": 52
 }

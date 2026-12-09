@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://360username.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-09T12:11:21.522Z",
-  "updatedAt": "2026-12-09T12:11:21.522Z"
+  "updatedAt": "2026-12-09T12:11:21.522Z",
+  "lastVerified": "2026-12-09T14:25:22.196Z",
+  "qualityScore": 52
 }

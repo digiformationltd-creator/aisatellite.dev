@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.stumpapp.dev"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-09T12:11:21.557Z",
-  "updatedAt": "2026-12-09T12:11:21.557Z"
+  "updatedAt": "2026-12-09T12:11:21.557Z",
+  "lastVerified": "2026-12-09T14:46:34.138Z",
+  "qualityScore": 52
 }
