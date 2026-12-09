@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-developerai-stack-ee197f666d75-guide",
+  "title": "How to Deploy DeveloperAI-Stack in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-developerai-stack-production",
+  "category": "free-ai-tools",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for DeveloperAI-Stack.",
+  "targetKeywords": [
+    "DeveloperAI-Stack",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://github.com/harshal2007-tech/DeveloperAI-Stack"
+  ],
+  "priorityScore": 85,
+  "contentGapRationale": "High developer demand for self-hosting DeveloperAI-Stack with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2026-12-09T17:41:43.946Z"
+}

@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-eie-c62593c8ad95-guide",
+  "title": "How to Deploy EIE in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-eie-production",
+  "category": "local-llm",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for EIE.",
+  "targetKeywords": [
+    "EIE",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://github.com/ELYNE-CORP/EIE"
+  ],
+  "priorityScore": 95,
+  "contentGapRationale": "High developer demand for self-hosting EIE with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2026-12-09T17:41:43.946Z"
+}

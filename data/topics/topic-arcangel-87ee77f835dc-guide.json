@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-arcangel-87ee77f835dc-guide",
+  "title": "How to Deploy arcangel in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-arcangel-production",
+  "category": "local-llm",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for arcangel.",
+  "targetKeywords": [
+    "arcangel",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://github.com/itstxl/arcangel"
+  ],
+  "priorityScore": 90,
+  "contentGapRationale": "High developer demand for self-hosting arcangel with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2026-12-09T17:41:43.945Z"
+}

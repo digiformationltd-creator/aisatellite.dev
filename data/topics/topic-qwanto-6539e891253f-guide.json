@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-qwanto-6539e891253f-guide",
+  "title": "How to Deploy Qwanto in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-qwanto-production",
+  "category": "local-llm",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for Qwanto.",
+  "targetKeywords": [
+    "Qwanto",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://github.com/SaifHu98/Qwanto"
+  ],
+  "priorityScore": 88,
+  "contentGapRationale": "High developer demand for self-hosting Qwanto with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2026-12-09T17:41:43.949Z"
+}

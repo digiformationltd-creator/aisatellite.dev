@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-omni-local-llm-e2277ed8deee-guide",
+  "title": "How to Deploy omni-local-llm in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-omni-local-llm-production",
+  "category": "local-llm",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for omni-local-llm.",
+  "targetKeywords": [
+    "omni-local-llm",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://github.com/matteoespo/omni-local-llm"
+  ],
+  "priorityScore": 88,
+  "contentGapRationale": "High developer demand for self-hosting omni-local-llm with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2026-12-09T17:41:43.949Z"
+}

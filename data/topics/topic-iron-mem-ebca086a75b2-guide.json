@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-iron-mem-ebca086a75b2-guide",
+  "title": "How to Deploy Iron-mem in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-iron-mem-production",
+  "category": "ai-coding",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for Iron-mem.",
+  "targetKeywords": [
+    "Iron-mem",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://github.com/BMC-INC/Iron-mem"
+  ],
+  "priorityScore": 95,
+  "contentGapRationale": "High developer demand for self-hosting Iron-mem with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2026-12-09T17:41:43.947Z"
+}

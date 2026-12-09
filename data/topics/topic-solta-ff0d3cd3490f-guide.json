@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-solta-ff0d3cd3490f-guide",
+  "title": "How to Deploy Solta in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-solta-production",
+  "category": "free-tools",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for Solta.",
+  "targetKeywords": [
+    "Solta",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://solta.now"
+  ],
+  "priorityScore": 62,
+  "contentGapRationale": "High developer demand for self-hosting Solta with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2026-12-09T17:41:43.950Z"
+}

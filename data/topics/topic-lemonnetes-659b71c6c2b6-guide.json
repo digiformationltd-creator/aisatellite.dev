@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-lemonnetes-659b71c6c2b6-guide",
+  "title": "How to Deploy lemonnetes in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-lemonnetes-production",
+  "category": "local-llm",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for lemonnetes.",
+  "targetKeywords": [
+    "lemonnetes",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://github.com/lemonade-sdk/lemonnetes"
+  ],
+  "priorityScore": 88,
+  "contentGapRationale": "High developer demand for self-hosting lemonnetes with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2026-12-09T17:41:43.948Z"
+}

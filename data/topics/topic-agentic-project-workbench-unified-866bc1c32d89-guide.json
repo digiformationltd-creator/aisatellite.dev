@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-agentic-project-workbench-unified-866bc1c32d89-guide",
+  "title": "How to Deploy agentic-project-workbench-unified in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-agentic-project-workbench-unified-production",
+  "category": "ai-coding",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for agentic-project-workbench-unified.",
+  "targetKeywords": [
+    "agentic-project-workbench-unified",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://github.com/minseane/agentic-project-workbench-unified"
+  ],
+  "priorityScore": 88,
+  "contentGapRationale": "High developer demand for self-hosting agentic-project-workbench-unified with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2026-12-09T17:41:43.945Z"
+}
