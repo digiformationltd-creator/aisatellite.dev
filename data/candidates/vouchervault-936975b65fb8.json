@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://github.com/l4rm4nd/VoucherVault"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-10T14:56:34.996Z",
-  "updatedAt": "2026-12-10T14:56:34.996Z"
+  "updatedAt": "2026-12-10T14:56:34.996Z",
+  "lastVerified": "2026-12-10T16:57:38.814Z",
+  "qualityScore": 55
 }

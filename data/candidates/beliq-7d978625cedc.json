@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://beliq.eu"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-10T14:56:34.850Z",
-  "updatedAt": "2026-12-10T14:56:34.850Z"
+  "updatedAt": "2026-12-10T14:56:34.850Z",
+  "lastVerified": "2026-12-10T16:33:12.379Z",
+  "qualityScore": 52
 }

@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://cal.diy/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-10T14:56:34.993Z",
-  "updatedAt": "2026-12-10T14:56:34.993Z"
+  "updatedAt": "2026-12-10T14:56:34.993Z",
+  "lastVerified": "2026-12-10T16:33:57.268Z",
+  "qualityScore": 52
 }

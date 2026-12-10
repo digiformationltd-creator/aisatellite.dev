@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://uiverify.ai"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-10T14:56:34.852Z",
-  "updatedAt": "2026-12-10T14:56:34.852Z"
+  "updatedAt": "2026-12-10T14:56:34.852Z",
+  "lastVerified": "2026-12-10T16:56:59.235Z",
+  "qualityScore": 52
 }

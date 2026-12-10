@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://depado.github.io/goploader/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-10T14:56:34.995Z",
-  "updatedAt": "2026-12-10T14:56:34.995Z"
+  "updatedAt": "2026-12-10T14:56:34.995Z",
+  "lastVerified": "2026-12-10T16:40:43.293Z",
+  "qualityScore": 52
 }

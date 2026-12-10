@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://github.com/seaweedfs/seaweedfs"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-10T14:56:34.994Z",
-  "updatedAt": "2026-12-10T14:56:34.994Z"
+  "updatedAt": "2026-12-10T14:56:34.994Z",
+  "lastVerified": "2026-12-10T16:52:24.639Z",
+  "qualityScore": 55
 }

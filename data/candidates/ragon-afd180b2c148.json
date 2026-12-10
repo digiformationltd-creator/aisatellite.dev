@@ -33,7 +33,9 @@
   "evidenceUrls": [
     "https://github.com/dreamference/ragon"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-10T14:56:36.354Z",
-  "updatedAt": "2026-12-10T14:56:36.354Z"
+  "updatedAt": "2026-12-10T14:56:36.354Z",
+  "lastVerified": "2026-12-10T16:50:39.657Z",
+  "qualityScore": 80
 }

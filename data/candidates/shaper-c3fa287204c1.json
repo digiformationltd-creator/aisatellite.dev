@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://taleshape.com/shaper/docs"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-10T14:56:34.993Z",
-  "updatedAt": "2026-12-10T14:56:34.993Z"
+  "updatedAt": "2026-12-10T14:56:34.993Z",
+  "lastVerified": "2026-12-10T16:52:47.793Z",
+  "qualityScore": 52
 }

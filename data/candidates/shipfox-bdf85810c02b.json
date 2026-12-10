@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.shipfox.io/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-10T14:56:34.852Z",
-  "updatedAt": "2026-12-10T14:56:34.852Z"
+  "updatedAt": "2026-12-10T14:56:34.852Z",
+  "lastVerified": "2026-12-10T16:52:54.356Z",
+  "qualityScore": 52
 }

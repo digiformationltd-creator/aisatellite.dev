@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://github.com/BaldissaraMatheus/Tasks.md"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-10T14:56:34.998Z",
-  "updatedAt": "2026-12-10T14:56:34.998Z"
+  "updatedAt": "2026-12-10T14:56:34.998Z",
+  "lastVerified": "2026-12-10T16:55:23.094Z",
+  "qualityScore": 55
 }

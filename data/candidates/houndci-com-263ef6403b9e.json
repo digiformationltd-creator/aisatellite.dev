@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://houndci.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-10T14:56:34.852Z",
-  "updatedAt": "2026-12-10T14:56:34.852Z"
+  "updatedAt": "2026-12-10T14:56:34.852Z",
+  "lastVerified": "2026-12-10T16:41:35.556Z",
+  "qualityScore": 52
 }

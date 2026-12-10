@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://digiwall.app/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-10T14:56:34.995Z",
-  "updatedAt": "2026-12-10T14:56:34.995Z"
+  "updatedAt": "2026-12-10T14:56:34.995Z",
+  "lastVerified": "2026-12-10T16:36:43.793Z",
+  "qualityScore": 52
 }

@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://developer.here.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-10T14:56:34.860Z",
-  "updatedAt": "2026-12-10T14:56:34.860Z"
+  "updatedAt": "2026-12-10T14:56:34.860Z",
+  "lastVerified": "2026-12-10T16:41:15.575Z",
+  "qualityScore": 52
 }

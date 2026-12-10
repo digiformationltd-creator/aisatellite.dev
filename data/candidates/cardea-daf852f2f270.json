@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://github.com/hectorm/cardea"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-10T14:56:34.997Z",
-  "updatedAt": "2026-12-10T14:56:34.997Z"
+  "updatedAt": "2026-12-10T14:56:34.997Z",
+  "lastVerified": "2026-12-10T16:34:04.058Z",
+  "qualityScore": 55
 }

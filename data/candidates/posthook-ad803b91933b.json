@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://posthook.io"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-10T14:56:34.851Z",
-  "updatedAt": "2026-12-10T14:56:34.851Z"
+  "updatedAt": "2026-12-10T14:56:34.851Z",
+  "lastVerified": "2026-12-10T16:49:37.939Z",
+  "qualityScore": 52
 }

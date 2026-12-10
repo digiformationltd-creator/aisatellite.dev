@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://mobilizon.org"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-10T14:56:34.997Z",
-  "updatedAt": "2026-12-10T14:56:34.997Z"
+  "updatedAt": "2026-12-10T14:56:34.997Z",
+  "lastVerified": "2026-12-10T16:46:14.652Z",
+  "qualityScore": 52
 }

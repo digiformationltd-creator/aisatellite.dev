@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.lazarus-ide.org/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-10T14:56:34.861Z",
-  "updatedAt": "2026-12-10T14:56:34.861Z"
+  "updatedAt": "2026-12-10T14:56:34.861Z",
+  "lastVerified": "2026-12-10T16:43:40.945Z",
+  "qualityScore": 52
 }

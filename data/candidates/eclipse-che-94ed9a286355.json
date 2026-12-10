@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.eclipse.org/che/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-10T14:56:34.997Z",
-  "updatedAt": "2026-12-10T14:56:34.997Z"
+  "updatedAt": "2026-12-10T14:56:34.997Z",
+  "lastVerified": "2026-12-10T16:37:26.861Z",
+  "qualityScore": 52
 }

@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://azure.microsoft.com/services/storage/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-10T14:56:34.849Z",
-  "updatedAt": "2026-12-10T14:56:34.849Z"
+  "updatedAt": "2026-12-10T14:56:34.849Z",
+  "lastVerified": "2026-12-10T16:54:34.132Z",
+  "qualityScore": 52
 }

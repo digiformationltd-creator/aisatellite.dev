@@ -24,7 +24,9 @@
   "evidenceUrls": [
     "https://github.com/821869798/aitoolplus"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-10T14:56:37.010Z",
-  "updatedAt": "2026-12-10T14:56:37.010Z"
+  "updatedAt": "2026-12-10T14:56:37.010Z",
+  "lastVerified": "2026-12-10T16:31:34.356Z",
+  "qualityScore": 64
 }

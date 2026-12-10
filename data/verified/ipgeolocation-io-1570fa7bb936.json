@@ -1,0 +1,23 @@
+{
+  "id": "ipgeolocation-io-1570fa7bb936",
+  "canonicalUrl": "https://ipgeolocation.io/",
+  "name": "IPGeolocation.io",
+  "description": "The free Developer plan includes 1,000 API credits per day and allows production and commercial use.",
+  "category": "free-tools",
+  "tags": [
+    "free-tools",
+    "free-for-dev"
+  ],
+  "officialUrl": "https://ipgeolocation.io/",
+  "freeClassification": "unknown",
+  "freeTierLimitations": [],
+  "evidenceUrls": [
+    "https://ipgeolocation.io/"
+  ],
+  "status": "verified",
+  "discoveredAt": "2026-12-10T14:56:34.860Z",
+  "updatedAt": "2026-12-10T14:56:37.012Z",
+  "githubStars": 0,
+  "lastVerified": "2026-12-10T16:42:39.140Z",
+  "qualityScore": 52
+}

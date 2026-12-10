@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.alwaysdata.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-10T14:56:34.858Z",
-  "updatedAt": "2026-12-10T14:56:34.858Z"
+  "updatedAt": "2026-12-10T14:56:34.858Z",
+  "lastVerified": "2026-12-10T16:31:46.406Z",
+  "qualityScore": 52
 }

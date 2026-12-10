@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://changedetection.io/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-10T14:56:34.993Z",
-  "updatedAt": "2026-12-10T14:56:34.993Z"
+  "updatedAt": "2026-12-10T14:56:34.993Z",
+  "lastVerified": "2026-12-10T16:34:20.536Z",
+  "qualityScore": 52
 }

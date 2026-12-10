@@ -16,8 +16,10 @@
     "https://rxresu.me",
     "https://rxresu.me/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-10T14:56:34.996Z",
   "updatedAt": "2026-12-10T14:56:37.013Z",
-  "githubStars": 0
+  "githubStars": 0,
+  "lastVerified": "2026-12-10T16:50:43.646Z",
+  "qualityScore": 57
 }

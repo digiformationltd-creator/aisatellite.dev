@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.doczilla.app/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-10T14:56:34.850Z",
-  "updatedAt": "2026-12-10T14:56:34.850Z"
+  "updatedAt": "2026-12-10T14:56:34.850Z",
+  "lastVerified": "2026-12-10T16:37:01.341Z",
+  "qualityScore": 52
 }

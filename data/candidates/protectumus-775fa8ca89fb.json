@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://protectumus.com"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-10T14:56:34.853Z",
-  "updatedAt": "2026-12-10T14:56:34.853Z"
+  "updatedAt": "2026-12-10T14:56:34.853Z",
+  "lastVerified": "2026-12-10T16:49:58.819Z",
+  "qualityScore": 52
 }

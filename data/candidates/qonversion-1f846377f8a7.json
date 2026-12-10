@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://qonversion.io/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-10T14:56:34.861Z",
-  "updatedAt": "2026-12-10T14:56:34.861Z"
+  "updatedAt": "2026-12-10T14:56:34.861Z",
+  "lastVerified": "2026-12-10T16:50:18.476Z",
+  "qualityScore": 52
 }

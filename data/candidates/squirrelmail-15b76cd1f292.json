@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://squirrelmail.org"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-10T14:56:34.993Z",
-  "updatedAt": "2026-12-10T14:56:34.993Z"
+  "updatedAt": "2026-12-10T14:56:34.993Z",
+  "lastVerified": "2026-12-10T16:54:16.075Z",
+  "qualityScore": 52
 }

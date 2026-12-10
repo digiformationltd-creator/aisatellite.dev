@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://heap.io"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-10T14:56:34.861Z",
-  "updatedAt": "2026-12-10T14:56:34.861Z"
+  "updatedAt": "2026-12-10T14:56:34.861Z",
+  "lastVerified": "2026-12-10T16:41:06.430Z",
+  "qualityScore": 52
 }

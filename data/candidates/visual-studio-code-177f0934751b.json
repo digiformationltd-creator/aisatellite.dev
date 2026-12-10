@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://code.visualstudio.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-10T14:56:34.861Z",
-  "updatedAt": "2026-12-10T14:56:34.861Z"
+  "updatedAt": "2026-12-10T14:56:34.861Z",
+  "lastVerified": "2026-12-10T16:57:36.883Z",
+  "qualityScore": 52
 }

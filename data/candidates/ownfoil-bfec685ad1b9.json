@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://github.com/a1ex4/ownfoil"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-10T14:56:34.995Z",
-  "updatedAt": "2026-12-10T14:56:34.995Z"
+  "updatedAt": "2026-12-10T14:56:34.995Z",
+  "lastVerified": "2026-12-10T16:48:31.574Z",
+  "qualityScore": 55
 }

@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://localhero.ai"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-10T14:56:34.855Z",
-  "updatedAt": "2026-12-10T14:56:34.855Z"
+  "updatedAt": "2026-12-10T14:56:34.855Z",
+  "lastVerified": "2026-12-10T16:44:33.681Z",
+  "qualityScore": 52
 }

@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://kanbantool.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-10T14:56:34.859Z",
-  "updatedAt": "2026-12-10T14:56:34.859Z"
+  "updatedAt": "2026-12-10T14:56:34.859Z",
+  "lastVerified": "2026-12-10T16:43:09.989Z",
+  "qualityScore": 52
 }

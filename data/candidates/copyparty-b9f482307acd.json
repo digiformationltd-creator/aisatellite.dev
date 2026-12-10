@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://github.com/9001/copyparty"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-10T14:56:34.995Z",
-  "updatedAt": "2026-12-10T14:56:34.995Z"
+  "updatedAt": "2026-12-10T14:56:34.995Z",
+  "lastVerified": "2026-12-10T16:35:33.309Z",
+  "qualityScore": 55
 }

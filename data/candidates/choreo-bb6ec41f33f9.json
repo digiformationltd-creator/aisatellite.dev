@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://wso2.com/choreo/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-10T14:56:34.858Z",
-  "updatedAt": "2026-12-10T14:56:34.858Z"
+  "updatedAt": "2026-12-10T14:56:34.858Z",
+  "lastVerified": "2026-12-10T16:34:28.727Z",
+  "qualityScore": 52
 }

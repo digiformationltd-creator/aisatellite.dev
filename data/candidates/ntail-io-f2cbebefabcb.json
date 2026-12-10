@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://ntail.io/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-10T14:56:34.855Z",
-  "updatedAt": "2026-12-10T14:56:34.855Z"
+  "updatedAt": "2026-12-10T14:56:34.855Z",
+  "lastVerified": "2026-12-10T16:47:15.136Z",
+  "qualityScore": 52
 }

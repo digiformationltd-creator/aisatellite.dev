@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://gerbera.io/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-10T14:56:34.996Z",
-  "updatedAt": "2026-12-10T14:56:34.996Z"
+  "updatedAt": "2026-12-10T14:56:34.996Z",
+  "lastVerified": "2026-12-10T16:40:02.086Z",
+  "qualityScore": 52
 }

@@ -15,8 +15,10 @@
   "evidenceUrls": [
     "https://hoppscotch.io"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-10T14:56:34.997Z",
   "updatedAt": "2026-12-10T14:56:37.013Z",
-  "githubStars": 0
+  "githubStars": 0,
+  "lastVerified": "2026-12-10T16:41:33.674Z",
+  "qualityScore": 52
 }

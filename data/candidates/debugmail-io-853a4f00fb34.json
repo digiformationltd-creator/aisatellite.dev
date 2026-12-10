@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://debugmail.io/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-10T14:56:34.857Z",
-  "updatedAt": "2026-12-10T14:56:34.857Z"
+  "updatedAt": "2026-12-10T14:56:34.857Z",
+  "lastVerified": "2026-12-10T16:36:13.862Z",
+  "qualityScore": 52
 }

@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.manageengine.com/cloud-siem/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-10T14:56:34.855Z",
-  "updatedAt": "2026-12-10T14:56:34.855Z"
+  "updatedAt": "2026-12-10T14:56:34.855Z",
+  "lastVerified": "2026-12-10T16:45:14.485Z",
+  "qualityScore": 52
 }

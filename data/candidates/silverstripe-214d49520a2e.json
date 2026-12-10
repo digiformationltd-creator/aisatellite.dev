@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.silverstripe.org"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-10T14:56:34.994Z",
-  "updatedAt": "2026-12-10T14:56:34.994Z"
+  "updatedAt": "2026-12-10T14:56:34.994Z",
+  "lastVerified": "2026-12-10T16:53:06.883Z",
+  "qualityScore": 52
 }

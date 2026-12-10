@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://ocw.mit.edu/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-10T14:56:34.856Z",
-  "updatedAt": "2026-12-10T14:56:34.856Z"
+  "updatedAt": "2026-12-10T14:56:34.856Z",
+  "lastVerified": "2026-12-10T16:46:11.244Z",
+  "qualityScore": 52
 }

@@ -1,0 +1,22 @@
+{
+  "id": "onyxcine-pdf-api-0c728022bdd2",
+  "canonicalUrl": "https://onyxcine.com/pdf",
+  "name": "Onyxcine PDF API",
+  "description": "Generate PDFs, screenshots, and OG cards from HTML, Markdown, URLs, or JSON templates. Free tier includes 50 renders/month with 2x rollover, no credit card required.",
+  "category": "free-tools",
+  "tags": [
+    "free-tools",
+    "free-for-dev"
+  ],
+  "officialUrl": "https://onyxcine.com/pdf",
+  "freeClassification": "unknown",
+  "freeTierLimitations": [],
+  "evidenceUrls": [
+    "https://onyxcine.com/pdf"
+  ],
+  "status": "verified",
+  "discoveredAt": "2026-12-10T14:56:34.850Z",
+  "updatedAt": "2026-12-10T14:56:34.850Z",
+  "lastVerified": "2026-12-10T16:47:35.306Z",
+  "qualityScore": 52
+}

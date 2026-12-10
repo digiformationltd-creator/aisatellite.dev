@@ -1,0 +1,36 @@
+{
+  "id": "ps2-retro-nostalgia-e4514e21873f",
+  "canonicalUrl": "https://github.com/braderdin/ps2-retro-nostalgia",
+  "name": "ps2-retro-nostalgia",
+  "description": "Automated multi-platform content & community engagement pipeline in Python and GitHub Actions with isolated SQLite state and stateless local LLM inference.",
+  "category": "local-llm",
+  "tags": [
+    "automation",
+    "automation-tools",
+    "github-actions",
+    "github-actions-ci",
+    "llm-inference",
+    "python",
+    "python-3",
+    "python-script",
+    "python3",
+    "retro-gaming",
+    "retro-gaming-console",
+    "sqlite",
+    "sqlite3"
+  ],
+  "repositoryUrl": "https://github.com/braderdin/ps2-retro-nostalgia",
+  "freeClassification": "unknown",
+  "freeTierLimitations": [],
+  "githubStars": 1,
+  "githubForks": 0,
+  "lastRepositoryUpdate": "2026-12-10T14:55:19Z",
+  "evidenceUrls": [
+    "https://github.com/braderdin/ps2-retro-nostalgia"
+  ],
+  "status": "verified",
+  "discoveredAt": "2026-12-10T14:56:36.354Z",
+  "updatedAt": "2026-12-10T14:56:36.354Z",
+  "lastVerified": "2026-12-10T16:50:02.234Z",
+  "qualityScore": 64
+}

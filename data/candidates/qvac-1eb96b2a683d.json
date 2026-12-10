@@ -39,7 +39,9 @@
   "evidenceUrls": [
     "https://github.com/tetherto/qvac"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-10T14:56:36.354Z",
-  "updatedAt": "2026-12-10T14:56:36.354Z"
+  "updatedAt": "2026-12-10T14:56:36.354Z",
+  "lastVerified": "2026-12-10T16:50:34.400Z",
+  "qualityScore": 92
 }

@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://tilda.cc/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-10T14:56:34.859Z",
-  "updatedAt": "2026-12-10T14:56:34.859Z"
+  "updatedAt": "2026-12-10T14:56:34.859Z",
+  "lastVerified": "2026-12-10T16:55:58.108Z",
+  "qualityScore": 52
 }

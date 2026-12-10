@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://cloudcertprep.io"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-10T14:56:34.856Z",
-  "updatedAt": "2026-12-10T14:56:34.856Z"
+  "updatedAt": "2026-12-10T14:56:34.856Z",
+  "lastVerified": "2026-12-10T16:34:48.576Z",
+  "qualityScore": 52
 }

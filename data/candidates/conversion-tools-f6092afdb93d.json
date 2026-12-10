@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://conversiontools.io/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-10T14:56:34.850Z",
-  "updatedAt": "2026-12-10T14:56:34.850Z"
+  "updatedAt": "2026-12-10T14:56:34.850Z",
+  "lastVerified": "2026-12-10T16:35:29.242Z",
+  "qualityScore": 52
 }

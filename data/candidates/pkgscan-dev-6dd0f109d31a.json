@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://pkgscan.dev"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-10T14:56:34.853Z",
-  "updatedAt": "2026-12-10T14:56:34.853Z"
+  "updatedAt": "2026-12-10T14:56:34.853Z",
+  "lastVerified": "2026-12-10T16:49:17.772Z",
+  "qualityScore": 52
 }

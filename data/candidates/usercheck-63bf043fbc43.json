@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.usercheck.com"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-10T14:56:34.857Z",
-  "updatedAt": "2026-12-10T14:56:34.857Z"
+  "updatedAt": "2026-12-10T14:56:34.857Z",
+  "lastVerified": "2026-12-10T16:57:12.727Z",
+  "qualityScore": 52
 }

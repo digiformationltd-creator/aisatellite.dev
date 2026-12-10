@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://codiga.io/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-10T14:56:34.860Z",
-  "updatedAt": "2026-12-10T14:56:34.860Z"
+  "updatedAt": "2026-12-10T14:56:34.860Z",
+  "lastVerified": "2026-12-10T16:35:08.399Z",
+  "qualityScore": 52
 }

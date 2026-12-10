@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://crystalballmarkets.com/markets/rates-api"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-10T14:56:34.850Z",
-  "updatedAt": "2026-12-10T14:56:34.850Z"
+  "updatedAt": "2026-12-10T14:56:34.850Z",
+  "lastVerified": "2026-12-10T16:35:46.936Z",
+  "qualityScore": 52
 }

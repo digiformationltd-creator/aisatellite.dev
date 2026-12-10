@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://stackrender.io/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-10T14:56:34.994Z",
-  "updatedAt": "2026-12-10T14:56:34.994Z"
+  "updatedAt": "2026-12-10T14:56:34.994Z",
+  "lastVerified": "2026-12-10T16:54:22.588Z",
+  "qualityScore": 52
 }

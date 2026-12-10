@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://writefreely.org"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-10T14:56:34.993Z",
-  "updatedAt": "2026-12-10T14:56:34.993Z"
+  "updatedAt": "2026-12-10T14:56:34.993Z",
+  "lastVerified": "2026-12-10T16:58:29.720Z",
+  "qualityScore": 52
 }
