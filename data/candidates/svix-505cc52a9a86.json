@@ -14,9 +14,7 @@
   "evidenceUrls": [
     "https://www.svix.com/"
   ],
-  "status": "verified",
-  "discoveredAt": "2026-12-09T12:11:21.519Z",
-  "updatedAt": "2026-12-09T12:11:21.519Z",
-  "lastVerified": "2026-12-09T14:46:52.575Z",
-  "qualityScore": 52
+  "status": "discovered",
+  "discoveredAt": "2026-12-10T14:56:34.851Z",
+  "updatedAt": "2026-12-10T14:56:34.851Z"
 }

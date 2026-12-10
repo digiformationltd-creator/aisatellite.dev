@@ -1,0 +1,20 @@
+{
+  "id": "mapmira-com-81084f9c7e10",
+  "canonicalUrl": "https://mapmira.com/",
+  "name": "mapmira.com",
+  "description": "Map tiles, geocoding, routing, and map matching APIs. Free each month: 25,000 map loads, 100,000 raw tiles, 30,000 search units, 20,000 routing units, and 10,000 matching units.",
+  "category": "free-tools",
+  "tags": [
+    "free-tools",
+    "free-for-dev"
+  ],
+  "officialUrl": "https://mapmira.com/",
+  "freeClassification": "unknown",
+  "freeTierLimitations": [],
+  "evidenceUrls": [
+    "https://mapmira.com/"
+  ],
+  "status": "discovered",
+  "discoveredAt": "2026-12-10T14:56:34.860Z",
+  "updatedAt": "2026-12-10T14:56:34.860Z"
+}

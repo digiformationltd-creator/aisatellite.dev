@@ -14,8 +14,7 @@
   "evidenceUrls": [
     "https://wiki.lyrasis.org/display/FF/Fedora+Repository+Home"
   ],
-  "status": "rejected",
-  "discoveredAt": "2026-12-09T12:11:21.557Z",
-  "updatedAt": "2026-12-09T12:11:21.557Z",
-  "rejectionReason": "Canonical link unreachable; No license information provided. Public availability does not imply open source.; Ineligible classification: unknown"
+  "status": "discovered",
+  "discoveredAt": "2026-12-10T14:56:34.994Z",
+  "updatedAt": "2026-12-10T14:56:34.994Z"
 }

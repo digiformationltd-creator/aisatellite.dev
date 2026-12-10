@@ -29,13 +29,11 @@
   "freeTierLimitations": [],
   "githubStars": 8,
   "githubForks": 1,
-  "lastRepositoryUpdate": "2026-12-09T12:09:51Z",
+  "lastRepositoryUpdate": "2026-12-10T14:55:38Z",
   "evidenceUrls": [
     "https://github.com/NodeSpaceAI/nodespace-core"
   ],
-  "status": "verified",
-  "discoveredAt": "2026-12-09T12:11:23.959Z",
-  "updatedAt": "2026-12-09T12:11:23.959Z",
-  "lastVerified": "2026-12-09T14:39:59.296Z",
-  "qualityScore": 75
+  "status": "discovered",
+  "discoveredAt": "2026-12-10T14:56:37.010Z",
+  "updatedAt": "2026-12-10T14:56:37.010Z"
 }

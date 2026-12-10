@@ -1,0 +1,32 @@
+{
+  "id": "asg-harness-e48866bbcf00",
+  "canonicalUrl": "https://github.com/kxngHADES/asg-harness",
+  "name": "asg-harness",
+  "description": "ASG is an agentic harness assistant built in GO that uses LLMs to automate many domains and runs tools. It offers TUI, web dashboard, desktop app, mobile app. Focus is on building robust, tested code while maintaining a visually stunning front-ends with many features, mobile app is cross platform an built with Flutter",
+  "category": "ai-coding",
+  "tags": [
+    "ai-agents",
+    "ai-coding",
+    "ai-tools",
+    "harness",
+    "harness-ai",
+    "harness-engineering",
+    "local-llm"
+  ],
+  "repositoryUrl": "https://github.com/kxngHADES/asg-harness",
+  "officialUrl": "https://asg-harness.ndaedzo.com",
+  "documentationUrl": "https://asg-harness.ndaedzo.com",
+  "licenseSpdx": "Apache-2.0",
+  "licenseEvidenceUrl": "https://github.com/kxngHADES/asg-harness/blob/main/LICENSE",
+  "freeClassification": "open_source",
+  "freeTierLimitations": [],
+  "githubStars": 2,
+  "githubForks": 1,
+  "lastRepositoryUpdate": "2026-12-10T14:46:49Z",
+  "evidenceUrls": [
+    "https://github.com/kxngHADES/asg-harness"
+  ],
+  "status": "discovered",
+  "discoveredAt": "2026-12-10T14:56:37.010Z",
+  "updatedAt": "2026-12-10T14:56:37.010Z"
+}

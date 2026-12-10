@@ -14,9 +14,7 @@
   "evidenceUrls": [
     "https://json2video.com"
   ],
-  "status": "verified",
-  "discoveredAt": "2026-12-09T12:11:21.519Z",
-  "updatedAt": "2026-12-09T12:11:21.519Z",
-  "lastVerified": "2026-12-09T14:36:37.680Z",
-  "qualityScore": 52
+  "status": "discovered",
+  "discoveredAt": "2026-12-10T14:56:34.850Z",
+  "updatedAt": "2026-12-10T14:56:34.850Z"
 }

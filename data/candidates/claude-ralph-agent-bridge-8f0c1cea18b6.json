@@ -30,13 +30,11 @@
   "freeTierLimitations": [],
   "githubStars": 0,
   "githubForks": 0,
-  "lastRepositoryUpdate": "2026-12-03T23:27:39Z",
+  "lastRepositoryUpdate": "2026-12-10T12:42:30Z",
   "evidenceUrls": [
     "https://github.com/victorfs1234/claude-ralph-agent-bridge"
   ],
-  "status": "verified",
-  "discoveredAt": "2026-12-04T01:37:24.348Z",
-  "updatedAt": "2026-12-04T01:37:24.348Z",
-  "lastVerified": "2026-12-09T14:28:32.837Z",
-  "qualityScore": 64
+  "status": "discovered",
+  "discoveredAt": "2026-12-10T14:56:37.010Z",
+  "updatedAt": "2026-12-10T14:56:37.010Z"
 }

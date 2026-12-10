@@ -14,9 +14,7 @@
   "evidenceUrls": [
     "https://github.com/open-wanderer/wanderer"
   ],
-  "status": "verified",
-  "discoveredAt": "2026-12-09T12:11:21.559Z",
-  "updatedAt": "2026-12-09T12:11:21.559Z",
-  "lastVerified": "2026-12-09T14:49:37.660Z",
-  "qualityScore": 55
+  "status": "discovered",
+  "discoveredAt": "2026-12-10T14:56:34.995Z",
+  "updatedAt": "2026-12-10T14:56:34.995Z"
 }

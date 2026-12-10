@@ -33,15 +33,13 @@
   "licenseEvidenceUrl": "https://github.com/tetherto/qvac/blob/main/LICENSE",
   "freeClassification": "open_source",
   "freeTierLimitations": [],
-  "githubStars": 872,
-  "githubForks": 183,
-  "lastRepositoryUpdate": "2026-12-09T12:09:59Z",
+  "githubStars": 902,
+  "githubForks": 185,
+  "lastRepositoryUpdate": "2026-12-10T14:53:06Z",
   "evidenceUrls": [
     "https://github.com/tetherto/qvac"
   ],
-  "status": "verified",
-  "discoveredAt": "2026-12-09T12:11:23.171Z",
-  "updatedAt": "2026-12-09T12:11:23.171Z",
-  "lastVerified": "2026-12-09T14:43:09.834Z",
-  "qualityScore": 92
+  "status": "discovered",
+  "discoveredAt": "2026-12-10T14:56:36.354Z",
+  "updatedAt": "2026-12-10T14:56:36.354Z"
 }

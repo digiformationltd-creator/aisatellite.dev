@@ -25,14 +25,12 @@
   "freeClassification": "open_source",
   "freeTierLimitations": [],
   "githubStars": 5,
-  "githubForks": 0,
-  "lastRepositoryUpdate": "2026-12-01T16:14:41Z",
+  "githubForks": 1,
+  "lastRepositoryUpdate": "2026-12-10T14:40:56Z",
   "evidenceUrls": [
     "https://github.com/zdanovichnick/dotnet-pilot"
   ],
-  "status": "verified",
-  "discoveredAt": "2026-12-01T16:52:15.576Z",
-  "updatedAt": "2026-12-01T16:52:15.576Z",
-  "lastVerified": "2026-12-09T14:30:51.679Z",
-  "qualityScore": 78
+  "status": "discovered",
+  "discoveredAt": "2026-12-10T14:56:37.010Z",
+  "updatedAt": "2026-12-10T14:56:37.010Z"
 }

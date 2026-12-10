@@ -1,0 +1,20 @@
+{
+  "id": "rixl-47e9d8c8ba9c",
+  "canonicalUrl": "https://rixl.com/",
+  "name": "Rixl",
+  "description": "Video, image, and feed media infrastructure API with adaptive HLS transcoding, automatic optimization, analytics, and multi-language SDKs. Free tier ($0/month) includes 50 GB video storage, 1 GB image storage, up to 3 team members, and 100 API calls/hour.",
+  "category": "free-tools",
+  "tags": [
+    "free-tools",
+    "free-for-dev"
+  ],
+  "officialUrl": "https://rixl.com",
+  "freeClassification": "unknown",
+  "freeTierLimitations": [],
+  "evidenceUrls": [
+    "https://rixl.com"
+  ],
+  "status": "discovered",
+  "discoveredAt": "2026-12-10T14:56:34.860Z",
+  "updatedAt": "2026-12-10T14:56:34.860Z"
+}

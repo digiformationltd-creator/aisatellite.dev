@@ -2,7 +2,7 @@
   "id": "evalship-28542dc5b2ab",
   "canonicalUrl": "https://evalship.com/",
   "name": "evalship",
-  "description": "Tests, monitors and optimizes every AI call your product makes, and notifies you when one fails. Free for 1 private repo for 2 users, 5,000 events a month, 30 days of history. Free for public repos.",
+  "description": "Catches issues in your AI prompts and responses: simple monitoring and evals for shipping AI-powered features daily. Free for 1 private repo for 2 users, 250,000 events a month, 30 days of history. Free for public repos.",
   "category": "free-tools",
   "tags": [
     "free-tools",
@@ -14,9 +14,7 @@
   "evidenceUrls": [
     "https://evalship.com"
   ],
-  "status": "verified",
-  "discoveredAt": "2026-12-09T12:11:21.526Z",
-  "updatedAt": "2026-12-09T12:11:21.526Z",
-  "lastVerified": "2026-12-09T14:31:43.045Z",
-  "qualityScore": 52
+  "status": "discovered",
+  "discoveredAt": "2026-12-10T14:56:34.858Z",
+  "updatedAt": "2026-12-10T14:56:34.858Z"
 }

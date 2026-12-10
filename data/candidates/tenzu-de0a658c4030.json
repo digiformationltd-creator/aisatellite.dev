@@ -14,9 +14,7 @@
   "evidenceUrls": [
     "https://tenzu.net/"
   ],
-  "status": "verified",
-  "discoveredAt": "2026-12-09T12:11:21.528Z",
-  "updatedAt": "2026-12-09T12:11:21.528Z",
-  "lastVerified": "2026-12-09T14:47:30.444Z",
-  "qualityScore": 52
+  "status": "discovered",
+  "discoveredAt": "2026-12-10T14:56:34.859Z",
+  "updatedAt": "2026-12-10T14:56:34.859Z"
 }

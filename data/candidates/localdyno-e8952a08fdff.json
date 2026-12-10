@@ -1,0 +1,35 @@
+{
+  "id": "localdyno-e8952a08fdff",
+  "canonicalUrl": "https://github.com/ZReich/localdyno",
+  "name": "localdyno",
+  "description": "OpenAI-compatible Rust proxy and open registry for testing local LLM inference strategies with paired benchmarks.",
+  "category": "local-llm",
+  "tags": [
+    "benchmarking",
+    "inference-proxy",
+    "llama-cpp",
+    "llm-inference",
+    "local-llm",
+    "mcp",
+    "openai-compatible",
+    "quantization",
+    "reproducibility",
+    "rust",
+    "sglang",
+    "vllm"
+  ],
+  "repositoryUrl": "https://github.com/ZReich/localdyno",
+  "officialUrl": "https://zreich.github.io/localdyno/",
+  "documentationUrl": "https://zreich.github.io/localdyno/",
+  "freeClassification": "unknown",
+  "freeTierLimitations": [],
+  "githubStars": 0,
+  "githubForks": 0,
+  "lastRepositoryUpdate": "2026-12-10T14:33:14Z",
+  "evidenceUrls": [
+    "https://github.com/ZReich/localdyno"
+  ],
+  "status": "discovered",
+  "discoveredAt": "2026-12-10T14:56:36.354Z",
+  "updatedAt": "2026-12-10T14:56:36.354Z"
+}

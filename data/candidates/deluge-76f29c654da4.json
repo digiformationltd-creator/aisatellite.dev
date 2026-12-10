@@ -14,9 +14,7 @@
   "evidenceUrls": [
     "https://deluge-torrent.org/"
   ],
-  "status": "verified",
-  "discoveredAt": "2026-12-09T12:11:21.557Z",
-  "updatedAt": "2026-12-09T12:11:21.557Z",
-  "lastVerified": "2026-12-09T14:29:57.951Z",
-  "qualityScore": 52
+  "status": "discovered",
+  "discoveredAt": "2026-12-10T14:56:34.994Z",
+  "updatedAt": "2026-12-10T14:56:34.995Z"
 }
