@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-miniv-local-stack-61ff1422b7d4-guide",
+  "title": "How to Deploy miniv-local-stack in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-miniv-local-stack-production",
+  "category": "local-llm",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for miniv-local-stack.",
+  "targetKeywords": [
+    "miniv-local-stack",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://github.com/n30j0su3/miniv-local-stack"
+  ],
+  "priorityScore": 88,
+  "contentGapRationale": "High developer demand for self-hosting miniv-local-stack with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2026-12-10T19:18:55.413Z"
+}

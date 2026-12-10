@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-viewmend-7a5863b727ef-guide",
+  "title": "How to Deploy ViewMend in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-viewmend-production",
+  "category": "free-tools",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for ViewMend.",
+  "targetKeywords": [
+    "ViewMend",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://viewmend.com/"
+  ],
+  "priorityScore": 62,
+  "contentGapRationale": "High developer demand for self-hosting ViewMend with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2026-12-10T19:18:55.417Z"
+}

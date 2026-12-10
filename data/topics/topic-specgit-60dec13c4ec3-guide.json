@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-specgit-60dec13c4ec3-guide",
+  "title": "How to Deploy specgit in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-specgit-production",
+  "category": "free-tools",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for specgit.",
+  "targetKeywords": [
+    "specgit",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://specgit.com/"
+  ],
+  "priorityScore": 62,
+  "contentGapRationale": "High developer demand for self-hosting specgit with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2026-12-10T19:18:55.414Z"
+}

@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-ps2-retro-nostalgia-e4514e21873f-guide",
+  "title": "How to Deploy ps2-retro-nostalgia in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-ps2-retro-nostalgia-production",
+  "category": "local-llm",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for ps2-retro-nostalgia.",
+  "targetKeywords": [
+    "ps2-retro-nostalgia",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://github.com/braderdin/ps2-retro-nostalgia"
+  ],
+  "priorityScore": 74,
+  "contentGapRationale": "High developer demand for self-hosting ps2-retro-nostalgia with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2026-12-10T19:18:55.414Z"
+}

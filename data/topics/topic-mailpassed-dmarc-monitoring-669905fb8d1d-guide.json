@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-mailpassed-dmarc-monitoring-669905fb8d1d-guide",
+  "title": "How to Deploy Mailpassed DMARC monitoring in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-mailpassed-dmarc-monitoring-production",
+  "category": "free-tools",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for Mailpassed DMARC monitoring.",
+  "targetKeywords": [
+    "Mailpassed DMARC monitoring",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://mailpassed.com/monitor"
+  ],
+  "priorityScore": 62,
+  "contentGapRationale": "High developer demand for self-hosting Mailpassed DMARC monitoring with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2026-12-10T19:18:55.413Z"
+}

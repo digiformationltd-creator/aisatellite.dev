@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-v100-build-plans-bce8b208a3f1-guide",
+  "title": "How to Deploy v100-build-plans in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-v100-build-plans-production",
+  "category": "local-llm",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for v100-build-plans.",
+  "targetKeywords": [
+    "v100-build-plans",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://github.com/James328/v100-build-plans"
+  ],
+  "priorityScore": 85,
+  "contentGapRationale": "High developer demand for self-hosting v100-build-plans with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2026-12-10T19:18:55.417Z"
+}

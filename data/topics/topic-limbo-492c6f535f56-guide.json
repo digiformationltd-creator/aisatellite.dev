@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-limbo-492c6f535f56-guide",
+  "title": "How to Deploy Limbo in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-limbo-production",
+  "category": "local-llm",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for Limbo.",
+  "targetKeywords": [
+    "Limbo",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://github.com/ITERFORM/Limbo"
+  ],
+  "priorityScore": 74,
+  "contentGapRationale": "High developer demand for self-hosting Limbo with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2026-12-10T19:18:55.412Z"
+}

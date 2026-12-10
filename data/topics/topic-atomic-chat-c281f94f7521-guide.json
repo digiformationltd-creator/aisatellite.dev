@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-atomic-chat-c281f94f7521-guide",
+  "title": "How to Deploy Atomic-Chat in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-atomic-chat-production",
+  "category": "local-llm",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for Atomic-Chat.",
+  "targetKeywords": [
+    "Atomic-Chat",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://github.com/AtomicBot-ai/Atomic-Chat"
+  ],
+  "priorityScore": 90,
+  "contentGapRationale": "High developer demand for self-hosting Atomic-Chat with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2026-12-10T19:18:55.409Z"
+}

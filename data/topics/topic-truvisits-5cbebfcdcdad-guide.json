@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-truvisits-5cbebfcdcdad-guide",
+  "title": "How to Deploy TruVisits in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-truvisits-production",
+  "category": "free-tools",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for TruVisits.",
+  "targetKeywords": [
+    "TruVisits",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://truvisits.app"
+  ],
+  "priorityScore": 62,
+  "contentGapRationale": "High developer demand for self-hosting TruVisits with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2026-12-10T19:18:55.415Z"
+}

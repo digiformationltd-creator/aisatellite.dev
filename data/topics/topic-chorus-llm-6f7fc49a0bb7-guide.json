@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-chorus-llm-6f7fc49a0bb7-guide",
+  "title": "How to Deploy chorus-llm in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-chorus-llm-production",
+  "category": "local-llm",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for chorus-llm.",
+  "targetKeywords": [
+    "chorus-llm",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://github.com/xarillian/chorus-llm"
+  ],
+  "priorityScore": 90,
+  "contentGapRationale": "High developer demand for self-hosting chorus-llm with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2026-12-10T19:18:55.409Z"
+}

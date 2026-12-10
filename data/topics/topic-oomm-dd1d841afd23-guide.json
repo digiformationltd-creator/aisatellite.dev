@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-oomm-dd1d841afd23-guide",
+  "title": "How to Deploy oomm in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-oomm-production",
+  "category": "ai-coding",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for oomm.",
+  "targetKeywords": [
+    "oomm",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://github.com/hemsingh81/oomm"
+  ],
+  "priorityScore": 88,
+  "contentGapRationale": "High developer demand for self-hosting oomm with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2026-12-10T19:18:55.413Z"
+}

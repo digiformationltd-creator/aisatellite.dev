@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-ctlogs-dev-6e493b1acc66-guide",
+  "title": "How to Deploy ctlogs.dev in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-ctlogs-dev-production",
+  "category": "free-tools",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for ctlogs.dev.",
+  "targetKeywords": [
+    "ctlogs.dev",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://ctlogs.dev/"
+  ],
+  "priorityScore": 62,
+  "contentGapRationale": "High developer demand for self-hosting ctlogs.dev with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2026-12-10T19:18:55.410Z"
+}

@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-qwen3-8-flash-next-local-deploy-778d88f2dbe1-guide",
+  "title": "How to Deploy qwen3.8-flash-next-local-deploy in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-qwen3-8-flash-next-local-deploy-production",
+  "category": "local-llm",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for qwen3.8-flash-next-local-deploy.",
+  "targetKeywords": [
+    "qwen3.8-flash-next-local-deploy",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://github.com/Denis-arc/qwen3.8-flash-next-local-deploy"
+  ],
+  "priorityScore": 74,
+  "contentGapRationale": "High developer demand for self-hosting qwen3.8-flash-next-local-deploy with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2026-12-10T19:18:55.414Z"
+}
