@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-pocketllm-6c9242bbffd1-guide",
+  "title": "How to Deploy PocketLLM in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-pocketllm-production",
+  "category": "local-llm",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for PocketLLM.",
+  "targetKeywords": [
+    "PocketLLM",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://github.com/blorpleapp/PocketLLM"
+  ],
+  "priorityScore": 87,
+  "contentGapRationale": "High developer demand for self-hosting PocketLLM with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2026-12-11T20:32:51.361Z"
+}

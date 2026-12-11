@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-open-source-inference-engines-bd360b35b03b-guide",
+  "title": "How to Deploy open-source-inference-engines in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-open-source-inference-engines-production",
+  "category": "local-llm",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for open-source-inference-engines.",
+  "targetKeywords": [
+    "open-source-inference-engines",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://github.com/bajor/open-source-inference-engines"
+  ],
+  "priorityScore": 95,
+  "contentGapRationale": "High developer demand for self-hosting open-source-inference-engines with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2026-12-11T20:32:51.361Z"
+}

@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-lemon8s-70d349e71a17-guide",
+  "title": "How to Deploy lemon8s in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-lemon8s-production",
+  "category": "local-llm",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for lemon8s.",
+  "targetKeywords": [
+    "lemon8s",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://github.com/lemonade-sdk/lemon8s"
+  ],
+  "priorityScore": 88,
+  "contentGapRationale": "High developer demand for self-hosting lemon8s with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2026-12-11T20:32:51.360Z"
+}

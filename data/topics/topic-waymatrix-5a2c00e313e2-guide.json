@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-waymatrix-5a2c00e313e2-guide",
+  "title": "How to Deploy WayMatrix in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-waymatrix-production",
+  "category": "free-tools",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for WayMatrix.",
+  "targetKeywords": [
+    "WayMatrix",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://www.waymatrix.io"
+  ],
+  "priorityScore": 62,
+  "contentGapRationale": "High developer demand for self-hosting WayMatrix with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2026-12-11T20:32:51.363Z"
+}

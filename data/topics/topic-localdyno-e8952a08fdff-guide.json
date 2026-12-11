@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-localdyno-e8952a08fdff-guide",
+  "title": "How to Deploy localdyno in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-localdyno-production",
+  "category": "local-llm",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for localdyno.",
+  "targetKeywords": [
+    "localdyno",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://github.com/ZReich/localdyno"
+  ],
+  "priorityScore": 85,
+  "contentGapRationale": "High developer demand for self-hosting localdyno with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2026-12-11T20:32:51.360Z"
+}

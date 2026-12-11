@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-llm-server-controller-78f0ef93c828-guide",
+  "title": "How to Deploy LLM_Server_Controller in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-llm-server-controller-production",
+  "category": "local-llm",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for LLM_Server_Controller.",
+  "targetKeywords": [
+    "LLM_Server_Controller",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://github.com/dmitrymaxs/LLM_Server_Controller"
+  ],
+  "priorityScore": 95,
+  "contentGapRationale": "High developer demand for self-hosting LLM_Server_Controller with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2026-12-11T20:32:51.360Z"
+}

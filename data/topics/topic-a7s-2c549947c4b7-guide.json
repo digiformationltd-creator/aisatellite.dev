@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-a7s-2c549947c4b7-guide",
+  "title": "How to Deploy A7s in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-a7s-production",
+  "category": "free-tools",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for A7s.",
+  "targetKeywords": [
+    "A7s",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://a7s.ai/"
+  ],
+  "priorityScore": 62,
+  "contentGapRationale": "High developer demand for self-hosting A7s with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2026-12-11T20:32:51.354Z"
+}

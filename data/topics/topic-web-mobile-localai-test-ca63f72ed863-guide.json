@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-web-mobile-localai-test-ca63f72ed863-guide",
+  "title": "How to Deploy web-mobile-localai-test in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-web-mobile-localai-test-production",
+  "category": "local-llm",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for web-mobile-localai-test.",
+  "targetKeywords": [
+    "web-mobile-localai-test",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://github.com/DennisSchulmeister/web-mobile-localai-test"
+  ],
+  "priorityScore": 83,
+  "contentGapRationale": "High developer demand for self-hosting web-mobile-localai-test with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2026-12-11T20:32:51.363Z"
+}

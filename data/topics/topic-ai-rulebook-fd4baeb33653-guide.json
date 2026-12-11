@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-ai-rulebook-fd4baeb33653-guide",
+  "title": "How to Deploy ai-rulebook in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-ai-rulebook-production",
+  "category": "ai-coding",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for ai-rulebook.",
+  "targetKeywords": [
+    "ai-rulebook",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://github.com/anefzaoui/ai-rulebook"
+  ],
+  "priorityScore": 76,
+  "contentGapRationale": "High developer demand for self-hosting ai-rulebook with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2026-12-11T20:32:51.355Z"
+}

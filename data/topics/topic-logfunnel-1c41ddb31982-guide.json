@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-logfunnel-1c41ddb31982-guide",
+  "title": "How to Deploy LogFunnel in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-logfunnel-production",
+  "category": "free-tools",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for LogFunnel.",
+  "targetKeywords": [
+    "LogFunnel",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://logfunnel.com"
+  ],
+  "priorityScore": 62,
+  "contentGapRationale": "High developer demand for self-hosting LogFunnel with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2026-12-11T20:32:51.360Z"
+}

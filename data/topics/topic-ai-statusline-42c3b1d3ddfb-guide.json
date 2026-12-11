@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-ai-statusline-42c3b1d3ddfb-guide",
+  "title": "How to Deploy ai-statusline in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-ai-statusline-production",
+  "category": "ai-coding",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for ai-statusline.",
+  "targetKeywords": [
+    "ai-statusline",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://github.com/mstuart/ai-statusline"
+  ],
+  "priorityScore": 88,
+  "contentGapRationale": "High developer demand for self-hosting ai-statusline with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2026-12-11T20:32:51.355Z"
+}
