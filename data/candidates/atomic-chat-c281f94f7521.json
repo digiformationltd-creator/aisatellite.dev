@@ -31,15 +31,13 @@
   "documentationUrl": "https://atomic.chat",
   "freeClassification": "unknown",
   "freeTierLimitations": [],
-  "githubStars": 2313,
-  "githubForks": 285,
-  "lastRepositoryUpdate": "2026-12-07T08:35:25Z",
+  "githubStars": 2779,
+  "githubForks": 323,
+  "lastRepositoryUpdate": "2026-12-11T15:37:52Z",
   "evidenceUrls": [
     "https://github.com/AtomicBot-ai/Atomic-Chat"
   ],
-  "status": "verified",
-  "discoveredAt": "2026-12-07T09:15:21.952Z",
-  "updatedAt": "2026-12-07T09:15:21.952Z",
-  "lastVerified": "2026-12-10T16:32:30.003Z",
-  "qualityScore": 80
+  "status": "discovered",
+  "discoveredAt": "2026-12-11T15:58:02.806Z",
+  "updatedAt": "2026-12-11T15:58:02.806Z"
 }

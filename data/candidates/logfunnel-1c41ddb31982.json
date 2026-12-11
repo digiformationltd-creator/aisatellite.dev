@@ -1,0 +1,20 @@
+{
+  "id": "logfunnel-1c41ddb31982",
+  "canonicalUrl": "https://logfunnel.com/",
+  "name": "LogFunnel",
+  "description": "Event tracking and alerts for apps and background jobs. Free plan: 3,000 events/month, 7 days of history, 1 alert channel (Slack, Discord, Telegram or webhook), funnels over 7 days.",
+  "category": "free-tools",
+  "tags": [
+    "free-tools",
+    "free-for-dev"
+  ],
+  "officialUrl": "https://logfunnel.com",
+  "freeClassification": "unknown",
+  "freeTierLimitations": [],
+  "evidenceUrls": [
+    "https://logfunnel.com"
+  ],
+  "status": "discovered",
+  "discoveredAt": "2026-12-11T15:58:01.235Z",
+  "updatedAt": "2026-12-11T15:58:01.235Z"
+}

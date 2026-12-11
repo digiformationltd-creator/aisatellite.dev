@@ -14,9 +14,7 @@
   "evidenceUrls": [
     "https://metabase.com/"
   ],
-  "status": "verified",
-  "discoveredAt": "2026-12-10T14:56:34.992Z",
-  "updatedAt": "2026-12-10T14:56:34.992Z",
-  "lastVerified": "2026-12-10T16:45:51.608Z",
-  "qualityScore": 52
+  "status": "discovered",
+  "discoveredAt": "2026-12-11T15:58:01.418Z",
+  "updatedAt": "2026-12-11T15:58:01.418Z"
 }

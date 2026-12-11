@@ -14,8 +14,7 @@
   "evidenceUrls": [
     "https://git.zx2c4.com/cgit/about/"
   ],
-  "status": "rejected",
-  "discoveredAt": "2026-12-10T14:56:34.997Z",
-  "updatedAt": "2026-12-10T14:56:34.997Z",
-  "rejectionReason": "Canonical link unreachable; No license information provided. Public availability does not imply open source.; Ineligible classification: unknown"
+  "status": "discovered",
+  "discoveredAt": "2026-12-11T15:58:01.424Z",
+  "updatedAt": "2026-12-11T15:58:01.424Z"
 }
