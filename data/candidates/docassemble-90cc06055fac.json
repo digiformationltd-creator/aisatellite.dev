@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://docassemble.org/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-11T15:58:01.424Z",
-  "updatedAt": "2026-12-11T15:58:01.424Z"
+  "updatedAt": "2026-12-11T15:58:01.424Z",
+  "lastVerified": "2026-12-11T17:51:41.708Z",
+  "qualityScore": 52
 }

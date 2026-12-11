@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.layercall.com"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-11T15:58:01.229Z",
-  "updatedAt": "2026-12-11T15:58:01.229Z"
+  "updatedAt": "2026-12-11T15:58:01.229Z",
+  "lastVerified": "2026-12-11T17:58:05.634Z",
+  "qualityScore": 52
 }

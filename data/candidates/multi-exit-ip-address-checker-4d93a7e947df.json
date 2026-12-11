@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://ip.alstra.ca/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-11T15:58:01.229Z",
-  "updatedAt": "2026-12-11T15:58:01.229Z"
+  "updatedAt": "2026-12-11T15:58:01.229Z",
+  "lastVerified": "2026-12-11T18:00:59.848Z",
+  "qualityScore": 52
 }

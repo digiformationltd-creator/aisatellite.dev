@@ -29,7 +29,9 @@
   "evidenceUrls": [
     "https://github.com/ZReich/localdyno"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-11T15:58:02.806Z",
-  "updatedAt": "2026-12-11T15:58:02.806Z"
+  "updatedAt": "2026-12-11T15:58:02.806Z",
+  "lastVerified": "2026-12-11T17:59:03.152Z",
+  "qualityScore": 75
 }

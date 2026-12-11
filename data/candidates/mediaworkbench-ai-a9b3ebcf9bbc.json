@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://mediaworkbench.ai"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-11T15:58:01.238Z",
-  "updatedAt": "2026-12-11T15:58:01.238Z"
+  "updatedAt": "2026-12-11T15:58:01.238Z",
+  "lastVerified": "2026-12-11T18:00:07.122Z",
+  "qualityScore": 52
 }

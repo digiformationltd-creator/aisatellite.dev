@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://cntest.ontarionet.ca"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-11T15:58:01.235Z",
-  "updatedAt": "2026-12-11T15:58:01.235Z"
+  "updatedAt": "2026-12-11T15:58:01.235Z",
+  "lastVerified": "2026-12-11T18:01:57.467Z",
+  "qualityScore": 52
 }

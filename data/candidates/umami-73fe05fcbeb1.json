@@ -15,8 +15,10 @@
   "evidenceUrls": [
     "https://umami.is/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-11T15:58:01.418Z",
   "updatedAt": "2026-12-11T15:58:03.323Z",
-  "githubStars": 0
+  "githubStars": 0,
+  "lastVerified": "2026-12-11T18:10:54.825Z",
+  "qualityScore": 52
 }

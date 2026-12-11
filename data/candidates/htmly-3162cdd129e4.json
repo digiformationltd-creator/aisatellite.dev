@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.htmly.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-11T15:58:01.419Z",
-  "updatedAt": "2026-12-11T15:58:01.419Z"
+  "updatedAt": "2026-12-11T15:58:01.419Z",
+  "lastVerified": "2026-12-11T17:56:14.882Z",
+  "qualityScore": 52
 }

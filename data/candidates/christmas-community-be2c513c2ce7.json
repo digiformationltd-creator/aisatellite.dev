@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://github.com/Wingysam/Christmas-Community"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-11T15:58:01.424Z",
-  "updatedAt": "2026-12-11T15:58:01.424Z"
+  "updatedAt": "2026-12-11T15:58:01.424Z",
+  "lastVerified": "2026-12-11T17:49:20.960Z",
+  "qualityScore": 55
 }

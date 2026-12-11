@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://jitpack.io/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-11T15:58:01.230Z",
-  "updatedAt": "2026-12-11T15:58:01.230Z"
+  "updatedAt": "2026-12-11T15:58:01.230Z",
+  "lastVerified": "2026-12-11T17:57:22.511Z",
+  "qualityScore": 52
 }

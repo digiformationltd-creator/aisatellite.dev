@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://rizamo.com"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-11T15:58:01.230Z",
-  "updatedAt": "2026-12-11T15:58:01.230Z"
+  "updatedAt": "2026-12-11T15:58:01.230Z",
+  "lastVerified": "2026-12-11T18:05:33.389Z",
+  "qualityScore": 52
 }

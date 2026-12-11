@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.jitbit.com/imgen/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-11T15:58:01.240Z",
-  "updatedAt": "2026-12-11T15:58:01.240Z"
+  "updatedAt": "2026-12-11T15:58:01.240Z",
+  "lastVerified": "2026-12-11T17:56:37.756Z",
+  "qualityScore": 52
 }

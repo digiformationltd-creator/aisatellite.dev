@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://galette.eu/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-11T15:58:01.423Z",
-  "updatedAt": "2026-12-11T15:58:01.423Z"
+  "updatedAt": "2026-12-11T15:58:01.423Z",
+  "lastVerified": "2026-12-11T17:54:28.119Z",
+  "qualityScore": 52
 }

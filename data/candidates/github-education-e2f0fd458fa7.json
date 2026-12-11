@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://education.github.com/pack"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-11T15:58:01.242Z",
-  "updatedAt": "2026-12-11T15:58:01.242Z"
+  "updatedAt": "2026-12-11T15:58:01.242Z",
+  "lastVerified": "2026-12-11T17:54:57.073Z",
+  "qualityScore": 55
 }

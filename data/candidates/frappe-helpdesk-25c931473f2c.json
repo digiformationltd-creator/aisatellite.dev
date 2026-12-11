@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://frappe.io/helpdesk"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-11T15:58:01.425Z",
-  "updatedAt": "2026-12-11T15:58:01.425Z"
+  "updatedAt": "2026-12-11T15:58:01.425Z",
+  "lastVerified": "2026-12-11T17:54:06.992Z",
+  "qualityScore": 52
 }

@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://traefik.io/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-11T15:58:01.425Z",
-  "updatedAt": "2026-12-11T15:58:01.425Z"
+  "updatedAt": "2026-12-11T15:58:01.425Z",
+  "lastVerified": "2026-12-11T18:10:28.571Z",
+  "qualityScore": 52
 }

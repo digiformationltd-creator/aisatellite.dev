@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://publify.github.io/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-11T15:58:01.420Z",
-  "updatedAt": "2026-12-11T15:58:01.420Z"
+  "updatedAt": "2026-12-11T15:58:01.420Z",
+  "lastVerified": "2026-12-11T18:04:27.004Z",
+  "qualityScore": 52
 }

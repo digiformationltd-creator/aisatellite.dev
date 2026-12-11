@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.openolat.com/?lang=en"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-11T15:58:01.423Z",
-  "updatedAt": "2026-12-11T15:58:01.423Z"
+  "updatedAt": "2026-12-11T15:58:01.423Z",
+  "lastVerified": "2026-12-11T18:02:17.871Z",
+  "qualityScore": 52
 }

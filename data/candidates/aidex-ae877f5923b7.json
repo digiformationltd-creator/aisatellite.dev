@@ -23,7 +23,9 @@
   "evidenceUrls": [
     "https://github.com/yacb2/aidex"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-11T15:58:03.321Z",
-  "updatedAt": "2026-12-11T15:58:03.321Z"
+  "updatedAt": "2026-12-11T15:58:03.321Z",
+  "lastVerified": "2026-12-11T17:46:44.584Z",
+  "qualityScore": 78
 }

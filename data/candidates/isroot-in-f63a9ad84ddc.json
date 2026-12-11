@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://isroot.in"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-11T15:58:01.239Z",
-  "updatedAt": "2026-12-11T15:58:01.239Z"
+  "updatedAt": "2026-12-11T15:58:01.239Z",
+  "lastVerified": "2026-12-11T17:57:14.654Z",
+  "qualityScore": 47
 }

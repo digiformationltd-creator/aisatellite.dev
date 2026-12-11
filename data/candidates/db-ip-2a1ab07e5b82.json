@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://db-ip.com/api/free"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-11T15:58:01.229Z",
-  "updatedAt": "2026-12-11T15:58:01.229Z"
+  "updatedAt": "2026-12-11T15:58:01.229Z",
+  "lastVerified": "2026-12-11T17:50:56.026Z",
+  "qualityScore": 52
 }

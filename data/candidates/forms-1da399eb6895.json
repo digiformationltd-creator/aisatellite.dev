@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://zoho.com/forms"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-11T15:58:01.228Z",
-  "updatedAt": "2026-12-11T15:58:01.228Z"
+  "updatedAt": "2026-12-11T15:58:01.228Z",
+  "lastVerified": "2026-12-11T17:53:54.475Z",
+  "qualityScore": 47
 }

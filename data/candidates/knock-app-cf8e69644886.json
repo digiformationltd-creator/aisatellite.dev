@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://knock.app"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-11T15:58:01.234Z",
-  "updatedAt": "2026-12-11T15:58:01.234Z"
+  "updatedAt": "2026-12-11T15:58:01.234Z",
+  "lastVerified": "2026-12-11T17:57:51.368Z",
+  "qualityScore": 52
 }

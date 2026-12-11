@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.theodinproject.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-11T15:58:01.236Z",
-  "updatedAt": "2026-12-11T15:58:01.236Z"
+  "updatedAt": "2026-12-11T15:58:01.236Z",
+  "lastVerified": "2026-12-11T18:09:54.688Z",
+  "qualityScore": 52
 }

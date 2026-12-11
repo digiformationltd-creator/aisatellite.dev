@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.tinyfish.ai"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-11T15:58:01.230Z",
-  "updatedAt": "2026-12-11T15:58:01.230Z"
+  "updatedAt": "2026-12-11T15:58:01.230Z",
+  "lastVerified": "2026-12-11T18:10:12.015Z",
+  "qualityScore": 52
 }

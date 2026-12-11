@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.filestash.app/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-11T15:58:01.422Z",
-  "updatedAt": "2026-12-11T15:58:01.422Z"
+  "updatedAt": "2026-12-11T15:58:01.422Z",
+  "lastVerified": "2026-12-11T17:53:20.275Z",
+  "qualityScore": 52
 }

@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://addy.io"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-11T15:58:01.236Z",
-  "updatedAt": "2026-12-11T15:58:01.236Z"
+  "updatedAt": "2026-12-11T15:58:01.236Z",
+  "lastVerified": "2026-12-11T17:46:29.604Z",
+  "qualityScore": 52
 }

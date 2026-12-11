@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://git.crueter.xyz/crueter/clink"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-11T15:58:01.425Z",
-  "updatedAt": "2026-12-11T15:58:01.425Z"
+  "updatedAt": "2026-12-11T15:58:01.425Z",
+  "lastVerified": "2026-12-11T17:49:31.444Z",
+  "qualityScore": 52
 }

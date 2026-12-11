@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://interactive-cv.com"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-11T15:58:01.236Z",
-  "updatedAt": "2026-12-11T15:58:01.236Z"
+  "updatedAt": "2026-12-11T15:58:01.236Z",
+  "lastVerified": "2026-12-11T17:56:48.507Z",
+  "qualityScore": 52
 }

@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://killercoda.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-11T15:58:01.242Z",
-  "updatedAt": "2026-12-11T15:58:01.242Z"
+  "updatedAt": "2026-12-11T15:58:01.242Z",
+  "lastVerified": "2026-12-11T17:57:46.383Z",
+  "qualityScore": 52
 }

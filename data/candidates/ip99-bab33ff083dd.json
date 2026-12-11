@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://ip99.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-11T15:58:01.229Z",
-  "updatedAt": "2026-12-11T15:58:01.229Z"
+  "updatedAt": "2026-12-11T15:58:01.229Z",
+  "lastVerified": "2026-12-11T17:57:06.906Z",
+  "qualityScore": 52
 }

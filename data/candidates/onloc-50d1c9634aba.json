@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://onloc.app"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-11T15:58:01.422Z",
-  "updatedAt": "2026-12-11T15:58:01.422Z"
+  "updatedAt": "2026-12-11T15:58:01.422Z",
+  "lastVerified": "2026-12-11T18:01:56.390Z",
+  "qualityScore": 52
 }

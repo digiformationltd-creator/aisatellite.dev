@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://openslides.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-11T15:58:01.420Z",
-  "updatedAt": "2026-12-11T15:58:01.420Z"
+  "updatedAt": "2026-12-11T15:58:01.420Z",
+  "lastVerified": "2026-12-11T18:02:28.534Z",
+  "qualityScore": 52
 }

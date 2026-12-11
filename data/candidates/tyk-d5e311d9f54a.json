@@ -16,8 +16,10 @@
     "https://tyk.io/",
     "https://tyk.io"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-11T15:58:01.424Z",
   "updatedAt": "2026-12-11T15:58:03.324Z",
-  "githubStars": 0
+  "githubStars": 0,
+  "lastVerified": "2026-12-11T18:10:51.056Z",
+  "qualityScore": 57
 }

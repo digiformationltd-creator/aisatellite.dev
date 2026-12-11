@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.antideo.com"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-11T15:58:01.236Z",
-  "updatedAt": "2026-12-11T15:58:01.236Z"
+  "updatedAt": "2026-12-11T15:58:01.236Z",
+  "lastVerified": "2026-12-11T17:47:12.912Z",
+  "qualityScore": 52
 }

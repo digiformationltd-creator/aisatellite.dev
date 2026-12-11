@@ -26,7 +26,9 @@
   "evidenceUrls": [
     "https://github.com/GodGMN/tintero"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-11T15:58:02.806Z",
-  "updatedAt": "2026-12-11T15:58:02.806Z"
+  "updatedAt": "2026-12-11T15:58:02.806Z",
+  "lastVerified": "2026-12-11T18:10:10.637Z",
+  "qualityScore": 80
 }

@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://github.com/yusing/godoxy"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-11T15:58:01.425Z",
-  "updatedAt": "2026-12-11T15:58:01.425Z"
+  "updatedAt": "2026-12-11T15:58:01.425Z",
+  "lastVerified": "2026-12-11T17:55:07.368Z",
+  "qualityScore": 55
 }

@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://insomnia.rest"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-11T15:58:01.229Z",
-  "updatedAt": "2026-12-11T15:58:01.229Z"
+  "updatedAt": "2026-12-11T15:58:01.229Z",
+  "lastVerified": "2026-12-11T17:56:44.264Z",
+  "qualityScore": 52
 }

@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.certkit.io/certificate-management"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-11T15:58:01.232Z",
-  "updatedAt": "2026-12-11T15:58:01.232Z"
+  "updatedAt": "2026-12-11T15:58:01.232Z",
+  "lastVerified": "2026-12-11T17:49:06.269Z",
+  "qualityScore": 52
 }

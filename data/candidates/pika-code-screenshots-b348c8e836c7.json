@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://pika.style/templates/code-image"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-11T15:58:01.242Z",
-  "updatedAt": "2026-12-11T15:58:01.242Z"
+  "updatedAt": "2026-12-11T15:58:01.242Z",
+  "lastVerified": "2026-12-11T18:03:27.387Z",
+  "qualityScore": 52
 }

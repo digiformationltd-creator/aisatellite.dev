@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.noip.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-11T15:58:01.239Z",
-  "updatedAt": "2026-12-11T15:58:01.239Z"
+  "updatedAt": "2026-12-11T15:58:01.239Z",
+  "lastVerified": "2026-12-11T18:01:28.702Z",
+  "qualityScore": 52
 }

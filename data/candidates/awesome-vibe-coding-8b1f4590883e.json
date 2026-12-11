@@ -31,7 +31,9 @@
   "evidenceUrls": [
     "https://github.com/tysoncung/awesome-vibe-coding"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-11T15:58:03.321Z",
-  "updatedAt": "2026-12-11T15:58:03.321Z"
+  "updatedAt": "2026-12-11T15:58:03.321Z",
+  "lastVerified": "2026-12-11T17:47:57.495Z",
+  "qualityScore": 80
 }

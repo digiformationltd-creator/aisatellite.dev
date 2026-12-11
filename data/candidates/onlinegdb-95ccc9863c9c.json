@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://onlinegdb.com"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-11T15:58:01.241Z",
-  "updatedAt": "2026-12-11T15:58:01.241Z"
+  "updatedAt": "2026-12-11T15:58:01.241Z",
+  "lastVerified": "2026-12-11T18:01:54.145Z",
+  "qualityScore": 52
 }

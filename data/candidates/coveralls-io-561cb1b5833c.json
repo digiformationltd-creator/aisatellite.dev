@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://coveralls.io/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-11T15:58:01.231Z",
-  "updatedAt": "2026-12-11T15:58:01.231Z"
+  "updatedAt": "2026-12-11T15:58:01.231Z",
+  "lastVerified": "2026-12-11T17:50:27.819Z",
+  "qualityScore": 52
 }
