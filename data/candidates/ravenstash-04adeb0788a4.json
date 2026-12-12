@@ -1,0 +1,20 @@
+{
+  "id": "ravenstash-04adeb0788a4",
+  "canonicalUrl": "https://ravenstash.com/",
+  "name": "Ravenstash",
+  "description": "Private registry for PyPI, npm, Maven, Docker images, and Helm charts, with a protected mirror that blocks known malware and holds back brand-new public releases. Free plan: 1 repository, 1 GB storage, 5,000 artifact reads/month, and unlimited bandwidth for individual developers.",
+  "category": "free-tools",
+  "tags": [
+    "free-tools",
+    "free-for-dev"
+  ],
+  "officialUrl": "https://ravenstash.com",
+  "freeClassification": "unknown",
+  "freeTierLimitations": [],
+  "evidenceUrls": [
+    "https://ravenstash.com"
+  ],
+  "status": "discovered",
+  "discoveredAt": "2026-12-12T15:13:22.380Z",
+  "updatedAt": "2026-12-12T15:13:22.380Z"
+}

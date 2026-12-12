@@ -14,9 +14,7 @@
   "evidenceUrls": [
     "https://turtl.it/"
   ],
-  "status": "verified",
-  "discoveredAt": "2026-12-11T15:58:01.424Z",
-  "updatedAt": "2026-12-11T15:58:01.424Z",
-  "lastVerified": "2026-12-11T18:10:46.955Z",
-  "qualityScore": 52
+  "status": "discovered",
+  "discoveredAt": "2026-12-12T15:13:22.554Z",
+  "updatedAt": "2026-12-12T15:13:22.554Z"
 }

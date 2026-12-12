@@ -32,13 +32,11 @@
   "freeTierLimitations": [],
   "githubStars": 32,
   "githubForks": 9,
-  "lastRepositoryUpdate": "2026-12-07T08:14:22Z",
+  "lastRepositoryUpdate": "2026-12-12T14:50:32Z",
   "evidenceUrls": [
     "https://github.com/townsendmerino/goinfer"
   ],
-  "status": "verified",
-  "discoveredAt": "2026-12-07T09:15:21.953Z",
-  "updatedAt": "2026-12-07T09:15:21.953Z",
-  "lastVerified": "2026-12-11T17:55:12.438Z",
-  "qualityScore": 80
+  "status": "discovered",
+  "discoveredAt": "2026-12-12T15:13:23.473Z",
+  "updatedAt": "2026-12-12T15:13:23.473Z"
 }

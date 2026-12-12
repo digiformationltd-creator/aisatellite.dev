@@ -1,0 +1,36 @@
+{
+  "id": "cmp100-100-unlock-0103e5845777",
+  "canonicalUrl": "https://github.com/6Robert123/cmp100-100-unlock",
+  "name": "cmp100-100-unlock",
+  "description": "Unlock NVIDIA CMP 100-100 mining card from 6 GB to full 12 GB HBM2 on Linux. ~$25 GP100 card for local LLMs (Qwen3.8-27B ~32 tok/s on two cards).",
+  "category": "local-llm",
+  "tags": [
+    "cmp-100-100",
+    "cmp100-100",
+    "gp100",
+    "gpu",
+    "hbm2",
+    "linux",
+    "llama-cpp",
+    "llm-inference",
+    "local-llm",
+    "mining-gpu",
+    "nvidia",
+    "pascal",
+    "vram-unlock"
+  ],
+  "repositoryUrl": "https://github.com/6Robert123/cmp100-100-unlock",
+  "licenseSpdx": "MIT",
+  "licenseEvidenceUrl": "https://github.com/6Robert123/cmp100-100-unlock/blob/main/LICENSE",
+  "freeClassification": "open_source",
+  "freeTierLimitations": [],
+  "githubStars": 22,
+  "githubForks": 3,
+  "lastRepositoryUpdate": "2026-12-12T13:15:00Z",
+  "evidenceUrls": [
+    "https://github.com/6Robert123/cmp100-100-unlock"
+  ],
+  "status": "discovered",
+  "discoveredAt": "2026-12-12T15:13:23.473Z",
+  "updatedAt": "2026-12-12T15:13:23.473Z"
+}

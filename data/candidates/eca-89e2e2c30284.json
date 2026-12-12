@@ -32,13 +32,11 @@
   "freeTierLimitations": [],
   "githubStars": 1070,
   "githubForks": 98,
-  "lastRepositoryUpdate": "2026-12-11T14:04:02Z",
+  "lastRepositoryUpdate": "2026-12-12T15:05:43Z",
   "evidenceUrls": [
     "https://github.com/editor-code-assistant/eca"
   ],
-  "status": "verified",
-  "discoveredAt": "2026-12-11T15:58:03.321Z",
-  "updatedAt": "2026-12-11T15:58:03.321Z",
-  "lastVerified": "2026-12-11T17:52:09.982Z",
-  "qualityScore": 94
+  "status": "discovered",
+  "discoveredAt": "2026-12-12T15:13:23.889Z",
+  "updatedAt": "2026-12-12T15:13:23.889Z"
 }

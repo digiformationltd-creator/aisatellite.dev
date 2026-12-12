@@ -28,15 +28,13 @@
   "licenseEvidenceUrl": "https://github.com/tianemon/EasyMint/blob/main/LICENSE",
   "freeClassification": "open_source",
   "freeTierLimitations": [],
-  "githubStars": 100,
+  "githubStars": 106,
   "githubForks": 6,
-  "lastRepositoryUpdate": "2026-11-28T07:29:07Z",
+  "lastRepositoryUpdate": "2026-12-12T10:21:09Z",
   "evidenceUrls": [
     "https://github.com/tianemon/EasyMint"
   ],
-  "status": "verified",
-  "discoveredAt": "2026-11-28T08:35:22.759Z",
-  "updatedAt": "2026-11-28T08:35:22.759Z",
-  "lastVerified": "2026-12-11T17:52:08.797Z",
-  "qualityScore": 91
+  "status": "discovered",
+  "discoveredAt": "2026-12-12T15:13:23.889Z",
+  "updatedAt": "2026-12-12T15:13:23.889Z"
 }

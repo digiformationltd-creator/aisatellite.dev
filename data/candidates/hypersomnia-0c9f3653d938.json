@@ -14,9 +14,7 @@
   "evidenceUrls": [
     "https://github.com/TeamHypersomnia/Hypersomnia"
   ],
-  "status": "verified",
-  "discoveredAt": "2026-12-11T15:58:01.422Z",
-  "updatedAt": "2026-12-11T15:58:01.422Z",
-  "lastVerified": "2026-12-11T17:56:23.571Z",
-  "qualityScore": 55
+  "status": "discovered",
+  "discoveredAt": "2026-12-12T15:13:22.553Z",
+  "updatedAt": "2026-12-12T15:13:22.553Z"
 }

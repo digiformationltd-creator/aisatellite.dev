@@ -30,15 +30,13 @@
   "licenseEvidenceUrl": "https://github.com/dotcoreai/dotcore/blob/main/LICENSE",
   "freeClassification": "open_source",
   "freeTierLimitations": [],
-  "githubStars": 31,
+  "githubStars": 32,
   "githubForks": 1,
-  "lastRepositoryUpdate": "2026-12-10T13:42:20Z",
+  "lastRepositoryUpdate": "2026-12-12T15:08:18Z",
   "evidenceUrls": [
     "https://github.com/dotcoreai/dotcore"
   ],
-  "status": "verified",
-  "discoveredAt": "2026-12-10T14:56:36.354Z",
-  "updatedAt": "2026-12-10T14:56:36.354Z",
-  "lastVerified": "2026-12-11T17:51:52.317Z",
-  "qualityScore": 86
+  "status": "discovered",
+  "discoveredAt": "2026-12-12T15:13:23.473Z",
+  "updatedAt": "2026-12-12T15:13:23.473Z"
 }

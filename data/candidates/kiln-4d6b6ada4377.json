@@ -1,0 +1,31 @@
+{
+  "id": "kiln-4d6b6ada4377",
+  "canonicalUrl": "https://github.com/chillerno1/kiln",
+  "name": "kiln",
+  "description": "Zero-dependency Zig 0.17.1 + Metal 4.0 (NAX) multi-modal local inference & kernel optimization monorepo for Apple Silicon",
+  "category": "local-llm",
+  "tags": [
+    "apple-silicon",
+    "audio-generation",
+    "llm-inference",
+    "metal",
+    "moe",
+    "speculative-decoding",
+    "zero-dependency",
+    "zig"
+  ],
+  "repositoryUrl": "https://github.com/chillerno1/kiln",
+  "licenseSpdx": "MIT",
+  "licenseEvidenceUrl": "https://github.com/chillerno1/kiln/blob/main/LICENSE",
+  "freeClassification": "open_source",
+  "freeTierLimitations": [],
+  "githubStars": 0,
+  "githubForks": 0,
+  "lastRepositoryUpdate": "2026-12-12T11:55:17Z",
+  "evidenceUrls": [
+    "https://github.com/chillerno1/kiln"
+  ],
+  "status": "discovered",
+  "discoveredAt": "2026-12-12T15:13:23.473Z",
+  "updatedAt": "2026-12-12T15:13:23.473Z"
+}

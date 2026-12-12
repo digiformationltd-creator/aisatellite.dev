@@ -34,13 +34,11 @@
   "freeTierLimitations": [],
   "githubStars": 19,
   "githubForks": 5,
-  "lastRepositoryUpdate": "2026-11-16T01:03:02Z",
+  "lastRepositoryUpdate": "2026-12-12T14:04:20Z",
   "evidenceUrls": [
     "https://github.com/jmylchreest/aide"
   ],
-  "status": "verified",
-  "discoveredAt": "2026-11-16T07:28:42.610Z",
-  "updatedAt": "2026-11-16T07:28:42.610Z",
-  "lastVerified": "2026-12-11T17:46:43.728Z",
-  "qualityScore": 91
+  "status": "discovered",
+  "discoveredAt": "2026-12-12T15:13:23.889Z",
+  "updatedAt": "2026-12-12T15:13:23.889Z"
 }
