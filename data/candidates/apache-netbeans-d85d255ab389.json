@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://netbeans.apache.org/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-12T15:13:22.387Z",
-  "updatedAt": "2026-12-12T15:13:22.387Z"
+  "updatedAt": "2026-12-12T15:13:22.387Z",
+  "lastVerified": "2026-12-12T16:39:23.585Z",
+  "qualityScore": 52
 }

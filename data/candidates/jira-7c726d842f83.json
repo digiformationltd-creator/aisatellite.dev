@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.atlassian.com/software/jira"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-12T15:13:22.386Z",
-  "updatedAt": "2026-12-12T15:13:22.386Z"
+  "updatedAt": "2026-12-12T15:13:22.386Z",
+  "lastVerified": "2026-12-12T16:47:27.126Z",
+  "qualityScore": 52
 }

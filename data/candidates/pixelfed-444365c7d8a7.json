@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://pixelfed.social"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-12T15:13:22.552Z",
-  "updatedAt": "2026-12-12T15:13:22.552Z"
+  "updatedAt": "2026-12-12T15:13:22.552Z",
+  "lastVerified": "2026-12-12T16:51:59.665Z",
+  "qualityScore": 52
 }

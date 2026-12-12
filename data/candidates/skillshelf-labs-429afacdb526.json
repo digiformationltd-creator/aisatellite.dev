@@ -37,7 +37,9 @@
   "evidenceUrls": [
     "https://github.com/nafiz530/SkillShelf-Labs"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-12T15:13:23.063Z",
-  "updatedAt": "2026-12-12T15:13:23.063Z"
+  "updatedAt": "2026-12-12T15:13:23.063Z",
+  "lastVerified": "2026-12-12T16:55:09.960Z",
+  "qualityScore": 78
 }

@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.websitepulse.com/tools/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-12T15:13:22.381Z",
-  "updatedAt": "2026-12-12T15:13:22.381Z"
+  "updatedAt": "2026-12-12T15:13:22.381Z",
+  "lastVerified": "2026-12-12T16:58:35.833Z",
+  "qualityScore": 52
 }

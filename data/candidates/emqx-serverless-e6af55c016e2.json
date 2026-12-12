@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.emqx.com/en/cloud/serverless-mqtt"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-12T15:13:22.383Z",
-  "updatedAt": "2026-12-12T15:13:22.383Z"
+  "updatedAt": "2026-12-12T15:13:22.383Z",
+  "lastVerified": "2026-12-12T16:43:31.130Z",
+  "qualityScore": 52
 }

@@ -36,7 +36,9 @@
   "evidenceUrls": [
     "https://github.com/dotcoreai/dotcore"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-12T15:13:23.473Z",
-  "updatedAt": "2026-12-12T15:13:23.473Z"
+  "updatedAt": "2026-12-12T15:13:23.473Z",
+  "lastVerified": "2026-12-12T16:42:54.742Z",
+  "qualityScore": 86
 }

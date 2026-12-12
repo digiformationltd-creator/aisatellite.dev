@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.kamailio.org/w/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-12T15:13:22.551Z",
-  "updatedAt": "2026-12-12T15:13:22.551Z"
+  "updatedAt": "2026-12-12T15:13:22.551Z",
+  "lastVerified": "2026-12-12T16:47:44.508Z",
+  "qualityScore": 52
 }

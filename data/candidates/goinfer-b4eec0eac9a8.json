@@ -36,7 +36,9 @@
   "evidenceUrls": [
     "https://github.com/townsendmerino/goinfer"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-12T15:13:23.473Z",
-  "updatedAt": "2026-12-12T15:13:23.473Z"
+  "updatedAt": "2026-12-12T15:13:23.473Z",
+  "lastVerified": "2026-12-12T16:45:40.538Z",
+  "qualityScore": 80
 }

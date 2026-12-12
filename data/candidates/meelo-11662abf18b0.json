@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://github.com/Arthi-chaud/Meelo"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-12T15:13:22.553Z",
-  "updatedAt": "2026-12-12T15:13:22.553Z"
+  "updatedAt": "2026-12-12T15:13:22.553Z",
+  "lastVerified": "2026-12-12T16:49:36.870Z",
+  "qualityScore": 55
 }

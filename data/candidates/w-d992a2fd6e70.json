@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://w.club1.fr"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-12T15:13:22.555Z",
-  "updatedAt": "2026-12-12T15:13:22.555Z"
+  "updatedAt": "2026-12-12T15:13:22.555Z",
+  "lastVerified": "2026-12-12T16:58:21.842Z",
+  "qualityScore": 52
 }

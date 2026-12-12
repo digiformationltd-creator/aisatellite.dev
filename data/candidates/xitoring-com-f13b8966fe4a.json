@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://xitoring.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-12T15:13:22.384Z",
-  "updatedAt": "2026-12-12T15:13:22.384Z"
+  "updatedAt": "2026-12-12T15:13:22.384Z",
+  "lastVerified": "2026-12-12T16:59:00.344Z",
+  "qualityScore": 52
 }

@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://trac.edgewall.org/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-12T15:13:22.554Z",
-  "updatedAt": "2026-12-12T15:13:22.554Z"
+  "updatedAt": "2026-12-12T15:13:22.554Z",
+  "lastVerified": "2026-12-12T16:57:14.597Z",
+  "qualityScore": 52
 }

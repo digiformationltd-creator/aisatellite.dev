@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://remark42.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-12T15:13:22.552Z",
-  "updatedAt": "2026-12-12T15:13:22.552Z"
+  "updatedAt": "2026-12-12T15:13:22.552Z",
+  "lastVerified": "2026-12-12T16:53:26.869Z",
+  "qualityScore": 52
 }

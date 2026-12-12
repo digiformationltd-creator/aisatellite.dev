@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://gitlab.com/simple-nixos-mailserver/nixos-mailserver"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-12T15:13:22.551Z",
-  "updatedAt": "2026-12-12T15:13:22.551Z"
+  "updatedAt": "2026-12-12T15:13:22.551Z",
+  "lastVerified": "2026-12-12T16:54:54.427Z",
+  "qualityScore": 52
 }

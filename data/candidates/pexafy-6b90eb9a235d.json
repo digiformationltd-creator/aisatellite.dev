@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://docs.pexafy.com"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-12T15:13:22.379Z",
-  "updatedAt": "2026-12-12T15:13:22.379Z"
+  "updatedAt": "2026-12-12T15:13:22.379Z",
+  "lastVerified": "2026-12-12T16:51:46.411Z",
+  "qualityScore": 52
 }

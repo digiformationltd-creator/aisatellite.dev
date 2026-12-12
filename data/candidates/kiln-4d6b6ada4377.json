@@ -25,7 +25,9 @@
   "evidenceUrls": [
     "https://github.com/chillerno1/kiln"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-12T15:13:23.473Z",
-  "updatedAt": "2026-12-12T15:13:23.473Z"
+  "updatedAt": "2026-12-12T15:13:23.473Z",
+  "lastVerified": "2026-12-12T16:47:52.183Z",
+  "qualityScore": 78
 }

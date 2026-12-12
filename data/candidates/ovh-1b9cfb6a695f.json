@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.ovhcloud.com/en-ie/security/ssl-gateway/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-12T15:13:22.385Z",
-  "updatedAt": "2026-12-12T15:13:22.385Z"
+  "updatedAt": "2026-12-12T15:13:22.385Z",
+  "lastVerified": "2026-12-12T16:51:26.542Z",
+  "qualityScore": 52
 }

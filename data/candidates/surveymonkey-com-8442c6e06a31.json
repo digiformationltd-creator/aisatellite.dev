@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.surveymonkey.com"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-12T15:13:22.388Z",
-  "updatedAt": "2026-12-12T15:13:22.388Z"
+  "updatedAt": "2026-12-12T15:13:22.388Z",
+  "lastVerified": "2026-12-12T16:56:17.244Z",
+  "qualityScore": 52
 }

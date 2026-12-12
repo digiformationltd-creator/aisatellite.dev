@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://aws.amazon.com/codepipeline/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-12T15:13:22.378Z",
-  "updatedAt": "2026-12-12T15:13:22.378Z"
+  "updatedAt": "2026-12-12T15:13:22.378Z",
+  "lastVerified": "2026-12-12T16:41:23.749Z",
+  "qualityScore": 47
 }

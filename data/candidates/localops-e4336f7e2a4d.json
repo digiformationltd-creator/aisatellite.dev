@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://localops.co/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-12T15:13:22.380Z",
-  "updatedAt": "2026-12-12T15:13:22.380Z"
+  "updatedAt": "2026-12-12T15:13:22.380Z",
+  "lastVerified": "2026-12-12T16:49:00.585Z",
+  "qualityScore": 52
 }

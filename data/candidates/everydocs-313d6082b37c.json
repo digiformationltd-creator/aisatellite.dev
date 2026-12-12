@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://github.com/jonashellmann/everydocs-core"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-12T15:13:22.552Z",
-  "updatedAt": "2026-12-12T15:13:22.552Z"
+  "updatedAt": "2026-12-12T15:13:22.552Z",
+  "lastVerified": "2026-12-12T16:43:52.467Z",
+  "qualityScore": 55
 }

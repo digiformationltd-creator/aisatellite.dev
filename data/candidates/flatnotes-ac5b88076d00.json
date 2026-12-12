@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://github.com/dullage/flatnotes"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-12T15:13:22.554Z",
-  "updatedAt": "2026-12-12T15:13:22.554Z"
+  "updatedAt": "2026-12-12T15:13:22.554Z",
+  "lastVerified": "2026-12-12T16:44:19.385Z",
+  "qualityScore": 55
 }

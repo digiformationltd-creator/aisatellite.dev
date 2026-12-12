@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://onlinecompiler.io/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-12T15:13:22.387Z",
-  "updatedAt": "2026-12-12T15:13:22.387Z"
+  "updatedAt": "2026-12-12T15:13:22.387Z",
+  "lastVerified": "2026-12-12T16:50:47.059Z",
+  "qualityScore": 52
 }

@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://github.com/lovasoa/whitebophir"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-12T15:13:22.551Z",
-  "updatedAt": "2026-12-12T15:13:22.551Z"
+  "updatedAt": "2026-12-12T15:13:22.551Z",
+  "lastVerified": "2026-12-12T16:58:31.089Z",
+  "qualityScore": 55
 }

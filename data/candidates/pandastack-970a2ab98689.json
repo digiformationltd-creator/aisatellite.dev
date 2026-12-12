@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.pandastack.io/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-12T15:13:22.385Z",
-  "updatedAt": "2026-12-12T15:13:22.385Z"
+  "updatedAt": "2026-12-12T15:13:22.385Z",
+  "lastVerified": "2026-12-12T16:51:35.987Z",
+  "qualityScore": 52
 }

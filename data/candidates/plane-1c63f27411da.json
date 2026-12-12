@@ -16,8 +16,10 @@
     "https://plane.so/",
     "https://plane.so"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-12T15:13:22.554Z",
   "updatedAt": "2026-12-12T15:13:23.892Z",
-  "githubStars": 0
+  "githubStars": 0,
+  "lastVerified": "2026-12-12T16:52:01.001Z",
+  "qualityScore": 57
 }

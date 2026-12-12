@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://instatus.com"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-12T15:13:22.383Z",
-  "updatedAt": "2026-12-12T15:13:22.383Z"
+  "updatedAt": "2026-12-12T15:13:22.383Z",
+  "lastVerified": "2026-12-12T16:47:00.549Z",
+  "qualityScore": 52
 }

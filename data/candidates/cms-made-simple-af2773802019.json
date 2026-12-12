@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.cmsmadesimple.org/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-12T15:13:22.552Z",
-  "updatedAt": "2026-12-12T15:13:22.552Z"
+  "updatedAt": "2026-12-12T15:13:22.552Z",
+  "lastVerified": "2026-12-12T16:41:15.688Z",
+  "qualityScore": 52
 }

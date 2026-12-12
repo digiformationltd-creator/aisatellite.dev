@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://bookmarkos.com"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-12T15:13:22.380Z",
-  "updatedAt": "2026-12-12T15:13:22.380Z"
+  "updatedAt": "2026-12-12T15:13:22.380Z",
+  "lastVerified": "2026-12-12T16:40:20.177Z",
+  "qualityScore": 52
 }

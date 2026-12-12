@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://azure.microsoft.com/services/kubernetes-service/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-12T15:13:22.378Z",
-  "updatedAt": "2026-12-12T15:13:22.378Z"
+  "updatedAt": "2026-12-12T15:13:22.378Z",
+  "lastVerified": "2026-12-12T16:39:56.683Z",
+  "qualityScore": 52
 }

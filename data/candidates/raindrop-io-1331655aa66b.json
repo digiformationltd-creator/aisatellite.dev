@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://raindrop.io"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-12T15:13:22.380Z",
-  "updatedAt": "2026-12-12T15:13:22.380Z"
+  "updatedAt": "2026-12-12T15:13:22.380Z",
+  "lastVerified": "2026-12-12T16:53:10.223Z",
+  "qualityScore": 52
 }

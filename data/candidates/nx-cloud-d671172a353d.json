@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://nx.dev/ci"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-12T15:13:22.381Z",
-  "updatedAt": "2026-12-12T15:13:22.381Z"
+  "updatedAt": "2026-12-12T15:13:22.381Z",
+  "lastVerified": "2026-12-12T16:50:37.696Z",
+  "qualityScore": 52
 }

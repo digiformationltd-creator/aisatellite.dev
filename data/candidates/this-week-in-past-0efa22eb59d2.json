@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://github.com/RouHim/this-week-in-past"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-12T15:13:22.554Z",
-  "updatedAt": "2026-12-12T15:13:22.554Z"
+  "updatedAt": "2026-12-12T15:13:22.554Z",
+  "lastVerified": "2026-12-12T16:56:58.643Z",
+  "qualityScore": 55
 }

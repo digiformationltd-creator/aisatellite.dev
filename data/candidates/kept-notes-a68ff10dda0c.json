@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://keepitkept.xyz"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-12T15:13:22.555Z",
-  "updatedAt": "2026-12-12T15:13:22.555Z"
+  "updatedAt": "2026-12-12T15:13:22.555Z",
+  "lastVerified": "2026-12-12T16:47:49.284Z",
+  "qualityScore": 52
 }

@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://openrouter.ai/models?q=free"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-12T15:13:22.385Z",
-  "updatedAt": "2026-12-12T15:13:22.385Z"
+  "updatedAt": "2026-12-12T15:13:22.385Z",
+  "lastVerified": "2026-12-12T16:51:08.183Z",
+  "qualityScore": 52
 }

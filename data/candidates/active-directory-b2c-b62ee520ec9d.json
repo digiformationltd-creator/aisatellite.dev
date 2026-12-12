@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://azure.microsoft.com/services/active-directory/external-identities/b2c/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-12T15:13:22.378Z",
-  "updatedAt": "2026-12-12T15:13:22.378Z"
+  "updatedAt": "2026-12-12T15:13:22.378Z",
+  "lastVerified": "2026-12-12T16:38:43.589Z",
+  "qualityScore": 47
 }

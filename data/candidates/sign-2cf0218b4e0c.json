@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://zoho.com/sign"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-12T15:13:22.378Z",
-  "updatedAt": "2026-12-12T15:13:22.378Z"
+  "updatedAt": "2026-12-12T15:13:22.378Z",
+  "lastVerified": "2026-12-12T16:54:51.905Z",
+  "qualityScore": 47
 }

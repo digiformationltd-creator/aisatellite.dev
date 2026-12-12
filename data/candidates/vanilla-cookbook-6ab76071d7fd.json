@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://vanilla-cookbook.readthedocs.io/en/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-12T15:13:22.554Z",
-  "updatedAt": "2026-12-12T15:13:22.554Z"
+  "updatedAt": "2026-12-12T15:13:22.554Z",
+  "lastVerified": "2026-12-12T16:58:00.436Z",
+  "qualityScore": 52
 }

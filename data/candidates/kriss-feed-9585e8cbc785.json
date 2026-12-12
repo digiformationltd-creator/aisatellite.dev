@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://github.com/tontof/kriss_feed"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-12T15:13:22.552Z",
-  "updatedAt": "2026-12-12T15:13:22.552Z"
+  "updatedAt": "2026-12-12T15:13:22.552Z",
+  "lastVerified": "2026-12-12T16:48:00.704Z",
+  "qualityScore": 55
 }

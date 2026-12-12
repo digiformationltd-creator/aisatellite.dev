@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://jupyterlab.readthedocs.io/en/stable/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-12T15:13:22.554Z",
-  "updatedAt": "2026-12-12T15:13:22.554Z"
+  "updatedAt": "2026-12-12T15:13:22.554Z",
+  "lastVerified": "2026-12-12T16:47:40.239Z",
+  "qualityScore": 52
 }

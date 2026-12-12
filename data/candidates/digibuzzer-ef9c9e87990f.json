@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://digibuzzer.app/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-12T15:13:22.553Z",
-  "updatedAt": "2026-12-12T15:13:22.553Z"
+  "updatedAt": "2026-12-12T15:13:22.553Z",
+  "lastVerified": "2026-12-12T16:42:31.311Z",
+  "qualityScore": 52
 }

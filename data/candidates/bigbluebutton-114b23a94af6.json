@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://bigbluebutton.org/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-12T15:13:22.552Z",
-  "updatedAt": "2026-12-12T15:13:22.552Z"
+  "updatedAt": "2026-12-12T15:13:22.552Z",
+  "lastVerified": "2026-12-12T16:40:08.639Z",
+  "qualityScore": 52
 }

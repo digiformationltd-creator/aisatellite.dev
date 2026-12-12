@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://jam.dev"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-12T15:13:22.384Z",
-  "updatedAt": "2026-12-12T15:13:22.384Z"
+  "updatedAt": "2026-12-12T15:13:22.384Z",
+  "lastVerified": "2026-12-12T16:47:24.191Z",
+  "qualityScore": 52
 }

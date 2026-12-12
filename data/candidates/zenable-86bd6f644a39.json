@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://zenable.io"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-12T15:13:22.385Z",
-  "updatedAt": "2026-12-12T15:13:22.385Z"
+  "updatedAt": "2026-12-12T15:13:22.385Z",
+  "lastVerified": "2026-12-12T16:59:10.653Z",
+  "qualityScore": 52
 }

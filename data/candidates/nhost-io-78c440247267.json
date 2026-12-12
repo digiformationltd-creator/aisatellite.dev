@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://nhost.io"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-12T15:13:22.385Z",
-  "updatedAt": "2026-12-12T15:13:22.385Z"
+  "updatedAt": "2026-12-12T15:13:22.385Z",
+  "lastVerified": "2026-12-12T16:50:24.796Z",
+  "qualityScore": 52
 }

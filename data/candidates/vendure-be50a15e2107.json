@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.vendure.io"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-12T15:13:22.552Z",
-  "updatedAt": "2026-12-12T15:13:22.552Z"
+  "updatedAt": "2026-12-12T15:13:22.552Z",
+  "lastVerified": "2026-12-12T16:58:04.992Z",
+  "qualityScore": 52
 }

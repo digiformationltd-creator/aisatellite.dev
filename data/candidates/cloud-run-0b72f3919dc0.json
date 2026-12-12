@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://cloud.google.com/run"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-12T15:13:22.378Z",
-  "updatedAt": "2026-12-12T15:13:22.378Z"
+  "updatedAt": "2026-12-12T15:13:22.378Z",
+  "lastVerified": "2026-12-12T16:41:09.678Z",
+  "qualityScore": 52
 }

@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://github.com/smallwat3r/shhh"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-12T15:13:22.551Z",
-  "updatedAt": "2026-12-12T15:13:22.551Z"
+  "updatedAt": "2026-12-12T15:13:22.551Z",
+  "lastVerified": "2026-12-12T16:54:44.291Z",
+  "qualityScore": 55
 }

@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://static-web-server.net/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-12T15:13:22.555Z",
-  "updatedAt": "2026-12-12T15:13:22.555Z"
+  "updatedAt": "2026-12-12T15:13:22.555Z",
+  "lastVerified": "2026-12-12T16:55:50.819Z",
+  "qualityScore": 52
 }

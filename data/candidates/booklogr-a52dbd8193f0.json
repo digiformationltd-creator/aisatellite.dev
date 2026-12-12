@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://github.com/Mozzo1000/booklogr"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-12T15:13:22.552Z",
-  "updatedAt": "2026-12-12T15:13:22.552Z"
+  "updatedAt": "2026-12-12T15:13:22.552Z",
+  "lastVerified": "2026-12-12T16:40:20.040Z",
+  "qualityScore": 55
 }

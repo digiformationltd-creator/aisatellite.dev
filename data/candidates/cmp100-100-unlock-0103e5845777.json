@@ -30,7 +30,9 @@
   "evidenceUrls": [
     "https://github.com/6Robert123/cmp100-100-unlock"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-12T15:13:23.473Z",
-  "updatedAt": "2026-12-12T15:13:23.473Z"
+  "updatedAt": "2026-12-12T15:13:23.473Z",
+  "lastVerified": "2026-12-12T16:41:15.306Z",
+  "qualityScore": 80
 }

@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://dmarcmetric.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-12T15:13:22.384Z",
-  "updatedAt": "2026-12-12T15:13:22.384Z"
+  "updatedAt": "2026-12-12T15:13:22.384Z",
+  "lastVerified": "2026-12-12T16:42:41.387Z",
+  "qualityScore": 52
 }

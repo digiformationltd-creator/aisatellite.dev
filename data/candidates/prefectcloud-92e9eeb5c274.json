@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.prefect.io/cloud/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-12T15:13:22.379Z",
-  "updatedAt": "2026-12-12T15:13:22.379Z"
+  "updatedAt": "2026-12-12T15:13:22.379Z",
+  "lastVerified": "2026-12-12T16:52:23.700Z",
+  "qualityScore": 52
 }

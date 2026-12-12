@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.cis.upenn.edu/~bcpierce/unison/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-12T15:13:22.552Z",
-  "updatedAt": "2026-12-12T15:13:22.552Z"
+  "updatedAt": "2026-12-12T15:13:22.552Z",
+  "lastVerified": "2026-12-12T16:57:46.600Z",
+  "qualityScore": 52
 }

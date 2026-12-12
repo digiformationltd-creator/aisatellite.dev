@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.mediawiki.org/wiki/MediaWiki"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-12T15:13:22.555Z",
-  "updatedAt": "2026-12-12T15:13:22.555Z"
+  "updatedAt": "2026-12-12T15:13:22.555Z",
+  "lastVerified": "2026-12-12T16:49:35.477Z",
+  "qualityScore": 52
 }

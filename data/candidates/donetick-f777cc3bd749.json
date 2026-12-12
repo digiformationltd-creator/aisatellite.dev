@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://donetick.com"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-12T15:13:22.555Z",
-  "updatedAt": "2026-12-12T15:13:22.555Z"
+  "updatedAt": "2026-12-12T15:13:22.555Z",
+  "lastVerified": "2026-12-12T16:42:53.381Z",
+  "qualityScore": 52
 }

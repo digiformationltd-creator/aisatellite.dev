@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://polydoc.tech"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-12T15:13:22.379Z",
-  "updatedAt": "2026-12-12T15:13:22.379Z"
+  "updatedAt": "2026-12-12T15:13:22.379Z",
+  "lastVerified": "2026-12-12T16:52:12.026Z",
+  "qualityScore": 52
 }
