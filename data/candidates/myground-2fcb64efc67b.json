@@ -1,0 +1,20 @@
+{
+  "id": "myground-2fcb64efc67b",
+  "canonicalUrl": "https://myground.online/",
+  "name": "MyGround",
+  "description": "Self-hosting platform that installs and manages apps on your own hardware with a single command, handling Docker orchestration, Tailscale/Cloudflare networking, encrypted backups and GPU passthrough. ([Source Code](https://github.com/backmeupplz/myground)) `MIT` `Rust/deb`",
+  "category": "free-tools",
+  "tags": [
+    "free-tools",
+    "awesome-selfhosted"
+  ],
+  "officialUrl": "https://myground.online",
+  "freeClassification": "unknown",
+  "freeTierLimitations": [],
+  "evidenceUrls": [
+    "https://myground.online"
+  ],
+  "status": "discovered",
+  "discoveredAt": "2026-12-13T13:59:58.435Z",
+  "updatedAt": "2026-12-13T13:59:58.435Z"
+}

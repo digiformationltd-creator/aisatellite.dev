@@ -1,0 +1,20 @@
+{
+  "id": "mapricot-com-ecd46984a8ff",
+  "canonicalUrl": "https://mapricot.com/",
+  "name": "mapricot.com",
+  "description": "Free map tiles, plus geocoding, places, routing, and IP lookup APIs. 250,000 free requests every 30 days.",
+  "category": "free-tools",
+  "tags": [
+    "free-tools",
+    "free-for-dev"
+  ],
+  "officialUrl": "https://mapricot.com/",
+  "freeClassification": "unknown",
+  "freeTierLimitations": [],
+  "evidenceUrls": [
+    "https://mapricot.com/"
+  ],
+  "status": "discovered",
+  "discoveredAt": "2026-12-13T13:59:58.400Z",
+  "updatedAt": "2026-12-13T13:59:58.400Z"
+}

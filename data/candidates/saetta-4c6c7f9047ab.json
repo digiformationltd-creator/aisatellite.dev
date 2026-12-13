@@ -30,15 +30,13 @@
   "documentationUrl": "https://saetta.dev",
   "freeClassification": "unknown",
   "freeTierLimitations": [],
-  "githubStars": 26,
+  "githubStars": 29,
   "githubForks": 0,
-  "lastRepositoryUpdate": "2026-12-06T05:15:18Z",
+  "lastRepositoryUpdate": "2026-12-13T12:55:41Z",
   "evidenceUrls": [
     "https://github.com/antonellof/saetta"
   ],
-  "status": "verified",
-  "discoveredAt": "2026-12-06T08:24:12.388Z",
-  "updatedAt": "2026-12-06T08:24:12.388Z",
-  "lastVerified": "2026-12-12T16:53:58.543Z",
-  "qualityScore": 77
+  "status": "discovered",
+  "discoveredAt": "2026-12-13T13:59:59.278Z",
+  "updatedAt": "2026-12-13T13:59:59.278Z"
 }

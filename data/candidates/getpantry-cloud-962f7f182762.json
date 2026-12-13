@@ -14,8 +14,7 @@
   "evidenceUrls": [
     "https://getpantry.cloud/"
   ],
-  "status": "rejected",
-  "discoveredAt": "2026-12-12T15:13:22.386Z",
-  "updatedAt": "2026-12-12T15:13:22.386Z",
-  "rejectionReason": "Canonical link unreachable; No license information provided. Public availability does not imply open source.; Ineligible classification: unknown"
+  "status": "discovered",
+  "discoveredAt": "2026-12-13T13:59:58.399Z",
+  "updatedAt": "2026-12-13T13:59:58.399Z"
 }

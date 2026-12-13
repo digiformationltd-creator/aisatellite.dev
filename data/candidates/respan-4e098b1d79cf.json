@@ -14,9 +14,7 @@
   "evidenceUrls": [
     "https://www.respan.ai/"
   ],
-  "status": "verified",
-  "discoveredAt": "2026-12-12T15:13:22.385Z",
-  "updatedAt": "2026-12-12T15:13:22.385Z",
-  "lastVerified": "2026-12-12T16:53:33.752Z",
-  "qualityScore": 52
+  "status": "discovered",
+  "discoveredAt": "2026-12-13T13:59:58.397Z",
+  "updatedAt": "2026-12-13T13:59:58.397Z"
 }

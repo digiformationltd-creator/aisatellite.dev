@@ -1,0 +1,34 @@
+{
+  "id": "qwen3-8-flash-next-fp4-local-dgx-spark-b9f975318e95",
+  "canonicalUrl": "https://github.com/Haki0x/Qwen3.8-Flash-Next-FP4-Local-DGX-Spark",
+  "name": "Qwen3.8-Flash-Next-FP4-Local-DGX-Spark",
+  "description": "One-command recipe to serve nvidia/Qwen3.8-Flash-Next-FP4-Local on a single NVIDIA DGX Spark with vLLM (OpenAI-compatible API).",
+  "category": "local-llm",
+  "tags": [
+    "dgx-spark",
+    "fp4",
+    "gb10",
+    "llm-inference",
+    "local-llm",
+    "nvfp4",
+    "nvidia",
+    "qwen",
+    "vllm"
+  ],
+  "repositoryUrl": "https://github.com/Haki0x/Qwen3.8-Flash-Next-FP4-Local-DGX-Spark",
+  "officialUrl": "https://huggingface.co/nvidia/Qwen3.8-Flash-Next-FP4-Local",
+  "documentationUrl": "https://huggingface.co/nvidia/Qwen3.8-Flash-Next-FP4-Local",
+  "licenseSpdx": "MIT",
+  "licenseEvidenceUrl": "https://github.com/Haki0x/Qwen3.8-Flash-Next-FP4-Local-DGX-Spark/blob/main/LICENSE",
+  "freeClassification": "open_source",
+  "freeTierLimitations": [],
+  "githubStars": 8,
+  "githubForks": 0,
+  "lastRepositoryUpdate": "2026-12-13T12:52:00Z",
+  "evidenceUrls": [
+    "https://github.com/Haki0x/Qwen3.8-Flash-Next-FP4-Local-DGX-Spark"
+  ],
+  "status": "discovered",
+  "discoveredAt": "2026-12-13T13:59:59.278Z",
+  "updatedAt": "2026-12-13T13:59:59.278Z"
+}

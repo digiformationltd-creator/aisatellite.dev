@@ -1,0 +1,20 @@
+{
+  "id": "maintainerr-50b4299f62c2",
+  "canonicalUrl": "https://maintainerr.info/",
+  "name": "Maintainerr",
+  "description": "Rule-based library maintenance tool that automates media cleanup for Plex, Jellyfin and Emby. ([Source Code](https://github.com/Maintainerr/Maintainerr)) `MIT` `Docker/K8S`",
+  "category": "free-tools",
+  "tags": [
+    "free-tools",
+    "awesome-selfhosted"
+  ],
+  "officialUrl": "https://maintainerr.info",
+  "freeClassification": "unknown",
+  "freeTierLimitations": [],
+  "evidenceUrls": [
+    "https://maintainerr.info"
+  ],
+  "status": "discovered",
+  "discoveredAt": "2026-12-13T13:59:58.433Z",
+  "updatedAt": "2026-12-13T13:59:58.433Z"
+}

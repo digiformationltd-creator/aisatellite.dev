@@ -14,9 +14,7 @@
   "evidenceUrls": [
     "https://github.com/warp-tech/warpgate"
   ],
-  "status": "verified",
-  "discoveredAt": "2026-12-12T15:13:22.554Z",
-  "updatedAt": "2026-12-12T15:13:22.554Z",
-  "lastVerified": "2026-12-12T16:58:27.214Z",
-  "qualityScore": 55
+  "status": "discovered",
+  "discoveredAt": "2026-12-13T13:59:58.435Z",
+  "updatedAt": "2026-12-13T13:59:58.435Z"
 }
