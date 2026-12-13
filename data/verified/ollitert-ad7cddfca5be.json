@@ -1,0 +1,37 @@
+{
+  "id": "ollitert-ad7cddfca5be",
+  "canonicalUrl": "https://github.com/NightMean/OlliteRT",
+  "name": "OlliteRT",
+  "description": "Turn your Android phone into an OpenAI-compatible LLM inference server - Fully local, private and Open Source",
+  "category": "local-llm",
+  "tags": [
+    "android",
+    "anthropic-api",
+    "gemma",
+    "home-assistant",
+    "kotlin-android",
+    "litert",
+    "litert-lm",
+    "llm",
+    "llm-inference",
+    "local-llm",
+    "on-device-ai",
+    "openai-api"
+  ],
+  "repositoryUrl": "https://github.com/NightMean/OlliteRT",
+  "licenseSpdx": "Apache-2.0",
+  "licenseEvidenceUrl": "https://github.com/NightMean/OlliteRT/blob/main/LICENSE",
+  "freeClassification": "open_source",
+  "freeTierLimitations": [],
+  "githubStars": 680,
+  "githubForks": 106,
+  "lastRepositoryUpdate": "2026-12-13T13:21:16Z",
+  "evidenceUrls": [
+    "https://github.com/NightMean/OlliteRT"
+  ],
+  "status": "verified",
+  "discoveredAt": "2026-12-13T13:59:59.277Z",
+  "updatedAt": "2026-12-13T13:59:59.278Z",
+  "lastVerified": "2026-12-13T15:54:34.574Z",
+  "qualityScore": 81
+}

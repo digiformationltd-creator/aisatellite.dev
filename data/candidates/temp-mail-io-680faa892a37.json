@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://temp-mail.io"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-13T13:59:58.396Z",
-  "updatedAt": "2026-12-13T13:59:58.396Z"
+  "updatedAt": "2026-12-13T13:59:58.396Z",
+  "lastVerified": "2026-12-13T16:01:21.919Z",
+  "qualityScore": 52
 }

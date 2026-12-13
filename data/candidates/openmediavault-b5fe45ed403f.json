@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.openmediavault.org/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-13T13:59:58.435Z",
-  "updatedAt": "2026-12-13T13:59:58.435Z"
+  "updatedAt": "2026-12-13T13:59:58.435Z",
+  "lastVerified": "2026-12-13T15:54:58.641Z",
+  "qualityScore": 52
 }

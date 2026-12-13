@@ -16,8 +16,10 @@
     "https://www.goatcounter.com/",
     "https://www.goatcounter.com"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-13T13:59:58.427Z",
   "updatedAt": "2026-12-13T13:59:59.700Z",
-  "githubStars": 0
+  "githubStars": 0,
+  "lastVerified": "2026-12-13T15:48:39.812Z",
+  "qualityScore": 57
 }

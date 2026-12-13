@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://dynv6.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-13T13:59:58.398Z",
-  "updatedAt": "2026-12-13T13:59:58.398Z"
+  "updatedAt": "2026-12-13T13:59:58.398Z",
+  "lastVerified": "2026-12-13T15:45:58.268Z",
+  "qualityScore": 52
 }

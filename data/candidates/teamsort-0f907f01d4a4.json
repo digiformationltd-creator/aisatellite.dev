@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://teamsort.world"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-13T13:59:58.387Z",
-  "updatedAt": "2026-12-13T13:59:58.387Z"
+  "updatedAt": "2026-12-13T13:59:58.387Z",
+  "lastVerified": "2026-12-13T16:01:16.918Z",
+  "qualityScore": 52
 }

@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://bonsai.io/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-13T13:59:58.394Z",
-  "updatedAt": "2026-12-13T13:59:58.394Z"
+  "updatedAt": "2026-12-13T13:59:58.394Z",
+  "lastVerified": "2026-12-13T15:42:39.915Z",
+  "qualityScore": 52
 }

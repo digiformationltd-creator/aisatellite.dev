@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://github.com/thomas4019/expressa"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-13T13:59:58.429Z",
-  "updatedAt": "2026-12-13T13:59:58.429Z"
+  "updatedAt": "2026-12-13T13:59:58.429Z",
+  "lastVerified": "2026-12-13T15:46:49.985Z",
+  "qualityScore": 55
 }

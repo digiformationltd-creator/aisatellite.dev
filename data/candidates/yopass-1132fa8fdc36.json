@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://github.com/jhaals/yopass"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-13T13:59:58.434Z",
-  "updatedAt": "2026-12-13T13:59:58.434Z"
+  "updatedAt": "2026-12-13T13:59:58.434Z",
+  "lastVerified": "2026-12-13T16:04:02.809Z",
+  "qualityScore": 55
 }

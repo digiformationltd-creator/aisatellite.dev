@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://developers.redhat.com"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-13T13:59:58.403Z",
-  "updatedAt": "2026-12-13T13:59:58.403Z"
+  "updatedAt": "2026-12-13T13:59:58.403Z",
+  "lastVerified": "2026-12-13T15:57:22.405Z",
+  "qualityScore": 52
 }

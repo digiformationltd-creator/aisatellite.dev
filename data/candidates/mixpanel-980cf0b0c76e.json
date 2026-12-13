@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://mixpanel.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-13T13:59:58.402Z",
-  "updatedAt": "2026-12-13T13:59:58.402Z"
+  "updatedAt": "2026-12-13T13:59:58.402Z",
+  "lastVerified": "2026-12-13T15:53:33.049Z",
+  "qualityScore": 52
 }

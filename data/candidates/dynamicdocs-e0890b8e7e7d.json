@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://advicement.io"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-13T13:59:58.385Z",
-  "updatedAt": "2026-12-13T13:59:58.385Z"
+  "updatedAt": "2026-12-13T13:59:58.385Z",
+  "lastVerified": "2026-12-13T15:45:57.267Z",
+  "qualityScore": 52
 }

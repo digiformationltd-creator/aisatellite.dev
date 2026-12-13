@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://lardbit.github.io/nefarious/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-13T13:59:58.433Z",
-  "updatedAt": "2026-12-13T13:59:58.433Z"
+  "updatedAt": "2026-12-13T13:59:58.433Z",
+  "lastVerified": "2026-12-13T15:53:55.913Z",
+  "qualityScore": 52
 }

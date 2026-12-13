@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://embed.ly/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-13T13:59:58.399Z",
-  "updatedAt": "2026-12-13T13:59:58.399Z"
+  "updatedAt": "2026-12-13T13:59:58.399Z",
+  "lastVerified": "2026-12-13T15:46:22.168Z",
+  "qualityScore": 52
 }

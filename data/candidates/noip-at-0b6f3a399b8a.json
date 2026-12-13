@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://noip.at/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-13T13:59:58.398Z",
-  "updatedAt": "2026-12-13T13:59:58.398Z"
+  "updatedAt": "2026-12-13T13:59:58.398Z",
+  "lastVerified": "2026-12-13T15:54:11.792Z",
+  "qualityScore": 52
 }

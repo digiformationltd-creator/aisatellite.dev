@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://appaigateway.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-13T13:59:58.384Z",
-  "updatedAt": "2026-12-13T13:59:58.384Z"
+  "updatedAt": "2026-12-13T13:59:58.384Z",
+  "lastVerified": "2026-12-13T15:41:35.058Z",
+  "qualityScore": 52
 }

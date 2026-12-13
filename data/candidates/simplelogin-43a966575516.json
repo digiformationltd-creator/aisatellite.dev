@@ -16,8 +16,10 @@
     "https://simplelogin.io/",
     "https://simplelogin.io"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-13T13:59:58.428Z",
   "updatedAt": "2026-12-13T13:59:59.700Z",
-  "githubStars": 0
+  "githubStars": 0,
+  "lastVerified": "2026-12-13T15:59:16.500Z",
+  "qualityScore": 57
 }

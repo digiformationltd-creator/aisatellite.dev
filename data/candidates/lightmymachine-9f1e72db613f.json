@@ -27,7 +27,9 @@
   "evidenceUrls": [
     "https://github.com/Sakib-Dalal/LightMyMachine"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-13T13:59:58.877Z",
-  "updatedAt": "2026-12-13T13:59:58.877Z"
+  "updatedAt": "2026-12-13T13:59:58.877Z",
+  "lastVerified": "2026-12-13T15:51:34.244Z",
+  "qualityScore": 78
 }

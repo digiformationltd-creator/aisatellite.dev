@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://oupala.github.io/apaxy/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-13T13:59:58.431Z",
-  "updatedAt": "2026-12-13T13:59:58.431Z"
+  "updatedAt": "2026-12-13T13:59:58.431Z",
+  "lastVerified": "2026-12-13T15:41:32.779Z",
+  "qualityScore": 52
 }

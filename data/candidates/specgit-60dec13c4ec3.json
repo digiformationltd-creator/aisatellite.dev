@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://specgit.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-13T13:59:58.387Z",
-  "updatedAt": "2026-12-13T13:59:58.387Z"
+  "updatedAt": "2026-12-13T13:59:58.387Z",
+  "lastVerified": "2026-12-13T16:00:05.325Z",
+  "qualityScore": 52
 }

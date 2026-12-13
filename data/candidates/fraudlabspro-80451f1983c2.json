@@ -14,8 +14,10 @@
   "evidenceUrls": [
     "https://www.fraudlabspro.com"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-13T13:59:58.402Z",
   "updatedAt": "2026-12-13T13:59:59.699Z",
-  "githubStars": 0
+  "githubStars": 0,
+  "lastVerified": "2026-12-13T15:47:44.118Z",
+  "qualityScore": 52
 }

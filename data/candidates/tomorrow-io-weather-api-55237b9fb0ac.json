@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.tomorrow.io/weather-api/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-13T13:59:58.386Z",
-  "updatedAt": "2026-12-13T13:59:58.386Z"
+  "updatedAt": "2026-12-13T13:59:58.386Z",
+  "lastVerified": "2026-12-13T16:01:57.292Z",
+  "qualityScore": 52
 }

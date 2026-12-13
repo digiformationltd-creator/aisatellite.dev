@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://goharbor.io/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-13T13:59:58.431Z",
-  "updatedAt": "2026-12-13T13:59:58.431Z"
+  "updatedAt": "2026-12-13T13:59:58.431Z",
+  "lastVerified": "2026-12-13T15:49:04.070Z",
+  "qualityScore": 52
 }

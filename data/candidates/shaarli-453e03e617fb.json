@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://github.com/shaarli/Shaarli"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-13T13:59:58.427Z",
-  "updatedAt": "2026-12-13T13:59:58.427Z"
+  "updatedAt": "2026-12-13T13:59:58.427Z",
+  "lastVerified": "2026-12-13T15:58:57.901Z",
+  "qualityScore": 55
 }

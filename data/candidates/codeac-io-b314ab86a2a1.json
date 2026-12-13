@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.codeac.io/infrastructure-as-code.html?ref=free-for-dev"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-13T13:59:58.387Z",
-  "updatedAt": "2026-12-13T13:59:58.387Z"
+  "updatedAt": "2026-12-13T13:59:58.387Z",
+  "lastVerified": "2026-12-13T15:43:50.692Z",
+  "qualityScore": 52
 }

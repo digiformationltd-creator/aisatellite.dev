@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://azure.microsoft.com/pricing/details/bandwidth/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-13T13:59:58.383Z",
-  "updatedAt": "2026-12-13T13:59:58.383Z"
+  "updatedAt": "2026-12-13T13:59:58.383Z",
+  "lastVerified": "2026-12-13T15:42:17.190Z",
+  "qualityScore": 47
 }

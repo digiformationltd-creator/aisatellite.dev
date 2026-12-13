@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://typebot.io"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-13T13:59:58.427Z",
-  "updatedAt": "2026-12-13T13:59:58.427Z"
+  "updatedAt": "2026-12-13T13:59:58.427Z",
+  "lastVerified": "2026-12-13T16:02:26.013Z",
+  "qualityScore": 52
 }

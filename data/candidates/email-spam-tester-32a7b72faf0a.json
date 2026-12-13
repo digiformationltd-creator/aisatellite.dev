@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://email-spam-tester.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-13T13:59:58.395Z",
-  "updatedAt": "2026-12-13T13:59:58.395Z"
+  "updatedAt": "2026-12-13T13:59:58.395Z",
+  "lastVerified": "2026-12-13T15:46:17.317Z",
+  "qualityScore": 52
 }

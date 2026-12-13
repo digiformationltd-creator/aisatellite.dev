@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://azure.microsoft.com/pricing/details/app-service/static/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-13T13:59:58.383Z",
-  "updatedAt": "2026-12-13T13:59:58.383Z"
+  "updatedAt": "2026-12-13T13:59:58.383Z",
+  "lastVerified": "2026-12-13T16:00:22.578Z",
+  "qualityScore": 52
 }

@@ -1,0 +1,37 @@
+{
+  "id": "wajiha-kit-a087f946cdd9",
+  "canonicalUrl": "https://github.com/DiyarFirasmusa/wajiha-kit",
+  "name": "wajiha-kit",
+  "description": "A Claude Code plugin that makes your coding assistant work like a frontend team. New projects from five plain questions on verified React + TypeScript foundations (dashboard, website, both); skills, agents, guards and quality gates for existing projects. Arabic and English.",
+  "category": "ai-coding",
+  "tags": [
+    "ai-coding",
+    "arabic",
+    "claude-code",
+    "claude-code-plugin",
+    "dashboard",
+    "frontend",
+    "react",
+    "rtl",
+    "tanstack",
+    "typescript"
+  ],
+  "repositoryUrl": "https://github.com/DiyarFirasmusa/wajiha-kit",
+  "officialUrl": "https://www.wajihakit.com",
+  "documentationUrl": "https://www.wajihakit.com",
+  "licenseSpdx": "MIT",
+  "licenseEvidenceUrl": "https://github.com/DiyarFirasmusa/wajiha-kit/blob/main/LICENSE",
+  "freeClassification": "open_source",
+  "freeTierLimitations": [],
+  "githubStars": 1,
+  "githubForks": 1,
+  "lastRepositoryUpdate": "2026-12-13T11:44:28Z",
+  "evidenceUrls": [
+    "https://github.com/DiyarFirasmusa/wajiha-kit"
+  ],
+  "status": "verified",
+  "discoveredAt": "2026-12-13T13:59:59.697Z",
+  "updatedAt": "2026-12-13T13:59:59.697Z",
+  "lastVerified": "2026-12-13T16:03:10.526Z",
+  "qualityScore": 89
+}

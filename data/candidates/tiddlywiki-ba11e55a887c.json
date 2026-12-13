@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://tiddlywiki.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-13T13:59:58.436Z",
-  "updatedAt": "2026-12-13T13:59:58.436Z"
+  "updatedAt": "2026-12-13T13:59:58.436Z",
+  "lastVerified": "2026-12-13T16:01:42.668Z",
+  "qualityScore": 52
 }

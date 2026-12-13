@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://sonarr.tv/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-13T13:59:58.433Z",
-  "updatedAt": "2026-12-13T13:59:58.433Z"
+  "updatedAt": "2026-12-13T13:59:58.433Z",
+  "lastVerified": "2026-12-13T16:00:01.528Z",
+  "qualityScore": 52
 }

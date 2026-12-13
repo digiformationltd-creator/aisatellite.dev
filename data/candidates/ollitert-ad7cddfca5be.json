@@ -29,7 +29,9 @@
   "evidenceUrls": [
     "https://github.com/NightMean/OlliteRT"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-13T13:59:59.277Z",
-  "updatedAt": "2026-12-13T13:59:59.278Z"
+  "updatedAt": "2026-12-13T13:59:59.278Z",
+  "lastVerified": "2026-12-13T15:54:34.574Z",
+  "qualityScore": 81
 }

@@ -1,0 +1,41 @@
+{
+  "id": "dep-drift-cff91ef027b8",
+  "canonicalUrl": "https://github.com/Ajay702/dep-drift",
+  "name": "dep-drift",
+  "description": "Find the dependencies your AI coding assistant is too old to know about. Checks your lockfile against the model's training cutoff.",
+  "category": "ai-coding",
+  "tags": [
+    "ai",
+    "ai-coding",
+    "claude",
+    "cli",
+    "copilot",
+    "crates",
+    "cursor",
+    "dependencies",
+    "developer-tools",
+    "knowledge-cutoff",
+    "llm",
+    "lockfile",
+    "npm",
+    "pypi"
+  ],
+  "repositoryUrl": "https://github.com/Ajay702/dep-drift",
+  "officialUrl": "https://www.npmjs.com/package/llm-dep-drift",
+  "documentationUrl": "https://www.npmjs.com/package/llm-dep-drift",
+  "licenseSpdx": "MIT",
+  "licenseEvidenceUrl": "https://github.com/Ajay702/dep-drift/blob/main/LICENSE",
+  "freeClassification": "open_source",
+  "freeTierLimitations": [],
+  "githubStars": 0,
+  "githubForks": 1,
+  "lastRepositoryUpdate": "2026-12-13T10:40:04Z",
+  "evidenceUrls": [
+    "https://github.com/Ajay702/dep-drift"
+  ],
+  "status": "verified",
+  "discoveredAt": "2026-12-13T13:59:59.697Z",
+  "updatedAt": "2026-12-13T13:59:59.697Z",
+  "lastVerified": "2026-12-13T15:44:59.201Z",
+  "qualityScore": 89
+}

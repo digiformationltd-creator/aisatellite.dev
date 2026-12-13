@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://contentsquare.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-13T13:59:58.402Z",
-  "updatedAt": "2026-12-13T13:59:58.402Z"
+  "updatedAt": "2026-12-13T13:59:58.402Z",
+  "lastVerified": "2026-12-13T15:49:28.834Z",
+  "qualityScore": 52
 }

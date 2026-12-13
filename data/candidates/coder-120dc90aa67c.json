@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://coder.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-13T13:59:58.435Z",
-  "updatedAt": "2026-12-13T13:59:58.435Z"
+  "updatedAt": "2026-12-13T13:59:58.435Z",
+  "lastVerified": "2026-12-13T15:43:55.532Z",
+  "qualityScore": 52
 }

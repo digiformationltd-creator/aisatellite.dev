@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.hetzner.com/dns-console"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-13T13:59:58.398Z",
-  "updatedAt": "2026-12-13T13:59:58.398Z"
+  "updatedAt": "2026-12-13T13:59:58.398Z",
+  "lastVerified": "2026-12-13T15:49:13.681Z",
+  "qualityScore": 52
 }

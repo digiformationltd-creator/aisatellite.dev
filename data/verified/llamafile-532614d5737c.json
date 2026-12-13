@@ -1,0 +1,22 @@
+{
+  "id": "llamafile-532614d5737c",
+  "canonicalUrl": "https://docs.mozilla.ai/llamafile",
+  "name": "llamafile",
+  "description": "Portable C++ tool for bundling and running local LLMs as single-file executables with a web UI, OpenAI-compatible server, and CLI. ([Source Code](https://github.com/mozilla-ai/llamafile)) `Apache-2.0` `C++`",
+  "category": "free-tools",
+  "tags": [
+    "free-tools",
+    "awesome-selfhosted"
+  ],
+  "officialUrl": "https://docs.mozilla.ai/llamafile/",
+  "freeClassification": "unknown",
+  "freeTierLimitations": [],
+  "evidenceUrls": [
+    "https://docs.mozilla.ai/llamafile/"
+  ],
+  "status": "verified",
+  "discoveredAt": "2026-12-13T13:59:58.432Z",
+  "updatedAt": "2026-12-13T13:59:58.432Z",
+  "lastVerified": "2026-12-13T15:51:48.125Z",
+  "qualityScore": 52
+}

@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://gnome.pages.gitlab.gnome.org/rygel/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-13T13:59:58.433Z",
-  "updatedAt": "2026-12-13T13:59:58.433Z"
+  "updatedAt": "2026-12-13T13:59:58.433Z",
+  "lastVerified": "2026-12-13T15:58:03.075Z",
+  "qualityScore": 52
 }

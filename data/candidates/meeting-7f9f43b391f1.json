@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://zoho.com/meeting"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-13T13:59:58.384Z",
-  "updatedAt": "2026-12-13T13:59:58.384Z"
+  "updatedAt": "2026-12-13T13:59:58.384Z",
+  "lastVerified": "2026-12-13T15:53:11.335Z",
+  "qualityScore": 52
 }

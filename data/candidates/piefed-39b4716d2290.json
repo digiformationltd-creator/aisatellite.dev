@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://join.piefed.social"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-13T13:59:58.428Z",
-  "updatedAt": "2026-12-13T13:59:58.428Z"
+  "updatedAt": "2026-12-13T13:59:58.428Z",
+  "lastVerified": "2026-12-13T15:55:57.369Z",
+  "qualityScore": 52
 }

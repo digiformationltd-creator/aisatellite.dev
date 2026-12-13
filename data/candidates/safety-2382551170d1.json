@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.getsafety.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-13T13:59:58.390Z",
-  "updatedAt": "2026-12-13T13:59:58.390Z"
+  "updatedAt": "2026-12-13T13:59:58.390Z",
+  "lastVerified": "2026-12-13T15:58:08.747Z",
+  "qualityScore": 52
 }

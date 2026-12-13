@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.proofpoint.com/us/products/email-protection/open-source-email-solution"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-13T13:59:58.428Z",
-  "updatedAt": "2026-12-13T13:59:58.428Z"
+  "updatedAt": "2026-12-13T13:59:58.428Z",
+  "lastVerified": "2026-12-13T15:58:44.015Z",
+  "qualityScore": 52
 }

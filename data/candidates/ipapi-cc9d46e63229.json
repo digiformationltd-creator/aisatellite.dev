@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://ipapi.co/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-13T13:59:58.385Z",
-  "updatedAt": "2026-12-13T13:59:58.385Z"
+  "updatedAt": "2026-12-13T13:59:58.385Z",
+  "lastVerified": "2026-12-13T15:50:21.139Z",
+  "qualityScore": 52
 }

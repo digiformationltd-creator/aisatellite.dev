@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://aimeos.org/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-13T13:59:58.430Z",
-  "updatedAt": "2026-12-13T13:59:58.430Z"
+  "updatedAt": "2026-12-13T13:59:58.430Z",
+  "lastVerified": "2026-12-13T15:41:06.846Z",
+  "qualityScore": 52
 }

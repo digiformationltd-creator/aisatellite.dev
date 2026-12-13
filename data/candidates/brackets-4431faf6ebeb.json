@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://brackets.io/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-13T13:59:58.401Z",
-  "updatedAt": "2026-12-13T13:59:58.401Z"
+  "updatedAt": "2026-12-13T13:59:58.401Z",
+  "lastVerified": "2026-12-13T15:42:43.890Z",
+  "qualityScore": 52
 }

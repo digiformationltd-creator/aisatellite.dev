@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://basecamp.com/personal"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-13T13:59:58.398Z",
-  "updatedAt": "2026-12-13T13:59:58.398Z"
+  "updatedAt": "2026-12-13T13:59:58.398Z",
+  "lastVerified": "2026-12-13T15:42:18.161Z",
+  "qualityScore": 52
 }

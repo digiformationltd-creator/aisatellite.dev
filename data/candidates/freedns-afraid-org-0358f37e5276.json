@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://freedns.afraid.org/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-13T13:59:58.398Z",
-  "updatedAt": "2026-12-13T13:59:58.398Z"
+  "updatedAt": "2026-12-13T13:59:58.398Z",
+  "lastVerified": "2026-12-13T15:47:47.293Z",
+  "qualityScore": 52
 }

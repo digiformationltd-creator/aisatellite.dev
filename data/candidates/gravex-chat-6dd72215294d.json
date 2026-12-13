@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://chat.gravex.app/en/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-13T13:59:58.391Z",
-  "updatedAt": "2026-12-13T13:59:58.391Z"
+  "updatedAt": "2026-12-13T13:59:58.391Z",
+  "lastVerified": "2026-12-13T15:48:54.110Z",
+  "qualityScore": 52
 }
