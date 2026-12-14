@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://freeswitch.org/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-14T15:02:29.085Z",
-  "updatedAt": "2026-12-14T15:02:29.085Z"
+  "updatedAt": "2026-12-14T15:02:29.085Z",
+  "lastVerified": "2026-12-14T17:08:10.960Z",
+  "qualityScore": 52
 }

@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://phpsandbox.io/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-14T15:02:29.057Z",
-  "updatedAt": "2026-12-14T15:02:29.057Z"
+  "updatedAt": "2026-12-14T15:02:29.057Z",
+  "lastVerified": "2026-12-14T17:17:14.552Z",
+  "qualityScore": 52
 }

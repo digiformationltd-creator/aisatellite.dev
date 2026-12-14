@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://thingsboard.io/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-14T15:02:29.087Z",
-  "updatedAt": "2026-12-14T15:02:29.087Z"
+  "updatedAt": "2026-12-14T15:02:29.087Z",
+  "lastVerified": "2026-12-14T17:23:14.417Z",
+  "qualityScore": 52
 }

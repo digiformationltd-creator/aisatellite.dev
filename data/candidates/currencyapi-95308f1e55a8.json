@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://currencyapi.net/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-14T15:02:29.058Z",
-  "updatedAt": "2026-12-14T15:02:29.058Z"
+  "updatedAt": "2026-12-14T15:02:29.058Z",
+  "lastVerified": "2026-12-14T17:04:13.156Z",
+  "qualityScore": 52
 }

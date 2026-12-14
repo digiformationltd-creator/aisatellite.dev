@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.mutantmail.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-14T15:02:29.051Z",
-  "updatedAt": "2026-12-14T15:02:29.051Z"
+  "updatedAt": "2026-12-14T15:02:29.051Z",
+  "lastVerified": "2026-12-14T17:14:45.790Z",
+  "qualityScore": 52
 }

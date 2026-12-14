@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://staxa.dev/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-14T15:02:29.053Z",
-  "updatedAt": "2026-12-14T15:02:29.053Z"
+  "updatedAt": "2026-12-14T15:02:29.053Z",
+  "lastVerified": "2026-12-14T17:21:57.558Z",
+  "qualityScore": 52
 }

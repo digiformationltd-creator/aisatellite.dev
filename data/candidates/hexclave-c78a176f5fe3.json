@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://stack-auth.com"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-14T15:02:29.047Z",
-  "updatedAt": "2026-12-14T15:02:29.047Z"
+  "updatedAt": "2026-12-14T15:02:29.047Z",
+  "lastVerified": "2026-12-14T17:09:37.061Z",
+  "qualityScore": 52
 }

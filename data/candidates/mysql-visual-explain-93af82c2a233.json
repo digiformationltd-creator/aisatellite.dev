@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://mysqlexplain.com"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-14T15:02:29.059Z",
-  "updatedAt": "2026-12-14T15:02:29.059Z"
+  "updatedAt": "2026-12-14T15:02:29.059Z",
+  "lastVerified": "2026-12-14T17:14:48.982Z",
+  "qualityScore": 52
 }

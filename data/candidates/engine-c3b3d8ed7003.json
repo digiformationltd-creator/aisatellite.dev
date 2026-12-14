@@ -39,7 +39,9 @@
   "evidenceUrls": [
     "https://github.com/1bit-MONSTER/engine"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-14T15:02:30.353Z",
-  "updatedAt": "2026-12-14T15:02:30.353Z"
+  "updatedAt": "2026-12-14T15:02:30.353Z",
+  "lastVerified": "2026-12-14T17:06:32.737Z",
+  "qualityScore": 91
 }

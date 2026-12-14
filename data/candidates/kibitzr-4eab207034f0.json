@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://kibitzr.github.io"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-14T15:02:29.084Z",
-  "updatedAt": "2026-12-14T15:02:29.084Z"
+  "updatedAt": "2026-12-14T15:02:29.084Z",
+  "lastVerified": "2026-12-14T17:11:30.336Z",
+  "qualityScore": 52
 }

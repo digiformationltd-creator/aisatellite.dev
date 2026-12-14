@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://cannypigeons.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-14T15:02:29.050Z",
-  "updatedAt": "2026-12-14T15:02:29.050Z"
+  "updatedAt": "2026-12-14T15:02:29.050Z",
+  "lastVerified": "2026-12-14T17:02:18.142Z",
+  "qualityScore": 52
 }

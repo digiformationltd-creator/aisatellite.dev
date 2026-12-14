@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://mailkube.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-14T15:02:29.051Z",
-  "updatedAt": "2026-12-14T15:02:29.051Z"
+  "updatedAt": "2026-12-14T15:02:29.051Z",
+  "lastVerified": "2026-12-14T17:13:19.990Z",
+  "qualityScore": 52
 }

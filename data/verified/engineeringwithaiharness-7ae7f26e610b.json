@@ -1,0 +1,35 @@
+{
+  "id": "engineeringwithaiharness-7ae7f26e610b",
+  "canonicalUrl": "https://github.com/TheBackstoryIs/EngineeringWithAIHarness",
+  "name": "EngineeringWithAIHarness",
+  "description": "Engineering With AI (EWAI): a free harness that gives AI coding assistants project memory, a governed delivery workflow and independent review. Works with Claude Code, Codex, Google Antigravity and Grok Build.",
+  "category": "ai-coding",
+  "tags": [
+    "ai-agents",
+    "ai-coding",
+    "claude-code",
+    "code-review",
+    "codex",
+    "developer-tools",
+    "grok",
+    "mcp",
+    "software-engineering",
+    "spec-driven-development"
+  ],
+  "repositoryUrl": "https://github.com/TheBackstoryIs/EngineeringWithAIHarness",
+  "officialUrl": "https://www.conversationalcoding.dev/engineering-with-ai-harness/",
+  "documentationUrl": "https://www.conversationalcoding.dev/engineering-with-ai-harness/",
+  "freeClassification": "unknown",
+  "freeTierLimitations": [],
+  "githubStars": 0,
+  "githubForks": 0,
+  "lastRepositoryUpdate": "2026-12-14T14:55:40Z",
+  "evidenceUrls": [
+    "https://github.com/TheBackstoryIs/EngineeringWithAIHarness"
+  ],
+  "status": "verified",
+  "discoveredAt": "2026-12-14T15:02:30.894Z",
+  "updatedAt": "2026-12-14T15:02:30.894Z",
+  "lastVerified": "2026-12-14T17:06:33.205Z",
+  "qualityScore": 75
+}

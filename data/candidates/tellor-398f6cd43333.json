@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://tellor.cc/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-14T15:02:29.091Z",
-  "updatedAt": "2026-12-14T15:02:29.091Z"
+  "updatedAt": "2026-12-14T15:02:29.091Z",
+  "lastVerified": "2026-12-14T17:22:55.690Z",
+  "qualityScore": 52
 }

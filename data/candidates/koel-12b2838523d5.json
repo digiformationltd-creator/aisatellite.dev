@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://koel.dev/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-14T15:02:29.088Z",
-  "updatedAt": "2026-12-14T15:02:29.088Z"
+  "updatedAt": "2026-12-14T15:02:29.088Z",
+  "lastVerified": "2026-12-14T17:11:37.061Z",
+  "qualityScore": 52
 }

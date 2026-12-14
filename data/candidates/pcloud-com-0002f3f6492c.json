@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.pcloud.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-14T15:02:29.055Z",
-  "updatedAt": "2026-12-14T15:02:29.055Z"
+  "updatedAt": "2026-12-14T15:02:29.055Z",
+  "lastVerified": "2026-12-14T17:16:50.000Z",
+  "qualityScore": 52
 }

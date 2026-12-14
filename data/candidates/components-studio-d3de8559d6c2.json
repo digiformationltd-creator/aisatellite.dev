@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://webcomponents.dev/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-14T15:02:29.056Z",
-  "updatedAt": "2026-12-14T15:02:29.056Z"
+  "updatedAt": "2026-12-14T15:02:29.056Z",
+  "lastVerified": "2026-12-14T17:03:40.138Z",
+  "qualityScore": 52
 }

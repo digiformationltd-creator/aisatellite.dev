@@ -1,0 +1,35 @@
+{
+  "id": "smartide-f1b237ee0685",
+  "canonicalUrl": "https://github.com/mahi80/smartIDE",
+  "name": "smartIDE",
+  "description": "A compact desktop coding workspace that reviews with you: floating assistant overlay, review-first repository chat, parallel agents in git worktrees, and live workspace sharing.",
+  "category": "ai-coding",
+  "tags": [
+    "ai-agents",
+    "ai-coding",
+    "coding-assistant",
+    "desktop-app",
+    "developer-tools",
+    "electron",
+    "git-worktrees",
+    "ide",
+    "react",
+    "typescript"
+  ],
+  "repositoryUrl": "https://github.com/mahi80/smartIDE",
+  "officialUrl": "https://github.com/mahi80/smartide-downloads",
+  "documentationUrl": "https://github.com/mahi80/smartide-downloads",
+  "freeClassification": "unknown",
+  "freeTierLimitations": [],
+  "githubStars": 0,
+  "githubForks": 0,
+  "lastRepositoryUpdate": "2026-12-14T10:52:08Z",
+  "evidenceUrls": [
+    "https://github.com/mahi80/smartIDE"
+  ],
+  "status": "verified",
+  "discoveredAt": "2026-12-14T15:02:30.894Z",
+  "updatedAt": "2026-12-14T15:02:30.894Z",
+  "lastVerified": "2026-12-14T17:21:04.922Z",
+  "qualityScore": 75
+}

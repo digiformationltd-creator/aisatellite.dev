@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://savannah.nongnu.org/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-14T15:02:29.041Z",
-  "updatedAt": "2026-12-14T15:02:29.041Z"
+  "updatedAt": "2026-12-14T15:02:29.041Z",
+  "lastVerified": "2026-12-14T17:19:47.366Z",
+  "qualityScore": 52
 }

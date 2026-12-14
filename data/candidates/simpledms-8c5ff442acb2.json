@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://simpledms.eu"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-14T15:02:29.086Z",
-  "updatedAt": "2026-12-14T15:02:29.086Z"
+  "updatedAt": "2026-12-14T15:02:29.086Z",
+  "lastVerified": "2026-12-14T17:20:44.416Z",
+  "qualityScore": 52
 }

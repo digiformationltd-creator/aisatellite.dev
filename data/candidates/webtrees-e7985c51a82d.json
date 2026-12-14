@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.webtrees.net"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-14T15:02:29.087Z",
-  "updatedAt": "2026-12-14T15:02:29.087Z"
+  "updatedAt": "2026-12-14T15:02:29.087Z",
+  "lastVerified": "2026-12-14T17:24:57.864Z",
+  "qualityScore": 52
 }

@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.honeybadger.io"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-14T15:02:29.050Z",
-  "updatedAt": "2026-12-14T15:02:29.050Z"
+  "updatedAt": "2026-12-14T15:02:29.050Z",
+  "lastVerified": "2026-12-14T17:09:49.395Z",
+  "qualityScore": 52
 }

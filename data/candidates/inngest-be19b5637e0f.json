@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.inngest.com"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-14T15:02:29.041Z",
-  "updatedAt": "2026-12-14T15:02:29.041Z"
+  "updatedAt": "2026-12-14T15:02:29.041Z",
+  "lastVerified": "2026-12-14T17:10:32.664Z",
+  "qualityScore": 52
 }

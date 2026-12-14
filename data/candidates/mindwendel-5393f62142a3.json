@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.mindwendel.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-14T15:02:29.091Z",
-  "updatedAt": "2026-12-14T15:02:29.091Z"
+  "updatedAt": "2026-12-14T15:02:29.091Z",
+  "lastVerified": "2026-12-14T17:14:18.208Z",
+  "qualityScore": 52
 }

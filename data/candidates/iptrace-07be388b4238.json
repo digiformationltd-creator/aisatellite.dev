@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://iptrace.io"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-14T15:02:29.042Z",
-  "updatedAt": "2026-12-14T15:02:29.042Z"
+  "updatedAt": "2026-12-14T15:02:29.042Z",
+  "lastVerified": "2026-12-14T17:10:53.321Z",
+  "qualityScore": 52
 }

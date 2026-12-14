@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://llmkube.com"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-14T15:02:29.087Z",
-  "updatedAt": "2026-12-14T15:02:29.087Z"
+  "updatedAt": "2026-12-14T15:02:29.087Z",
+  "lastVerified": "2026-12-14T17:12:22.507Z",
+  "qualityScore": 52
 }

@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://github.com/av/harbor"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-14T15:02:29.087Z",
-  "updatedAt": "2026-12-14T15:02:29.087Z"
+  "updatedAt": "2026-12-14T15:02:29.087Z",
+  "lastVerified": "2026-12-14T17:12:20.000Z",
+  "qualityScore": 55
 }

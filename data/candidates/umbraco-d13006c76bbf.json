@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://umbraco.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-14T15:02:29.085Z",
-  "updatedAt": "2026-12-14T15:02:29.085Z"
+  "updatedAt": "2026-12-14T15:02:29.085Z",
+  "lastVerified": "2026-12-14T17:24:01.651Z",
+  "qualityScore": 52
 }

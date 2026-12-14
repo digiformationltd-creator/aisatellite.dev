@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://churnkey.co"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-14T15:02:29.058Z",
-  "updatedAt": "2026-12-14T15:02:29.058Z"
+  "updatedAt": "2026-12-14T15:02:29.058Z",
+  "lastVerified": "2026-12-14T17:02:43.888Z",
+  "qualityScore": 52
 }

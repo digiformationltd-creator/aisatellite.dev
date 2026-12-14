@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://azimutt.app"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-14T15:02:29.085Z",
-  "updatedAt": "2026-12-14T15:02:29.085Z"
+  "updatedAt": "2026-12-14T15:02:29.085Z",
+  "lastVerified": "2026-12-14T17:00:55.162Z",
+  "qualityScore": 52
 }

@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://runsite.app/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-14T15:02:29.053Z",
-  "updatedAt": "2026-12-14T15:02:29.053Z"
+  "updatedAt": "2026-12-14T15:02:29.053Z",
+  "lastVerified": "2026-12-14T17:19:24.157Z",
+  "qualityScore": 52
 }

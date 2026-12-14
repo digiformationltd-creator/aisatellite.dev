@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://revealjs.com"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-14T15:02:29.088Z",
-  "updatedAt": "2026-12-14T15:02:29.088Z"
+  "updatedAt": "2026-12-14T15:02:29.088Z",
+  "lastVerified": "2026-12-14T17:19:03.671Z",
+  "qualityScore": 52
 }

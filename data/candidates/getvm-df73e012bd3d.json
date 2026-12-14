@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://getvm.io"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-14T15:02:29.056Z",
-  "updatedAt": "2026-12-14T15:02:29.056Z"
+  "updatedAt": "2026-12-14T15:02:29.056Z",
+  "lastVerified": "2026-12-14T17:08:43.207Z",
+  "qualityScore": 52
 }

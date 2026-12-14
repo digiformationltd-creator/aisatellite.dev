@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://onecompiler.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-14T15:02:29.056Z",
-  "updatedAt": "2026-12-14T15:02:29.056Z"
+  "updatedAt": "2026-12-14T15:02:29.056Z",
+  "lastVerified": "2026-12-14T17:15:36.697Z",
+  "qualityScore": 52
 }

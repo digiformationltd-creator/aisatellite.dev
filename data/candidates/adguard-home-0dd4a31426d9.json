@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://adguard.com/en/adguard-home/overview.html"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-14T15:02:29.086Z",
-  "updatedAt": "2026-12-14T15:02:29.086Z"
+  "updatedAt": "2026-12-14T15:02:29.086Z",
+  "lastVerified": "2026-12-14T16:59:24.026Z",
+  "qualityScore": 52
 }

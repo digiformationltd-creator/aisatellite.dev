@@ -15,8 +15,10 @@
   "evidenceUrls": [
     "https://pastefy.app/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-14T15:02:29.089Z",
   "updatedAt": "2026-12-14T15:02:30.899Z",
-  "githubStars": 0
+  "githubStars": 0,
+  "lastVerified": "2026-12-14T17:16:49.433Z",
+  "qualityScore": 52
 }

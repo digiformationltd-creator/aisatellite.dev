@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.dovecot.org/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-14T15:02:29.084Z",
-  "updatedAt": "2026-12-14T15:02:29.084Z"
+  "updatedAt": "2026-12-14T15:02:29.084Z",
+  "lastVerified": "2026-12-14T17:05:46.361Z",
+  "qualityScore": 52
 }

@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://github.com/pushbits/server"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-14T15:02:29.084Z",
-  "updatedAt": "2026-12-14T15:02:29.084Z"
+  "updatedAt": "2026-12-14T15:02:29.084Z",
+  "lastVerified": "2026-12-14T17:18:09.722Z",
+  "qualityScore": 55
 }

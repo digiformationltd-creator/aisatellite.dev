@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://graphhopper.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-14T15:02:29.087Z",
-  "updatedAt": "2026-12-14T15:02:29.087Z"
+  "updatedAt": "2026-12-14T15:02:29.087Z",
+  "lastVerified": "2026-12-14T17:09:15.294Z",
+  "qualityScore": 52
 }

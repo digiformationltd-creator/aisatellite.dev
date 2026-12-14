@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://cloud.google.com/functions"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-14T15:02:29.039Z",
-  "updatedAt": "2026-12-14T15:02:29.039Z"
+  "updatedAt": "2026-12-14T15:02:29.039Z",
+  "lastVerified": "2026-12-14T17:02:56.228Z",
+  "qualityScore": 52
 }

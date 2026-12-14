@@ -15,8 +15,10 @@
   "evidenceUrls": [
     "https://hitkeep.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-14T15:02:29.083Z",
   "updatedAt": "2026-12-14T15:02:30.897Z",
-  "githubStars": 0
+  "githubStars": 0,
+  "lastVerified": "2026-12-14T17:09:42.515Z",
+  "qualityScore": 52
 }

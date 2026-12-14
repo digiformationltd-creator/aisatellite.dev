@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.newrelic.com"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-14T15:02:29.049Z",
-  "updatedAt": "2026-12-14T15:02:29.049Z"
+  "updatedAt": "2026-12-14T15:02:29.049Z",
+  "lastVerified": "2026-12-14T17:14:55.881Z",
+  "qualityScore": 52
 }

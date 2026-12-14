@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://evergreen-ils.org"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-14T15:02:29.086Z",
-  "updatedAt": "2026-12-14T15:02:29.086Z"
+  "updatedAt": "2026-12-14T15:02:29.086Z",
+  "lastVerified": "2026-12-14T17:06:53.470Z",
+  "qualityScore": 52
 }

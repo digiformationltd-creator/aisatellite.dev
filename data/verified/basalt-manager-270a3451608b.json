@@ -1,0 +1,35 @@
+{
+  "id": "basalt-manager-270a3451608b",
+  "canonicalUrl": "https://github.com/AGS26/basalt-manager",
+  "name": "basalt-manager",
+  "description": "Unofficial desktop app for the Basalt local LLM server: installs it, downloads models that fit your computer, finds good settings and chats with them, also inside a folder of yours. Light, no terminal. Windows, Rust + egui.",
+  "category": "local-llm",
+  "tags": [
+    "basalt",
+    "chat",
+    "desktop-app",
+    "egui",
+    "llm",
+    "llm-inference",
+    "local-llm",
+    "nvidia",
+    "rust",
+    "windows"
+  ],
+  "repositoryUrl": "https://github.com/AGS26/basalt-manager",
+  "licenseSpdx": "GPL-3.0",
+  "licenseEvidenceUrl": "https://github.com/AGS26/basalt-manager/blob/main/LICENSE",
+  "freeClassification": "open_source",
+  "freeTierLimitations": [],
+  "githubStars": 0,
+  "githubForks": 0,
+  "lastRepositoryUpdate": "2026-12-14T14:10:56Z",
+  "evidenceUrls": [
+    "https://github.com/AGS26/basalt-manager"
+  ],
+  "status": "verified",
+  "discoveredAt": "2026-12-14T15:02:30.353Z",
+  "updatedAt": "2026-12-14T15:02:30.353Z",
+  "lastVerified": "2026-12-14T17:01:29.581Z",
+  "qualityScore": 78
+}

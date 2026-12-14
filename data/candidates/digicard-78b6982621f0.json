@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://codeberg.org/ladigitale/digicard"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-14T15:02:29.088Z",
-  "updatedAt": "2026-12-14T15:02:29.088Z"
+  "updatedAt": "2026-12-14T15:02:29.088Z",
+  "lastVerified": "2026-12-14T17:05:08.893Z",
+  "qualityScore": 52
 }

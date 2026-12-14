@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.projeqtor.org/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-14T15:02:29.091Z",
-  "updatedAt": "2026-12-14T15:02:29.091Z"
+  "updatedAt": "2026-12-14T15:02:29.091Z",
+  "lastVerified": "2026-12-14T17:17:58.316Z",
+  "qualityScore": 52
 }

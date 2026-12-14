@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://d9.webcapsule.io"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-14T15:02:29.085Z",
-  "updatedAt": "2026-12-14T15:02:29.085Z"
+  "updatedAt": "2026-12-14T15:02:29.085Z",
+  "lastVerified": "2026-12-14T17:04:19.804Z",
+  "qualityScore": 52
 }

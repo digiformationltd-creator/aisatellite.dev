@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://aws.amazon.com/ses/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-14T15:02:29.040Z",
-  "updatedAt": "2026-12-14T15:02:29.040Z"
+  "updatedAt": "2026-12-14T15:02:29.040Z",
+  "lastVerified": "2026-12-14T17:20:20.702Z",
+  "qualityScore": 47
 }

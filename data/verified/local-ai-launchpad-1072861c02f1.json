@@ -1,0 +1,39 @@
+{
+  "id": "local-ai-launchpad-1072861c02f1",
+  "canonicalUrl": "https://github.com/kunalsuri/local-ai-launchpad",
+  "name": "local-ai-launchpad",
+  "description": "Run local AI models offline on your machine with confidence. Discover and download Hugging Face models matched to your system specs.",
+  "category": "local-llm",
+  "tags": [
+    "ai",
+    "cpu",
+    "edge-ai",
+    "genai",
+    "gpu",
+    "huggingface",
+    "llama-cpp",
+    "llm-inference",
+    "local-ai",
+    "local-server",
+    "mistral",
+    "qwen",
+    "trust",
+    "trustworthy-ai"
+  ],
+  "repositoryUrl": "https://github.com/kunalsuri/local-ai-launchpad",
+  "licenseSpdx": "Apache-2.0",
+  "licenseEvidenceUrl": "https://github.com/kunalsuri/local-ai-launchpad/blob/main/LICENSE",
+  "freeClassification": "open_source",
+  "freeTierLimitations": [],
+  "githubStars": 1,
+  "githubForks": 0,
+  "lastRepositoryUpdate": "2026-12-14T14:19:12Z",
+  "evidenceUrls": [
+    "https://github.com/kunalsuri/local-ai-launchpad"
+  ],
+  "status": "verified",
+  "discoveredAt": "2026-12-14T15:02:30.353Z",
+  "updatedAt": "2026-12-14T15:02:30.353Z",
+  "lastVerified": "2026-12-14T17:12:33.519Z",
+  "qualityScore": 78
+}

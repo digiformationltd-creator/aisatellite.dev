@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://groundmail.dev"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-14T15:02:29.051Z",
-  "updatedAt": "2026-12-14T15:02:29.051Z"
+  "updatedAt": "2026-12-14T15:02:29.051Z",
+  "lastVerified": "2026-12-14T17:09:21.166Z",
+  "qualityScore": 52
 }

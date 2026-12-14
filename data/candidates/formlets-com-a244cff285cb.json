@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://formlets.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-14T15:02:29.052Z",
-  "updatedAt": "2026-12-14T15:02:29.052Z"
+  "updatedAt": "2026-12-14T15:02:29.052Z",
+  "lastVerified": "2026-12-14T17:07:46.599Z",
+  "qualityScore": 52
 }

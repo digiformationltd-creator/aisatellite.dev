@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://ezbookkeeping.mayswind.net/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-14T15:02:29.088Z",
-  "updatedAt": "2026-12-14T15:02:29.088Z"
+  "updatedAt": "2026-12-14T15:02:29.088Z",
+  "lastVerified": "2026-12-14T17:07:00.293Z",
+  "qualityScore": 52
 }
