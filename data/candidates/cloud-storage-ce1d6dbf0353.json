@@ -14,9 +14,7 @@
   "evidenceUrls": [
     "https://cloud.google.com/storage"
   ],
-  "status": "verified",
-  "discoveredAt": "2026-12-13T13:59:58.383Z",
-  "updatedAt": "2026-12-13T13:59:58.383Z",
-  "lastVerified": "2026-12-13T15:43:39.976Z",
-  "qualityScore": 47
+  "status": "discovered",
+  "discoveredAt": "2026-12-14T15:02:29.039Z",
+  "updatedAt": "2026-12-14T15:02:29.039Z"
 }

@@ -14,9 +14,7 @@
   "evidenceUrls": [
     "https://www.newsblur.com/"
   ],
-  "status": "verified",
-  "discoveredAt": "2026-12-13T13:59:58.431Z",
-  "updatedAt": "2026-12-13T13:59:58.431Z",
-  "lastVerified": "2026-12-13T15:54:01.443Z",
-  "qualityScore": 52
+  "status": "discovered",
+  "discoveredAt": "2026-12-14T15:02:29.086Z",
+  "updatedAt": "2026-12-14T15:02:29.086Z"
 }

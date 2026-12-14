@@ -1,0 +1,27 @@
+{
+  "id": "emberrun-2685fd425e37",
+  "canonicalUrl": "https://github.com/maxlongartist/EmberRun",
+  "name": "EmberRun",
+  "description": "A C11 CPU inference engine for SmolLM2-135M with GGUF and MLX import, Q8/Q4 weight streaming, INT8 KV cache and a local chat API.",
+  "category": "local-llm",
+  "tags": [
+    "cpu-inference",
+    "gguf",
+    "llm-inference",
+    "mlx",
+    "quantization",
+    "smollm2"
+  ],
+  "repositoryUrl": "https://github.com/maxlongartist/EmberRun",
+  "freeClassification": "unknown",
+  "freeTierLimitations": [],
+  "githubStars": 1,
+  "githubForks": 0,
+  "lastRepositoryUpdate": "2026-12-14T15:00:30Z",
+  "evidenceUrls": [
+    "https://github.com/maxlongartist/EmberRun"
+  ],
+  "status": "discovered",
+  "discoveredAt": "2026-12-14T15:02:30.353Z",
+  "updatedAt": "2026-12-14T15:02:30.353Z"
+}

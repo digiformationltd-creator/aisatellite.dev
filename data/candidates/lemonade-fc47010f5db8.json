@@ -32,15 +32,13 @@
   "licenseEvidenceUrl": "https://github.com/lemonade-sdk/lemonade/blob/main/LICENSE",
   "freeClassification": "open_source",
   "freeTierLimitations": [],
-  "githubStars": 6429,
-  "githubForks": 604,
-  "lastRepositoryUpdate": "2026-12-12T14:06:24Z",
+  "githubStars": 6446,
+  "githubForks": 607,
+  "lastRepositoryUpdate": "2026-12-14T14:31:52Z",
   "evidenceUrls": [
     "https://github.com/lemonade-sdk/lemonade"
   ],
-  "status": "verified",
-  "discoveredAt": "2026-12-12T15:13:23.473Z",
-  "updatedAt": "2026-12-12T15:13:23.473Z",
-  "lastVerified": "2026-12-13T15:51:26.663Z",
-  "qualityScore": 94
+  "status": "discovered",
+  "discoveredAt": "2026-12-14T15:02:30.353Z",
+  "updatedAt": "2026-12-14T15:02:30.353Z"
 }

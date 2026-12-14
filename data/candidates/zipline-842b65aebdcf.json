@@ -14,9 +14,7 @@
   "evidenceUrls": [
     "https://github.com/diced/zipline"
   ],
-  "status": "verified",
-  "discoveredAt": "2026-12-13T13:59:58.431Z",
-  "updatedAt": "2026-12-13T13:59:58.431Z",
-  "lastVerified": "2026-12-13T16:04:18.289Z",
-  "qualityScore": 55
+  "status": "discovered",
+  "discoveredAt": "2026-12-14T15:02:29.086Z",
+  "updatedAt": "2026-12-14T15:02:29.086Z"
 }

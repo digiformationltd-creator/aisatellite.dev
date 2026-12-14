@@ -1,0 +1,20 @@
+{
+  "id": "openfingerprint-4cf546460517",
+  "canonicalUrl": "https://openfingerprint.com/",
+  "name": "OpenFingerprint",
+  "description": "Open source browser fingerprinting and signup abuse checks, server side included. Self-host it or use the hosted API. 500 unique visitors/month free.",
+  "category": "free-tools",
+  "tags": [
+    "free-tools",
+    "free-for-dev"
+  ],
+  "officialUrl": "https://openfingerprint.com",
+  "freeClassification": "unknown",
+  "freeTierLimitations": [],
+  "evidenceUrls": [
+    "https://openfingerprint.com"
+  ],
+  "status": "discovered",
+  "discoveredAt": "2026-12-14T15:02:29.042Z",
+  "updatedAt": "2026-12-14T15:02:29.042Z"
+}

@@ -14,9 +14,7 @@
   "evidenceUrls": [
     "https://forms.app/"
   ],
-  "status": "verified",
-  "discoveredAt": "2026-12-13T13:59:58.396Z",
-  "updatedAt": "2026-12-13T13:59:58.396Z",
-  "lastVerified": "2026-12-13T15:47:35.321Z",
-  "qualityScore": 52
+  "status": "discovered",
+  "discoveredAt": "2026-12-14T15:02:29.052Z",
+  "updatedAt": "2026-12-14T15:02:29.052Z"
 }

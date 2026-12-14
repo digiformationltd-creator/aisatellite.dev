@@ -14,9 +14,7 @@
   "evidenceUrls": [
     "https://druid.apache.org"
   ],
-  "status": "verified",
-  "discoveredAt": "2026-12-13T13:59:58.427Z",
-  "updatedAt": "2026-12-13T13:59:58.427Z",
-  "lastVerified": "2026-12-13T15:45:53.092Z",
-  "qualityScore": 52
+  "status": "discovered",
+  "discoveredAt": "2026-12-14T15:02:29.083Z",
+  "updatedAt": "2026-12-14T15:02:29.083Z"
 }

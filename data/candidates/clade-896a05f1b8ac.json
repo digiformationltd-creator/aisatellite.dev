@@ -24,15 +24,13 @@
   "licenseEvidenceUrl": "https://github.com/shenxingy/Clade/blob/main/LICENSE",
   "freeClassification": "open_source",
   "freeTierLimitations": [],
-  "githubStars": 11,
+  "githubStars": 12,
   "githubForks": 6,
-  "lastRepositoryUpdate": "2026-12-09T11:19:31Z",
+  "lastRepositoryUpdate": "2026-12-14T12:01:05Z",
   "evidenceUrls": [
     "https://github.com/shenxingy/Clade"
   ],
-  "status": "verified",
-  "discoveredAt": "2026-12-09T12:11:23.959Z",
-  "updatedAt": "2026-12-09T12:11:23.959Z",
-  "lastVerified": "2026-12-13T15:43:29.427Z",
-  "qualityScore": 91
+  "status": "discovered",
+  "discoveredAt": "2026-12-14T15:02:30.894Z",
+  "updatedAt": "2026-12-14T15:02:30.894Z"
 }

@@ -14,9 +14,7 @@
   "evidenceUrls": [
     "https://f-droid.org"
   ],
-  "status": "verified",
-  "discoveredAt": "2026-12-13T13:59:58.433Z",
-  "updatedAt": "2026-12-13T13:59:58.433Z",
-  "lastVerified": "2026-12-13T15:46:50.722Z",
-  "qualityScore": 52
+  "status": "discovered",
+  "discoveredAt": "2026-12-14T15:02:29.088Z",
+  "updatedAt": "2026-12-14T15:02:29.088Z"
 }
