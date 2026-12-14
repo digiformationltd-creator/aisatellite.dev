@@ -1,0 +1,90 @@
+[2026-12-14T08:33:39.667Z] [INFO] [Script:MonitorFreshness] Starting Content Freshness & Link Health Audit...
+[2026-12-14T08:33:39.669Z] [INFO] [FreshnessMonitor] Starting freshness and link integrity audit
+[2026-12-14T08:58:09.298Z] [INFO] [FreshnessMonitor] Audit complete. Monitored: 2888, Broken: 80, Stale: 1
+[2026-12-14T08:58:09.299Z] [INFO] [Script:MonitorFreshness] Audit Summary:
+[2026-12-14T08:58:09.299Z] [INFO] [Script:MonitorFreshness] - Total Resources Monitored: 2888
+[2026-12-14T08:58:09.299Z] [INFO] [Script:MonitorFreshness] - Healthy Resources: 2807
+[2026-12-14T08:58:09.299Z] [INFO] [Script:MonitorFreshness] - Stale (>90 days): 1
+[2026-12-14T08:58:09.299Z] [INFO] [Script:MonitorFreshness] - Broken URLs: 80
+[2026-12-14T08:58:09.299Z] [WARN] [Script:MonitorFreshness] Flagged Items requiring attention:
+[2026-12-14T08:58:09.299Z] [WARN] [Script:MonitorFreshness]   * [aastro-94af853b28d8] https://voidrunner3074.github.io/aastro-docs - Broken or unreachable URL: HTTP 404
+[2026-12-14T08:58:09.299Z] [WARN] [Script:MonitorFreshness]   * [active-directory-4232def6ab92] https://azure.microsoft.com/services/active-directory - Broken or unreachable URL: Timeout
+[2026-12-14T08:58:09.299Z] [WARN] [Script:MonitorFreshness]   * [active-directory-b2c-b62ee520ec9d] https://azure.microsoft.com/services/active-directory/external-identities/b2c - Broken or unreachable URL: Timeout
+[2026-12-14T08:58:09.299Z] [WARN] [Script:MonitorFreshness]   * [apiary-io-06787850b78e] https://apiary.io/ - Broken or unreachable URL: HTTP 403
+[2026-12-14T08:58:09.300Z] [WARN] [Script:MonitorFreshness]   * [app-service-655d1c97be2a] https://azure.microsoft.com/services/app-service - Broken or unreachable URL: Timeout
+[2026-12-14T08:58:09.300Z] [WARN] [Script:MonitorFreshness]   * [archivesspace-9b0c6d6344ef] https://archivesspace.org/ - Broken or unreachable URL: HTTP 403
+[2026-12-14T08:58:09.300Z] [WARN] [Script:MonitorFreshness]   * [asciinema-a0669104baed] https://asciinema.org/ - Broken or unreachable URL: fetch failed
+[2026-12-14T08:58:09.300Z] [WARN] [Script:MonitorFreshness]   * [azure-devops-f3253e34bdbe] https://azure.microsoft.com/services/devops - Broken or unreachable URL: Timeout
+[2026-12-14T08:58:09.300Z] [WARN] [Script:MonitorFreshness]   * [azure-kubernetes-service-a07fa3b2b0e0] https://azure.microsoft.com/services/kubernetes-service - Broken or unreachable URL: Timeout
+[2026-12-14T08:58:09.300Z] [WARN] [Script:MonitorFreshness]   * [azure-pipelines-9d9b1ea8e1c6] https://azure.microsoft.com/services/devops/pipelines - Broken or unreachable URL: Timeout
+[2026-12-14T08:58:09.300Z] [WARN] [Script:MonitorFreshness]   * [bandwidth-cd36eeb9bba3] https://azure.microsoft.com/pricing/details/bandwidth - Broken or unreachable URL: Timeout
+[2026-12-14T08:58:09.300Z] [WARN] [Script:MonitorFreshness]   * [cgit-47843d09e849] https://git.zx2c4.com/cgit/about - Broken or unreachable URL: Timeout
+[2026-12-14T08:58:09.300Z] [WARN] [Script:MonitorFreshness]   * [clyocloud-4bcd0d3278a6] https://clyo.cloud/ - Broken or unreachable URL: HTTP 503
+[2026-12-14T08:58:09.300Z] [WARN] [Script:MonitorFreshness]   * [cognitive-search-5b2d83785b85] https://azure.microsoft.com/services/search - Broken or unreachable URL: Timeout
+[2026-12-14T08:58:09.300Z] [WARN] [Script:MonitorFreshness]   * [cognitive-services-6a93d97488b2] https://azure.microsoft.com/services/cognitive-services - Broken or unreachable URL: Timeout
+[2026-12-14T08:58:09.300Z] [WARN] [Script:MonitorFreshness]   * [compare-json-ec05d16935d1] https://comparejson.com/ - Broken or unreachable URL: Timeout
+[2026-12-14T08:58:09.300Z] [WARN] [Script:MonitorFreshness]   * [cosmos-db-d9525975adce] https://azure.microsoft.com/services/cosmos-db - Broken or unreachable URL: Timeout
+[2026-12-14T08:58:09.300Z] [WARN] [Script:MonitorFreshness]   * [couchbase-capella-134505d22f48] https://www.couchbase.com/products/capella - Broken or unreachable URL: HTTP 403
+[2026-12-14T08:58:09.300Z] [WARN] [Script:MonitorFreshness]   * [deeplearning-ai-short-courses-61df807faba5] https://www.deeplearning.ai/short-courses - Broken or unreachable URL: HTTP 403
+[2026-12-14T08:58:09.300Z] [WARN] [Script:MonitorFreshness]   * [developerai-stack-ee197f666d75] https://github.com/harshal2007-tech/DeveloperAI-Stack - Broken or unreachable URL: HTTP 404
+[2026-12-14T08:58:09.300Z] [WARN] [Script:MonitorFreshness]   * [devtest-labs-11aef68e2bf7] https://azure.microsoft.com/services/devtest-lab - Broken or unreachable URL: Timeout
+[2026-12-14T08:58:09.300Z] [WARN] [Script:MonitorFreshness]   * [dspace-b4a51bafb936] http://www.dspace.org/ - Broken or unreachable URL: HTTP 403
+[2026-12-14T08:58:09.300Z] [WARN] [Script:MonitorFreshness]   * [elgg-a0ff40c71277] https://elgg.org/ - Broken or unreachable URL: Timeout
+[2026-12-14T08:58:09.300Z] [WARN] [Script:MonitorFreshness]   * [event-grid-5c084d9bf16f] https://azure.microsoft.com/services/event-grid - Broken or unreachable URL: Timeout
+[2026-12-14T08:58:09.300Z] [WARN] [Script:MonitorFreshness]   * [everything-fonts-ef1cb08dcc18] https://everythingfonts.com/ - Broken or unreachable URL: Timeout
+[2026-12-14T08:58:09.300Z] [WARN] [Script:MonitorFreshness]   * [financial-data-dfefd0ee5044] https://financialdata.net/ - Broken or unreachable URL: HTTP 403
+[2026-12-14T08:58:09.301Z] [WARN] [Script:MonitorFreshness]   * [focus-flow-57df9ae96cda] https://github.com/francesco-gaglione/focus_flow_cloud - Broken or unreachable URL: HTTP 404
+[2026-12-14T08:58:09.301Z] [WARN] [Script:MonitorFreshness]   * [font-squirrel-f02ab0b09a5d] https://www.fontsquirrel.com/ - Broken or unreachable URL: HTTP 403
+[2026-12-14T08:58:09.301Z] [WARN] [Script:MonitorFreshness]   * [freetools-site-2ca7ad704cf3] https://freetools.site/ - Broken or unreachable URL: HTTP 403
+[2026-12-14T08:58:09.301Z] [WARN] [Script:MonitorFreshness]   * [friendica-3d75c422c393] https://friendi.ca/ - Broken or unreachable URL: fetch failed
+[2026-12-14T08:58:09.301Z] [WARN] [Script:MonitorFreshness]   * [functions-8a856f1dffd0] https://azure.microsoft.com/services/functions - Broken or unreachable URL: Timeout
+[2026-12-14T08:58:09.301Z] [WARN] [Script:MonitorFreshness]   * [getpantry-cloud-962f7f182762] https://getpantry.cloud/ - Broken or unreachable URL: HTTP 503
+[2026-12-14T08:58:09.301Z] [WARN] [Script:MonitorFreshness]   * [glauca-75e50ba540c1] https://docs.glauca.digital/hexdns - Broken or unreachable URL: fetch failed
+[2026-12-14T08:58:09.301Z] [WARN] [Script:MonitorFreshness]   * [hex-8bef66db9a8b] https://hex.tech/ - Broken or unreachable URL: HTTP 429
+[2026-12-14T08:58:09.301Z] [WARN] [Script:MonitorFreshness]   * [howuku-com-33555eb3c57e] https://howuku.com/ - Broken or unreachable URL: Timeout
+[2026-12-14T08:58:09.301Z] [WARN] [Script:MonitorFreshness]   * [isitdownstatus-com-9e6c3e06d70b] https://isitdownstatus.com/ - Broken or unreachable URL: HTTP 429
+[2026-12-14T08:58:09.301Z] [WARN] [Script:MonitorFreshness]   * [kanbantool-com-e967ce5b39fb] https://kanbantool.com/ - Broken or unreachable URL: HTTP 403
+[2026-12-14T08:58:09.301Z] [WARN] [Script:MonitorFreshness]   * [libraries-io-0e079a30121a] https://libraries.io/ - Broken or unreachable URL: HTTP 403
+[2026-12-14T08:58:09.301Z] [WARN] [Script:MonitorFreshness]   * [libreserver-f6c1276ee8cd] https://libreserver.org/ - Broken or unreachable URL: HTTP 500
+[2026-12-14T08:58:09.301Z] [WARN] [Script:MonitorFreshness]   * [load-balancer-0527ea6711d7] https://azure.microsoft.com/services/load-balancer - Broken or unreachable URL: Timeout
+[2026-12-14T08:58:09.301Z] [WARN] [Script:MonitorFreshness]   * [localit-cab1ba5e3032] https://localit.io/ - Broken or unreachable URL: Timeout
+[2026-12-14T08:58:09.301Z] [WARN] [Script:MonitorFreshness]   * [lucidchart-7ab73d4b1deb] https://www.lucidchart.com/ - Broken or unreachable URL: HTTP 403
+[2026-12-14T08:58:09.301Z] [WARN] [Script:MonitorFreshness]   * [magento-open-source-b1b23055fe8d] https://business.adobe.com/products/magento/magento-commerce.html - Broken or unreachable URL: Timeout
+[2026-12-14T08:58:09.301Z] [WARN] [Script:MonitorFreshness]   * [memfault-com-68da8f5d1658] https://memfault.com/ - Broken or unreachable URL: HTTP 403
+[2026-12-14T08:58:09.301Z] [WARN] [Script:MonitorFreshness]   * [microsoft-azure-b18d1612510d] https://azure.microsoft.com/ - Broken or unreachable URL: Timeout
+[2026-12-14T08:58:09.301Z] [WARN] [Script:MonitorFreshness]   * [microsoft-iot-hub-6c7b1a6851c0] https://azure.microsoft.com/services/iot-hub - Broken or unreachable URL: Timeout
+[2026-12-14T08:58:09.301Z] [WARN] [Script:MonitorFreshness]   * [middleware-efbf680491d9] https://middlewarehq.com/ - Broken or unreachable URL: fetch failed
+[2026-12-14T08:58:09.301Z] [WARN] [Script:MonitorFreshness]   * [nirvati-0efbab6d6a0f] https://nirvati.org/ - Broken or unreachable URL: HTTP 502
+[2026-12-14T08:58:09.301Z] [WARN] [Script:MonitorFreshness]   * [notification-hubs-34110bd18599] https://azure.microsoft.com/services/notification-hubs - Broken or unreachable URL: Timeout
+[2026-12-14T08:58:09.301Z] [WARN] [Script:MonitorFreshness]   * [ollama-local-ai-offline-504ef72b0432] https://github.com/thejarasal780-ship-it/ollama-local-ai-offline - Broken or unreachable URL: HTTP 404
+[2026-12-14T08:58:09.301Z] [WARN] [Script:MonitorFreshness]   * [onomeo-7ed508285402] https://onomeo.com/ - Broken or unreachable URL: HTTP 404
+[2026-12-14T08:58:09.301Z] [WARN] [Script:MonitorFreshness]   * [otter-wiki-ec809e82eb17] https://otterwiki.com/ - Broken or unreachable URL: fetch failed
+[2026-12-14T08:58:09.301Z] [WARN] [Script:MonitorFreshness]   * [ox-llm-d5b59e9cefb3] https://github.com/oxstack/ox-llm - Broken or unreachable URL: HTTP 404
+[2026-12-14T08:58:09.301Z] [WARN] [Script:MonitorFreshness]   * [parsivex-0164438f84b9] https://www.parsivex.com/ - Broken or unreachable URL: HTTP 402
+[2026-12-14T08:58:09.301Z] [WARN] [Script:MonitorFreshness]   * [phplist-48ca8105a251] https://www.phplist.org/ - Broken or unreachable URL: Timeout
+[2026-12-14T08:58:09.301Z] [WARN] [Script:MonitorFreshness]   * [quassel-irc-d47c76b95d4a] https://quassel-irc.org/ - Broken or unreachable URL: fetch failed
+[2026-12-14T08:58:09.301Z] [WARN] [Script:MonitorFreshness]   * [quidlo-timesheets-f6346011eaa0] https://www.quidlo.com/timesheets - Broken or unreachable URL: HTTP 404
+[2026-12-14T08:58:09.301Z] [WARN] [Script:MonitorFreshness]   * [redhat-for-developers-3f28cf1a757e] https://developers.redhat.com/ - Broken or unreachable URL: HTTP 403
+[2026-12-14T08:58:09.302Z] [WARN] [Script:MonitorFreshness]   * [requestbin-com-45737b893230] https://requestbin.com/ - Broken or unreachable URL: HTTP 503
+[2026-12-14T08:58:09.302Z] [WARN] [Script:MonitorFreshness]   * [service-bus-3c6a8e882c3e] https://azure.microsoft.com/products/service-bus - Broken or unreachable URL: Timeout
+[2026-12-14T08:58:09.302Z] [WARN] [Script:MonitorFreshness]   * [sflow-ab8325ee13ae] https://sflow.io/ - Broken or unreachable URL: Timeout
+[2026-12-14T08:58:09.302Z] [WARN] [Script:MonitorFreshness]   * [signupvet-99c8b3bf1fb0] https://www.signupvet.com/ - Broken or unreachable URL: fetch failed
+[2026-12-14T08:58:09.302Z] [WARN] [Script:MonitorFreshness]   * [sikkerkey-f19f383fed5d] https://sikkerkey.com/ - Broken or unreachable URL: HTTP 530
+[2026-12-14T08:58:09.302Z] [WARN] [Script:MonitorFreshness]   * [smarttoolzai-free-tools-edb31d70a39b] https://github.com/cbandarac58-del/smarttoolzai-free-tools - Broken or unreachable URL: HTTP 404
+[2026-12-14T08:58:09.302Z] [WARN] [Script:MonitorFreshness]   * [splainly-014c73ab2922] https://splainly.app/ - Broken or unreachable URL: fetch failed
+[2026-12-14T08:58:09.302Z] [WARN] [Script:MonitorFreshness]   * [static-web-apps-a4a89116b029] https://azure.microsoft.com/pricing/details/app-service/static - Broken or unreachable URL: Timeout
+[2026-12-14T08:58:09.302Z] [WARN] [Script:MonitorFreshness]   * [storage-1d7d578d2499] https://azure.microsoft.com/services/storage - Broken or unreachable URL: Timeout
+[2026-12-14T08:58:09.302Z] [WARN] [Script:MonitorFreshness]   * [substack-a6f7d6026320] https://substack.com/ - Broken or unreachable URL: HTTP 403
+[2026-12-14T08:58:09.302Z] [WARN] [Script:MonitorFreshness]   * [supermaven-ac0597b5f458] https://www.supermaven.com/ - Broken or unreachable URL: HTTP 402
+[2026-12-14T08:58:09.302Z] [WARN] [Script:MonitorFreshness]   * [tasmota-2b7d86286e70] https://tasmota.com/ - Broken or unreachable URL: fetch failed
+[2026-12-14T08:58:09.302Z] [WARN] [Script:MonitorFreshness]   * [test-stale-tool] https://aisatellite.pages.dev - Verification is older than 90 days (Last verified: 2026-07-24). Enters re-verification queue.
+[2026-12-14T08:58:09.302Z] [WARN] [Script:MonitorFreshness]   * [test-stale-tool] https://aisatellite.pages.dev - Broken or unreachable URL: fetch failed
+[2026-12-14T08:58:09.302Z] [WARN] [Script:MonitorFreshness]   * [tiki-da2dacb4fe40] https://tiki.org/HomePage - Broken or unreachable URL: HTTP 403
+[2026-12-14T08:58:09.302Z] [WARN] [Script:MonitorFreshness]   * [toggled-dev-05998fc940c2] https://www.toggled.dev/ - Broken or unreachable URL: fetch failed
+[2026-12-14T08:58:09.302Z] [WARN] [Script:MonitorFreshness]   * [tool-idempotency-test] https://github.com/org/test-tool - Broken or unreachable URL: HTTP 404
+[2026-12-14T08:58:09.302Z] [WARN] [Script:MonitorFreshness]   * [tools-9650098d6b5e] https://github.com/cbandarac58-del/tools - Broken or unreachable URL: HTTP 404
+[2026-12-14T08:58:09.303Z] [WARN] [Script:MonitorFreshness]   * [tracks-e749ca376db3] https://www.getontracks.org/ - Broken or unreachable URL: fetch failed
+[2026-12-14T08:58:09.303Z] [WARN] [Script:MonitorFreshness]   * [uuid-generator-3d65ff1f46de] https://newuuid.com/ - Broken or unreachable URL: HTTP 403
+[2026-12-14T08:58:09.303Z] [WARN] [Script:MonitorFreshness]   * [vibe-pilot-d222ab3f20ef] https://github.com/Gatsuke/vibe-pilot - Broken or unreachable URL: HTTP 404
+[2026-12-14T08:58:09.303Z] [WARN] [Script:MonitorFreshness]   * [webex-4a700779a249] https://www.webex.com/ - Broken or unreachable URL: HTTP 403
+[2026-12-14T08:58:09.303Z] [WARN] [Script:MonitorFreshness]   * [wikiss-00d65be86332] https://wikiss.tuxfamily.org/ - Broken or unreachable URL: Timeout
