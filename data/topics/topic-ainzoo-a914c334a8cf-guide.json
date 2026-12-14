@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-ainzoo-a914c334a8cf-guide",
+  "title": "How to Deploy AINZOO in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-ainzoo-production",
+  "category": "free-ai-tools",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for AINZOO.",
+  "targetKeywords": [
+    "AINZOO",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://github.com/ainzooai/AINZOO"
+  ],
+  "priorityScore": 85,
+  "contentGapRationale": "High developer demand for self-hosting AINZOO with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2026-12-14T20:30:15.817Z"
+}
