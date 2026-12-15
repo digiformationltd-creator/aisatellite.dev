@@ -14,9 +14,7 @@
   "evidenceUrls": [
     "https://mojoauth.com/"
   ],
-  "status": "verified",
-  "discoveredAt": "2026-12-14T15:02:29.046Z",
-  "updatedAt": "2026-12-14T15:02:29.046Z",
-  "lastVerified": "2026-12-14T17:14:33.176Z",
-  "qualityScore": 52
+  "status": "discovered",
+  "discoveredAt": "2026-12-15T19:55:40.395Z",
+  "updatedAt": "2026-12-15T19:55:40.395Z"
 }

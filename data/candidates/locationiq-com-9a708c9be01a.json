@@ -14,9 +14,7 @@
   "evidenceUrls": [
     "https://locationiq.com/"
   ],
-  "status": "verified",
-  "discoveredAt": "2026-12-14T15:02:29.056Z",
-  "updatedAt": "2026-12-14T15:02:29.056Z",
-  "lastVerified": "2026-12-14T17:12:55.537Z",
-  "qualityScore": 52
+  "status": "discovered",
+  "discoveredAt": "2026-12-15T19:55:40.401Z",
+  "updatedAt": "2026-12-15T19:55:40.401Z"
 }

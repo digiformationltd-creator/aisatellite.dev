@@ -1,0 +1,27 @@
+{
+  "id": "claude-code-tui-formula-3a609488b90f",
+  "canonicalUrl": "https://github.com/plus3it/claude-code-tui-formula",
+  "name": "claude-code-tui-formula",
+  "description": "SaltStack-based content for installing and configuring the Claude Code Coding-Assistant Agent to selected client-types",
+  "category": "ai-coding",
+  "tags": [
+    "ai-coding",
+    "ai-tools",
+    "desktop-application",
+    "developer-tools"
+  ],
+  "repositoryUrl": "https://github.com/plus3it/claude-code-tui-formula",
+  "licenseSpdx": "Apache-2.0",
+  "licenseEvidenceUrl": "https://github.com/plus3it/claude-code-tui-formula/blob/main/LICENSE",
+  "freeClassification": "open_source",
+  "freeTierLimitations": [],
+  "githubStars": 0,
+  "githubForks": 2,
+  "lastRepositoryUpdate": "2026-12-15T16:59:03Z",
+  "evidenceUrls": [
+    "https://github.com/plus3it/claude-code-tui-formula"
+  ],
+  "status": "discovered",
+  "discoveredAt": "2026-12-15T19:55:42.342Z",
+  "updatedAt": "2026-12-15T19:55:42.342Z"
+}

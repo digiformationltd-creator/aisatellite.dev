@@ -1,0 +1,34 @@
+{
+  "id": "basalt-6aad9d4eabab",
+  "canonicalUrl": "https://github.com/aesoteric-labs/basalt",
+  "name": "basalt",
+  "description": "Local DeepSeek-V4.1 & frontier MoE inference engine for NVIDIA Hopper & Blackwell GPUs with unified KV and RAM-streamed experts — partly what Aesoteric uses.",
+  "category": "local-llm",
+  "tags": [
+    "blackwell",
+    "cuda",
+    "deepseek",
+    "hopper",
+    "llm-inference",
+    "local-inference",
+    "moe",
+    "quantization",
+    "speculative-decoding"
+  ],
+  "repositoryUrl": "https://github.com/aesoteric-labs/basalt",
+  "officialUrl": "https://aesoteric.ai",
+  "documentationUrl": "https://aesoteric.ai",
+  "licenseSpdx": "MIT",
+  "licenseEvidenceUrl": "https://github.com/aesoteric-labs/basalt/blob/main/LICENSE",
+  "freeClassification": "open_source",
+  "freeTierLimitations": [],
+  "githubStars": 0,
+  "githubForks": 0,
+  "lastRepositoryUpdate": "2026-12-15T19:13:49Z",
+  "evidenceUrls": [
+    "https://github.com/aesoteric-labs/basalt"
+  ],
+  "status": "discovered",
+  "discoveredAt": "2026-12-15T19:55:41.864Z",
+  "updatedAt": "2026-12-15T19:55:41.864Z"
+}

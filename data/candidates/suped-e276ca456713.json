@@ -14,9 +14,7 @@
   "evidenceUrls": [
     "https://www.suped.com/"
   ],
-  "status": "verified",
-  "discoveredAt": "2026-12-14T15:02:29.051Z",
-  "updatedAt": "2026-12-14T15:02:29.051Z",
-  "lastVerified": "2026-12-14T17:22:21.870Z",
-  "qualityScore": 52
+  "status": "discovered",
+  "discoveredAt": "2026-12-15T19:55:40.399Z",
+  "updatedAt": "2026-12-15T19:55:40.399Z"
 }

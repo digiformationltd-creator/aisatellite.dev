@@ -30,15 +30,13 @@
   "licenseEvidenceUrl": "https://github.com/editor-code-assistant/eca/blob/main/LICENSE",
   "freeClassification": "open_source",
   "freeTierLimitations": [],
-  "githubStars": 1070,
+  "githubStars": 1076,
   "githubForks": 98,
-  "lastRepositoryUpdate": "2026-12-13T12:54:36Z",
+  "lastRepositoryUpdate": "2026-12-15T15:49:44Z",
   "evidenceUrls": [
     "https://github.com/editor-code-assistant/eca"
   ],
-  "status": "verified",
-  "discoveredAt": "2026-12-13T13:59:59.697Z",
-  "updatedAt": "2026-12-13T13:59:59.697Z",
-  "lastVerified": "2026-12-14T17:06:03.554Z",
-  "qualityScore": 94
+  "status": "discovered",
+  "discoveredAt": "2026-12-15T19:55:42.342Z",
+  "updatedAt": "2026-12-15T19:55:42.342Z"
 }

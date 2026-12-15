@@ -14,9 +14,7 @@
   "evidenceUrls": [
     "https://github.com/Bubka/2FAuth"
   ],
-  "status": "verified",
-  "discoveredAt": "2026-12-14T15:02:29.088Z",
-  "updatedAt": "2026-12-14T15:02:29.088Z",
-  "lastVerified": "2026-12-14T16:58:56.632Z",
-  "qualityScore": 55
+  "status": "discovered",
+  "discoveredAt": "2026-12-15T19:55:40.580Z",
+  "updatedAt": "2026-12-15T19:55:40.580Z"
 }
