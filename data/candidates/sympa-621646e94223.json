@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.sympa.community/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-16T11:59:21.697Z",
-  "updatedAt": "2026-12-16T11:59:21.697Z"
+  "updatedAt": "2026-12-16T11:59:21.697Z",
+  "lastVerified": "2026-12-16T13:48:50.293Z",
+  "qualityScore": 52
 }

@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://repoforge.io"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-16T11:59:21.668Z",
-  "updatedAt": "2026-12-16T11:59:21.668Z"
+  "updatedAt": "2026-12-16T11:59:21.668Z",
+  "lastVerified": "2026-12-16T13:42:38.304Z",
+  "qualityScore": 52
 }

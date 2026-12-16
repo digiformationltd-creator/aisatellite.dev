@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.lockitbot.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-16T11:59:21.668Z",
-  "updatedAt": "2026-12-16T11:59:21.668Z"
+  "updatedAt": "2026-12-16T11:59:21.668Z",
+  "lastVerified": "2026-12-16T13:33:13.729Z",
+  "qualityScore": 52
 }

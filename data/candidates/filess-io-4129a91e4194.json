@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://filess.io"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-16T11:59:21.676Z",
-  "updatedAt": "2026-12-16T11:59:21.676Z"
+  "updatedAt": "2026-12-16T11:59:21.676Z",
+  "lastVerified": "2026-12-16T13:25:59.161Z",
+  "qualityScore": 52
 }

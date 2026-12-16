@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.mockplus.com/idoc"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-16T11:59:21.677Z",
-  "updatedAt": "2026-12-16T11:59:21.677Z"
+  "updatedAt": "2026-12-16T11:59:21.677Z",
+  "lastVerified": "2026-12-16T13:35:24.356Z",
+  "qualityScore": 52
 }

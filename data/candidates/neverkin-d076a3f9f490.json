@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://neverkin.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-16T11:59:21.702Z",
-  "updatedAt": "2026-12-16T11:59:21.702Z"
+  "updatedAt": "2026-12-16T11:59:21.702Z",
+  "lastVerified": "2026-12-16T13:35:57.704Z",
+  "qualityScore": 52
 }

@@ -35,7 +35,9 @@
   "evidenceUrls": [
     "https://github.com/uniqueopensource/developerfieldbook"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-16T11:59:22.426Z",
-  "updatedAt": "2026-12-16T11:59:22.426Z"
+  "updatedAt": "2026-12-16T11:59:22.426Z",
+  "lastVerified": "2026-12-16T13:23:09.660Z",
+  "qualityScore": 64
 }

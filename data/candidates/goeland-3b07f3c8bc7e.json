@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://github.com/slurdge/goeland"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-16T11:59:21.699Z",
-  "updatedAt": "2026-12-16T11:59:21.699Z"
+  "updatedAt": "2026-12-16T11:59:21.699Z",
+  "lastVerified": "2026-12-16T13:28:10.452Z",
+  "qualityScore": 55
 }

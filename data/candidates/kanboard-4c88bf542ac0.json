@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://kanboard.org/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-16T11:59:21.705Z",
-  "updatedAt": "2026-12-16T11:59:21.705Z"
+  "updatedAt": "2026-12-16T11:59:21.705Z",
+  "lastVerified": "2026-12-16T13:31:01.163Z",
+  "qualityScore": 52
 }

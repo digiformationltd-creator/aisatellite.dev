@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://github.com/django-wiki/django-wiki"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-16T11:59:21.707Z",
-  "updatedAt": "2026-12-16T11:59:21.707Z"
+  "updatedAt": "2026-12-16T11:59:21.707Z",
+  "lastVerified": "2026-12-16T13:23:42.481Z",
+  "qualityScore": 55
 }

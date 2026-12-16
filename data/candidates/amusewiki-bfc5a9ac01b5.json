@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://amusewiki.org/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-16T11:59:21.707Z",
-  "updatedAt": "2026-12-16T11:59:21.707Z"
+  "updatedAt": "2026-12-16T11:59:21.707Z",
+  "lastVerified": "2026-12-16T13:16:39.686Z",
+  "qualityScore": 52
 }

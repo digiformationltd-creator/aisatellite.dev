@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://board.asm32.info"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-16T11:59:21.697Z",
-  "updatedAt": "2026-12-16T11:59:21.697Z"
+  "updatedAt": "2026-12-16T11:59:21.697Z",
+  "lastVerified": "2026-12-16T13:17:22.817Z",
+  "qualityScore": 52
 }

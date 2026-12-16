@@ -1,0 +1,22 @@
+{
+  "id": "weflayr-9c392d3e0869",
+  "canonicalUrl": "https://weflayr.com/",
+  "name": "Weflayr",
+  "description": "Tracks AI cost and margin per customer for LLM apps. The SDK records the calls you make to OpenAI, Anthropic, Google and other providers, and this cost observability is always free. The OpenAI-compatible gateway is also free when you use your own provider API keys.",
+  "category": "free-tools",
+  "tags": [
+    "free-tools",
+    "free-for-dev"
+  ],
+  "officialUrl": "https://weflayr.com/",
+  "freeClassification": "unknown",
+  "freeTierLimitations": [],
+  "evidenceUrls": [
+    "https://weflayr.com/"
+  ],
+  "status": "verified",
+  "discoveredAt": "2026-12-16T11:59:21.674Z",
+  "updatedAt": "2026-12-16T11:59:21.674Z",
+  "lastVerified": "2026-12-16T13:52:48.056Z",
+  "qualityScore": 52
+}

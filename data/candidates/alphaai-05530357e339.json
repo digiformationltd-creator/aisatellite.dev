@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://alphai.io/developers"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-16T11:59:21.667Z",
-  "updatedAt": "2026-12-16T11:59:21.667Z"
+  "updatedAt": "2026-12-16T11:59:21.667Z",
+  "lastVerified": "2026-12-16T13:16:29.778Z",
+  "qualityScore": 52
 }

@@ -15,8 +15,10 @@
   "evidenceUrls": [
     "https://www.activepieces.com"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-16T11:59:21.696Z",
   "updatedAt": "2026-12-16T11:59:23.642Z",
-  "githubStars": 0
+  "githubStars": 0,
+  "lastVerified": "2026-12-16T13:15:48.699Z",
+  "qualityScore": 52
 }

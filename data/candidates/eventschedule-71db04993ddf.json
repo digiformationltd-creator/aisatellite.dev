@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://eventschedule.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-16T11:59:21.704Z",
-  "updatedAt": "2026-12-16T11:59:21.704Z"
+  "updatedAt": "2026-12-16T11:59:21.704Z",
+  "lastVerified": "2026-12-16T13:25:28.076Z",
+  "qualityScore": 52
 }

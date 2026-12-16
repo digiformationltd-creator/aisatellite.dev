@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://garlic-signage.com/garlic-hub/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-16T11:59:21.701Z",
-  "updatedAt": "2026-12-16T11:59:21.701Z"
+  "updatedAt": "2026-12-16T11:59:21.701Z",
+  "lastVerified": "2026-12-16T13:27:30.575Z",
+  "qualityScore": 52
 }

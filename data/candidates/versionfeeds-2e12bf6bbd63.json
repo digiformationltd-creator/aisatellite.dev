@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://versionfeeds.com"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-16T11:59:21.682Z",
-  "updatedAt": "2026-12-16T11:59:21.682Z"
+  "updatedAt": "2026-12-16T11:59:21.682Z",
+  "lastVerified": "2026-12-16T13:51:52.397Z",
+  "qualityScore": 52
 }

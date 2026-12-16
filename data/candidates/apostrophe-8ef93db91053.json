@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://apostrophecms.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-16T11:59:21.698Z",
-  "updatedAt": "2026-12-16T11:59:21.698Z"
+  "updatedAt": "2026-12-16T11:59:21.698Z",
+  "lastVerified": "2026-12-16T13:16:57.336Z",
+  "qualityScore": 52
 }

@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://myground.online"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-16T11:59:21.704Z",
-  "updatedAt": "2026-12-16T11:59:21.704Z"
+  "updatedAt": "2026-12-16T11:59:21.704Z",
+  "lastVerified": "2026-12-16T13:35:48.286Z",
+  "qualityScore": 52
 }

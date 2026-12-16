@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.linphone.org/en/flexisip-sip-server/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-16T11:59:21.697Z",
-  "updatedAt": "2026-12-16T11:59:21.697Z"
+  "updatedAt": "2026-12-16T11:59:21.697Z",
+  "lastVerified": "2026-12-16T13:26:12.903Z",
+  "qualityScore": 52
 }

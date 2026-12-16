@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.group-office.com"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-16T11:59:21.700Z",
-  "updatedAt": "2026-12-16T11:59:21.700Z"
+  "updatedAt": "2026-12-16T11:59:21.700Z",
+  "lastVerified": "2026-12-16T13:28:31.509Z",
+  "qualityScore": 52
 }

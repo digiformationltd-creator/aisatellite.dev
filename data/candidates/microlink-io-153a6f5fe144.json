@@ -14,8 +14,10 @@
   "evidenceUrls": [
     "https://microlink.io/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-16T11:59:21.681Z",
   "updatedAt": "2026-12-16T11:59:23.642Z",
-  "githubStars": 0
+  "githubStars": 0,
+  "lastVerified": "2026-12-16T13:34:32.277Z",
+  "qualityScore": 52
 }

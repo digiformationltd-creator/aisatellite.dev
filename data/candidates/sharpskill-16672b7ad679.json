@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://sharpskill.dev/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-16T11:59:21.672Z",
-  "updatedAt": "2026-12-16T11:59:21.672Z"
+  "updatedAt": "2026-12-16T11:59:21.672Z",
+  "lastVerified": "2026-12-16T13:45:03.582Z",
+  "qualityScore": 52
 }

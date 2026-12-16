@@ -14,7 +14,8 @@
   "evidenceUrls": [
     "https://middlewarehq.com/"
   ],
-  "status": "discovered",
+  "status": "rejected",
   "discoveredAt": "2026-12-16T11:59:21.696Z",
-  "updatedAt": "2026-12-16T11:59:21.696Z"
+  "updatedAt": "2026-12-16T11:59:21.696Z",
+  "rejectionReason": "Canonical link unreachable; No license information provided. Public availability does not imply open source.; Ineligible classification: unknown"
 }

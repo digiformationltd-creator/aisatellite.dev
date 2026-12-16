@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.bootstrapcdn.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-16T11:59:21.674Z",
-  "updatedAt": "2026-12-16T11:59:21.674Z"
+  "updatedAt": "2026-12-16T11:59:21.674Z",
+  "lastVerified": "2026-12-16T13:19:33.350Z",
+  "qualityScore": 52
 }

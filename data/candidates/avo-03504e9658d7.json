@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://avo.app/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-16T11:59:21.678Z",
-  "updatedAt": "2026-12-16T11:59:21.678Z"
+  "updatedAt": "2026-12-16T11:59:21.678Z",
+  "lastVerified": "2026-12-16T13:17:40.894Z",
+  "qualityScore": 52
 }

@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://expose.dev/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-16T11:59:21.676Z",
-  "updatedAt": "2026-12-16T11:59:21.676Z"
+  "updatedAt": "2026-12-16T11:59:21.676Z",
+  "lastVerified": "2026-12-16T13:25:38.424Z",
+  "qualityScore": 52
 }

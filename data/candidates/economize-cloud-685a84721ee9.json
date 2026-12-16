@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://economize.cloud"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-16T11:59:21.671Z",
-  "updatedAt": "2026-12-16T11:59:21.671Z"
+  "updatedAt": "2026-12-16T11:59:21.671Z",
+  "lastVerified": "2026-12-16T13:24:35.972Z",
+  "qualityScore": 52
 }

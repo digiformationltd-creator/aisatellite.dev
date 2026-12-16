@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.loadmill.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-16T11:59:21.669Z",
-  "updatedAt": "2026-12-16T11:59:21.669Z"
+  "updatedAt": "2026-12-16T11:59:21.669Z",
+  "lastVerified": "2026-12-16T13:32:42.085Z",
+  "qualityScore": 52
 }

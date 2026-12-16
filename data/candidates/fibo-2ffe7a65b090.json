@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://fibo.dev"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-16T11:59:21.668Z",
-  "updatedAt": "2026-12-16T11:59:21.668Z"
+  "updatedAt": "2026-12-16T11:59:21.668Z",
+  "lastVerified": "2026-12-16T13:25:55.065Z",
+  "qualityScore": 52
 }

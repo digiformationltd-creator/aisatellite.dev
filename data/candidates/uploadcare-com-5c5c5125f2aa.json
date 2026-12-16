@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://uploadcare.com/hub/developers/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-16T11:59:21.677Z",
-  "updatedAt": "2026-12-16T11:59:21.677Z"
+  "updatedAt": "2026-12-16T11:59:21.677Z",
+  "lastVerified": "2026-12-16T13:51:23.954Z",
+  "qualityScore": 52
 }

@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://vidhook.io/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-16T11:59:21.674Z",
-  "updatedAt": "2026-12-16T11:59:21.674Z"
+  "updatedAt": "2026-12-16T11:59:21.674Z",
+  "lastVerified": "2026-12-16T13:51:54.844Z",
+  "qualityScore": 52
 }

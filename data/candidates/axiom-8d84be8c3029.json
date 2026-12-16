@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://axiom.co/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-16T11:59:21.672Z",
-  "updatedAt": "2026-12-16T11:59:21.672Z"
+  "updatedAt": "2026-12-16T11:59:21.672Z",
+  "lastVerified": "2026-12-16T13:18:18.771Z",
+  "qualityScore": 52
 }

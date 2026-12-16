@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://dan-in-ca.github.io/SIP/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-16T11:59:21.700Z",
-  "updatedAt": "2026-12-16T11:59:21.700Z"
+  "updatedAt": "2026-12-16T11:59:21.700Z",
+  "lastVerified": "2026-12-16T13:46:06.228Z",
+  "qualityScore": 52
 }

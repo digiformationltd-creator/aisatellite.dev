@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://retool.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-16T11:59:21.675Z",
-  "updatedAt": "2026-12-16T11:59:21.675Z"
+  "updatedAt": "2026-12-16T11:59:21.675Z",
+  "lastVerified": "2026-12-16T13:42:50.056Z",
+  "qualityScore": 52
 }

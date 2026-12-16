@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://localhost.run/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-16T11:59:21.676Z",
-  "updatedAt": "2026-12-16T11:59:21.676Z"
+  "updatedAt": "2026-12-16T11:59:21.676Z",
+  "lastVerified": "2026-12-16T13:33:02.789Z",
+  "qualityScore": 52
 }

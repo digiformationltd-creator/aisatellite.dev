@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://coderabbit.ai"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-16T11:59:21.669Z",
-  "updatedAt": "2026-12-16T11:59:21.669Z"
+  "updatedAt": "2026-12-16T11:59:21.669Z",
+  "lastVerified": "2026-12-16T13:21:05.522Z",
+  "qualityScore": 52
 }

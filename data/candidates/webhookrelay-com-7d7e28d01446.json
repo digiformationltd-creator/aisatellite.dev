@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://webhookrelay.com"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-16T11:59:21.676Z",
-  "updatedAt": "2026-12-16T11:59:21.676Z"
+  "updatedAt": "2026-12-16T11:59:21.676Z",
+  "lastVerified": "2026-12-16T13:52:36.644Z",
+  "qualityScore": 52
 }

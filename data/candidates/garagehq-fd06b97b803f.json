@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://garagehq.deuxfleurs.fr/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-16T11:59:21.699Z",
-  "updatedAt": "2026-12-16T11:59:21.699Z"
+  "updatedAt": "2026-12-16T11:59:21.699Z",
+  "lastVerified": "2026-12-16T13:27:29.462Z",
+  "qualityScore": 52
 }

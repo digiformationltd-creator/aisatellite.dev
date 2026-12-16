@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://exercism.org"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-16T11:59:21.672Z",
-  "updatedAt": "2026-12-16T11:59:21.672Z"
+  "updatedAt": "2026-12-16T11:59:21.672Z",
+  "lastVerified": "2026-12-16T13:25:34.946Z",
+  "qualityScore": 52
 }

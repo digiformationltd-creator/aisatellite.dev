@@ -28,7 +28,9 @@
   "evidenceUrls": [
     "https://github.com/seosila/gameaitools-site"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-16T11:59:22.426Z",
-  "updatedAt": "2026-12-16T11:59:22.426Z"
+  "updatedAt": "2026-12-16T11:59:22.426Z",
+  "lastVerified": "2026-12-16T13:27:25.790Z",
+  "qualityScore": 75
 }

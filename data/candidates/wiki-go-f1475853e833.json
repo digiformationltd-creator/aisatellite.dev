@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://leomoon.com/downloads/web-apps/wiki-go/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-16T11:59:21.707Z",
-  "updatedAt": "2026-12-16T11:59:21.707Z"
+  "updatedAt": "2026-12-16T11:59:21.707Z",
+  "lastVerified": "2026-12-16T13:52:58.829Z",
+  "qualityScore": 52
 }

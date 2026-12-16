@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://wormhole.app/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-16T11:59:21.668Z",
-  "updatedAt": "2026-12-16T11:59:21.668Z"
+  "updatedAt": "2026-12-16T11:59:21.668Z",
+  "lastVerified": "2026-12-16T13:53:18.856Z",
+  "qualityScore": 52
 }

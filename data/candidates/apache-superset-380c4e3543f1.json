@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://superset.apache.org/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-16T11:59:21.695Z",
-  "updatedAt": "2026-12-16T11:59:21.695Z"
+  "updatedAt": "2026-12-16T11:59:21.695Z",
+  "lastVerified": "2026-12-16T13:16:55.269Z",
+  "qualityScore": 52
 }

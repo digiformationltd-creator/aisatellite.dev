@@ -38,7 +38,9 @@
   "evidenceUrls": [
     "https://github.com/jmylchreest/aide"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-16T11:59:23.640Z",
-  "updatedAt": "2026-12-16T11:59:23.640Z"
+  "updatedAt": "2026-12-16T11:59:23.640Z",
+  "lastVerified": "2026-12-16T13:16:09.327Z",
+  "qualityScore": 91
 }

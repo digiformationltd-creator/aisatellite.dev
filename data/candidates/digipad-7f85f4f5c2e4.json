@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://digipad.app/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-16T11:59:21.700Z",
-  "updatedAt": "2026-12-16T11:59:21.700Z"
+  "updatedAt": "2026-12-16T11:59:21.700Z",
+  "lastVerified": "2026-12-16T13:23:34.520Z",
+  "qualityScore": 52
 }

@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://loader.io/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-16T11:59:21.671Z",
-  "updatedAt": "2026-12-16T11:59:21.671Z"
+  "updatedAt": "2026-12-16T11:59:21.671Z",
+  "lastVerified": "2026-12-16T13:32:39.875Z",
+  "qualityScore": 52
 }

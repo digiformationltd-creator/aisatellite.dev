@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://datalore.jetbrains.com"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-16T11:59:21.667Z",
-  "updatedAt": "2026-12-16T11:59:21.667Z"
+  "updatedAt": "2026-12-16T11:59:21.667Z",
+  "lastVerified": "2026-12-16T13:22:35.378Z",
+  "qualityScore": 52
 }

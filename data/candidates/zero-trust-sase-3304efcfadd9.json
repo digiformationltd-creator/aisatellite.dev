@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.cloudflare.com/plans/zero-trust-services/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-16T11:59:21.667Z",
-  "updatedAt": "2026-12-16T11:59:21.667Z"
+  "updatedAt": "2026-12-16T11:59:21.667Z",
+  "lastVerified": "2026-12-16T13:53:51.470Z",
+  "qualityScore": 52
 }

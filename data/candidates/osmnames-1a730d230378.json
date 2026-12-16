@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://osmnames.org/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-16T11:59:21.678Z",
-  "updatedAt": "2026-12-16T11:59:21.678Z"
+  "updatedAt": "2026-12-16T11:59:21.678Z",
+  "lastVerified": "2026-12-16T13:38:02.064Z",
+  "qualityScore": 52
 }

@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://github.com/rss2email/rss2email"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-16T11:59:21.699Z",
-  "updatedAt": "2026-12-16T11:59:21.699Z"
+  "updatedAt": "2026-12-16T11:59:21.699Z",
+  "lastVerified": "2026-12-16T13:43:19.663Z",
+  "qualityScore": 55
 }

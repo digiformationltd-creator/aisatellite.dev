@@ -1,0 +1,23 @@
+{
+  "id": "supaguard-app-92ad1d2eefe6",
+  "canonicalUrl": "https://supaguard.app/",
+  "name": "supaguard.app",
+  "description": "Synthetic monitoring from 20+ global regions. The free tier includes 1,000 browser checks/mo with AI-driven self-healing and automated test generation.",
+  "category": "free-tools",
+  "tags": [
+    "free-tools",
+    "free-for-dev"
+  ],
+  "officialUrl": "https://supaguard.app/",
+  "freeClassification": "unknown",
+  "freeTierLimitations": [],
+  "evidenceUrls": [
+    "https://supaguard.app/"
+  ],
+  "status": "verified",
+  "discoveredAt": "2026-11-04T07:06:45.613Z",
+  "updatedAt": "2026-11-04T07:06:45.613Z",
+  "rejectionReason": "Canonical link unreachable; No license information provided. Public availability does not imply open source.; Ineligible classification: unknown",
+  "lastVerified": "2026-12-16T13:48:29.133Z",
+  "qualityScore": 52
+}

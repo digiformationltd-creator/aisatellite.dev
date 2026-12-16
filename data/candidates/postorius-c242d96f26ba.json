@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://docs.mailman3.org/projects/postorius/en/latest/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-16T11:59:21.697Z",
-  "updatedAt": "2026-12-16T11:59:21.697Z"
+  "updatedAt": "2026-12-16T11:59:21.697Z",
+  "lastVerified": "2026-12-16T13:39:52.065Z",
+  "qualityScore": 52
 }

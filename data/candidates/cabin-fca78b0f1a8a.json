@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://withcabin.com"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-16T11:59:21.678Z",
-  "updatedAt": "2026-12-16T11:59:21.678Z"
+  "updatedAt": "2026-12-16T11:59:21.678Z",
+  "lastVerified": "2026-12-16T13:19:54.104Z",
+  "qualityScore": 52
 }

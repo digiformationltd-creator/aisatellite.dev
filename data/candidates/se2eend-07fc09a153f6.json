@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://github.com/sE2EEnd/sE2EEnd"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-16T11:59:21.699Z",
-  "updatedAt": "2026-12-16T11:59:21.699Z"
+  "updatedAt": "2026-12-16T11:59:21.699Z",
+  "lastVerified": "2026-12-16T13:44:12.495Z",
+  "qualityScore": 55
 }

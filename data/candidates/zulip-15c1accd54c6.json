@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://zulip.org"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-16T11:59:21.696Z",
-  "updatedAt": "2026-12-16T11:59:21.696Z"
+  "updatedAt": "2026-12-16T11:59:21.696Z",
+  "lastVerified": "2026-12-16T13:54:03.807Z",
+  "qualityScore": 52
 }

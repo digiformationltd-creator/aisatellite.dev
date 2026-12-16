@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.certpost.ai"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-16T11:59:21.669Z",
-  "updatedAt": "2026-12-16T11:59:21.669Z"
+  "updatedAt": "2026-12-16T11:59:21.669Z",
+  "lastVerified": "2026-12-16T13:20:09.255Z",
+  "qualityScore": 52
 }

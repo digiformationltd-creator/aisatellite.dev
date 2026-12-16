@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://zoho.com/subscriptions"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-16T11:59:21.667Z",
-  "updatedAt": "2026-12-16T11:59:21.667Z"
+  "updatedAt": "2026-12-16T11:59:21.667Z",
+  "lastVerified": "2026-12-16T13:48:24.147Z",
+  "qualityScore": 52
 }

@@ -2,10 +2,9 @@
   "id": "fluxibri-core-e5fd19d4028e",
   "canonicalUrl": "https://github.com/mfahsold/fluxibri_core",
   "name": "fluxibri_core",
-  "description": "Solar-powered local AI assistant and OpenAI-compatible LLM gateway. Run voice, text, and vision on your own hardware and queue tasks for solar surplus.",
+  "description": "Solar-powered local AI and OpenAI-compatible LLM gateway. Route requests across your own hardware and queue jobs for solar surplus.",
   "category": "local-llm",
   "tags": [
-    "ai-agent",
     "apple-silicon",
     "edge-ai",
     "energy-aware",
@@ -13,6 +12,7 @@
     "llama-cpp",
     "llm-gateway",
     "llm-inference",
+    "llm-routing",
     "local-ai",
     "local-llm",
     "mlx",
@@ -35,13 +35,13 @@
   "freeTierLimitations": [],
   "githubStars": 0,
   "githubForks": 0,
-  "lastRepositoryUpdate": "2026-12-14T14:58:13Z",
+  "lastRepositoryUpdate": "2026-12-16T11:21:19Z",
   "evidenceUrls": [
     "https://github.com/mfahsold/fluxibri_core"
   ],
   "status": "verified",
-  "discoveredAt": "2026-12-14T15:02:30.353Z",
-  "updatedAt": "2026-12-14T15:02:30.353Z",
-  "lastVerified": "2026-12-14T17:07:31.057Z",
+  "discoveredAt": "2026-12-16T11:59:23.075Z",
+  "updatedAt": "2026-12-16T11:59:23.075Z",
+  "lastVerified": "2026-12-16T13:26:19.671Z",
   "qualityScore": 89
 }

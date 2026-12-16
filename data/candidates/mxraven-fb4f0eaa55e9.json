@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://mxraven.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-16T11:59:21.673Z",
-  "updatedAt": "2026-12-16T11:59:21.673Z"
+  "updatedAt": "2026-12-16T11:59:21.673Z",
+  "lastVerified": "2026-12-16T13:35:47.259Z",
+  "qualityScore": 52
 }

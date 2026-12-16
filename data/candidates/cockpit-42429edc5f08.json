@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://getcockpit.com"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-16T11:59:21.698Z",
-  "updatedAt": "2026-12-16T11:59:21.698Z"
+  "updatedAt": "2026-12-16T11:59:21.698Z",
+  "lastVerified": "2026-12-16T13:20:52.998Z",
+  "qualityScore": 52
 }

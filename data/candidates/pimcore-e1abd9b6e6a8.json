@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "http://www.pimcore.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-16T11:59:21.698Z",
-  "updatedAt": "2026-12-16T11:59:21.698Z"
+  "updatedAt": "2026-12-16T11:59:21.698Z",
+  "lastVerified": "2026-12-16T13:39:05.324Z",
+  "qualityScore": 52
 }

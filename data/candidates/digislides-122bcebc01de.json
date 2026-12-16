@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://ladigitale.dev/digislides/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-16T11:59:21.703Z",
-  "updatedAt": "2026-12-16T11:59:21.703Z"
+  "updatedAt": "2026-12-16T11:59:21.703Z",
+  "lastVerified": "2026-12-16T13:23:35.899Z",
+  "qualityScore": 52
 }

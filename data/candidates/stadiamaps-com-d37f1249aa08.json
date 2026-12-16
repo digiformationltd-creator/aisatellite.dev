@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://stadiamaps.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-16T11:59:21.678Z",
-  "updatedAt": "2026-12-16T11:59:21.678Z"
+  "updatedAt": "2026-12-16T11:59:21.678Z",
+  "lastVerified": "2026-12-16T13:47:45.337Z",
+  "qualityScore": 52
 }

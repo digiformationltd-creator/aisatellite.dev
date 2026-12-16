@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://miradore.com"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-16T11:59:21.670Z",
-  "updatedAt": "2026-12-16T11:59:21.670Z"
+  "updatedAt": "2026-12-16T11:59:21.670Z",
+  "lastVerified": "2026-12-16T13:35:03.748Z",
+  "qualityScore": 52
 }

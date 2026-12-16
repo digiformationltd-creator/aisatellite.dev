@@ -6,6 +6,7 @@
   "category": "ai-coding",
   "tags": [
     "ai-coding",
+    "coding-agent",
     "coding-assistant",
     "copilot-alternative",
     "cursor-alternative",
@@ -15,26 +16,30 @@
     "distributed-computing",
     "e2e-encryption",
     "local-llm",
+    "lora",
+    "monaco-editor",
     "ollama",
     "privacy-first",
+    "rag",
     "rust",
     "tauri",
-    "vibe-coding"
+    "vibe-coding",
+    "vllm"
   ],
   "repositoryUrl": "https://github.com/willmartAQE/SyndicateAI",
   "officialUrl": "https://willmartaqe.github.io/SyndicateAI/",
   "documentationUrl": "https://willmartaqe.github.io/SyndicateAI/",
   "freeClassification": "unknown",
   "freeTierLimitations": [],
-  "githubStars": 4,
+  "githubStars": 5,
   "githubForks": 1,
-  "lastRepositoryUpdate": "2026-12-14T13:28:38Z",
+  "lastRepositoryUpdate": "2026-12-16T07:15:32Z",
   "evidenceUrls": [
     "https://github.com/willmartAQE/SyndicateAI"
   ],
   "status": "verified",
-  "discoveredAt": "2026-12-14T15:02:30.894Z",
-  "updatedAt": "2026-12-14T15:02:30.894Z",
-  "lastVerified": "2026-12-14T17:22:39.049Z",
+  "discoveredAt": "2026-12-16T11:59:23.640Z",
+  "updatedAt": "2026-12-16T11:59:23.640Z",
+  "lastVerified": "2026-12-16T13:48:59.509Z",
   "qualityScore": 75
 }

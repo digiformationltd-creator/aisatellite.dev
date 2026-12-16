@@ -39,7 +39,9 @@
   "evidenceUrls": [
     "https://github.com/sayomiyori/Miyori"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-16T11:59:23.075Z",
-  "updatedAt": "2026-12-16T11:59:23.075Z"
+  "updatedAt": "2026-12-16T11:59:23.075Z",
+  "lastVerified": "2026-12-16T13:35:11.218Z",
+  "qualityScore": 89
 }
