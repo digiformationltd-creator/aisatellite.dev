@@ -1,0 +1,20 @@
+{
+  "id": "checkthatphone-e215ffc41afc",
+  "canonicalUrl": "https://checkthatphone.com/",
+  "name": "CheckThatPhone",
+  "description": "Phone number validation and carrier lookup API for US and Canadian numbers. Free 500 API lookups/month with card on file",
+  "category": "free-tools",
+  "tags": [
+    "free-tools",
+    "free-for-dev"
+  ],
+  "officialUrl": "https://checkthatphone.com",
+  "freeClassification": "unknown",
+  "freeTierLimitations": [],
+  "evidenceUrls": [
+    "https://checkthatphone.com"
+  ],
+  "status": "discovered",
+  "discoveredAt": "2026-12-16T11:59:21.681Z",
+  "updatedAt": "2026-12-16T11:59:21.681Z"
+}

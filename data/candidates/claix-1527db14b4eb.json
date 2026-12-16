@@ -1,0 +1,20 @@
+{
+  "id": "claix-1527db14b4eb",
+  "canonicalUrl": "https://www.claix.dev/",
+  "name": "Claix",
+  "description": "SQL firewall and scoped database access layer for AI agents over MCP and REST, supporting PostgreSQL, MySQL, MariaDB, SQL Server, and SQLite. Enforce multi-tenant row-scoped reads (Retrieve) and rule-based write checks and approvals (Guards). Free plan includes 50 retrieve calls/month, 1.000 guard checks/month, 1 database connection, and 1 workspace, no credit card required. [#opensource](https://github.com/claix-dev/claix-core)",
+  "category": "free-tools",
+  "tags": [
+    "free-tools",
+    "free-for-dev"
+  ],
+  "officialUrl": "https://www.claix.dev/",
+  "freeClassification": "unknown",
+  "freeTierLimitations": [],
+  "evidenceUrls": [
+    "https://www.claix.dev/"
+  ],
+  "status": "discovered",
+  "discoveredAt": "2026-12-16T11:59:21.674Z",
+  "updatedAt": "2026-12-16T11:59:21.674Z"
+}

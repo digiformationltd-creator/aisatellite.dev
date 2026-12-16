@@ -1,0 +1,20 @@
+{
+  "id": "ogcut-66110584a0d0",
+  "canonicalUrl": "https://ogcut.rjdp.space/",
+  "name": "ogcut",
+  "description": "Screenshots and Open Graph images from a URL. 100 renders a month free, and cached repeats do not count.",
+  "category": "free-tools",
+  "tags": [
+    "free-tools",
+    "free-for-dev"
+  ],
+  "officialUrl": "https://ogcut.rjdp.space",
+  "freeClassification": "unknown",
+  "freeTierLimitations": [],
+  "evidenceUrls": [
+    "https://ogcut.rjdp.space"
+  ],
+  "status": "discovered",
+  "discoveredAt": "2026-12-16T11:59:21.668Z",
+  "updatedAt": "2026-12-16T11:59:21.668Z"
+}

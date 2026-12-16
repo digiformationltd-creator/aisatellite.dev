@@ -1,0 +1,20 @@
+{
+  "id": "defectly-ai-1dff6eaf0e49",
+  "canonicalUrl": "https://defectly.ai/",
+  "name": "defectly.ai",
+  "description": "AI browser tester for staging or any lower environment, which you own and pull request preview deployments, with a pass/fail check on the commit and a GitHub issue per bug. Public repositories scan free; private repositories start with free welcome credits.",
+  "category": "free-tools",
+  "tags": [
+    "free-tools",
+    "free-for-dev"
+  ],
+  "officialUrl": "https://defectly.ai",
+  "freeClassification": "unknown",
+  "freeTierLimitations": [],
+  "evidenceUrls": [
+    "https://defectly.ai"
+  ],
+  "status": "discovered",
+  "discoveredAt": "2026-12-16T11:59:21.669Z",
+  "updatedAt": "2026-12-16T11:59:21.669Z"
+}

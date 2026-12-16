@@ -31,14 +31,11 @@
   "freeTierLimitations": [],
   "githubStars": 2,
   "githubForks": 1,
-  "lastRepositoryUpdate": "2026-11-06T07:02:11Z",
+  "lastRepositoryUpdate": "2026-12-16T08:49:49Z",
   "evidenceUrls": [
     "https://github.com/dongfutong/BFBTCode"
   ],
-  "status": "verified",
-  "discoveredAt": "2026-11-06T07:30:29.067Z",
-  "updatedAt": "2026-11-06T07:30:29.067Z",
-  "lastVerified": "2026-12-14T17:01:37.862Z",
-  "qualityScore": 75,
-  "rejectionReason": "Canonical link unreachable; No license information provided. Public availability does not imply open source.; Ineligible classification: unknown"
+  "status": "discovered",
+  "discoveredAt": "2026-12-16T11:59:23.640Z",
+  "updatedAt": "2026-12-16T11:59:23.640Z"
 }

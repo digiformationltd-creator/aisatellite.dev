@@ -1,0 +1,20 @@
+{
+  "id": "bithut-f1c1e1de8418",
+  "canonicalUrl": "https://bithut.app/",
+  "name": "BitHut",
+  "description": "Smart hosting for sites, bots and scripts with one shared memory for the whole team. Deploy your work straight from your AI assistant over MCP or from GitHub and GitLab, and keep project memory as docs, a log of decisions and personal notes. Free plan: one static site with no time limit, a custom domain with HTTPS and CDN, no credit card.",
+  "category": "free-tools",
+  "tags": [
+    "free-tools",
+    "free-for-dev"
+  ],
+  "officialUrl": "https://bithut.app",
+  "freeClassification": "unknown",
+  "freeTierLimitations": [],
+  "evidenceUrls": [
+    "https://bithut.app"
+  ],
+  "status": "discovered",
+  "discoveredAt": "2026-12-16T11:59:21.675Z",
+  "updatedAt": "2026-12-16T11:59:21.675Z"
+}

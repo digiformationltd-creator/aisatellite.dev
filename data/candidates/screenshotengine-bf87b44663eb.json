@@ -1,0 +1,20 @@
+{
+  "id": "screenshotengine-bf87b44663eb",
+  "canonicalUrl": "https://www.screenshotengine.com/",
+  "name": "ScreenshotEngine",
+  "description": "A different Screenshot API that returns image, scrolling video, PDF or auto-updating screenshots from a single GET request, with full-page captures, CSS-selector captures and ad/cookie-banner blocking. Free plan includes 50 screenshots per month at 5 requests/minute, no card required.",
+  "category": "free-tools",
+  "tags": [
+    "free-tools",
+    "free-for-dev"
+  ],
+  "officialUrl": "https://www.screenshotengine.com",
+  "freeClassification": "unknown",
+  "freeTierLimitations": [],
+  "evidenceUrls": [
+    "https://www.screenshotengine.com"
+  ],
+  "status": "discovered",
+  "discoveredAt": "2026-12-16T11:59:21.681Z",
+  "updatedAt": "2026-12-16T11:59:21.681Z"
+}
