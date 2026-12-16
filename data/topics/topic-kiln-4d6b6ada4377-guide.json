@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-kiln-4d6b6ada4377-guide",
+  "title": "How to Deploy kiln in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-kiln-production",
+  "category": "local-llm",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for kiln.",
+  "targetKeywords": [
+    "kiln",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://github.com/chillerno1/kiln"
+  ],
+  "priorityScore": 88,
+  "contentGapRationale": "High developer demand for self-hosting kiln with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2026-12-16T00:04:57.768Z"
+}

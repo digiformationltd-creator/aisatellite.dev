@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-emberrun-2685fd425e37-guide",
+  "title": "How to Deploy EmberRun in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-emberrun-production",
+  "category": "local-llm",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for EmberRun.",
+  "targetKeywords": [
+    "EmberRun",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://github.com/maxlongartist/EmberRun"
+  ],
+  "priorityScore": 74,
+  "contentGapRationale": "High developer demand for self-hosting EmberRun with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2026-12-16T00:04:57.767Z"
+}

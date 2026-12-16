@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-llamafile-532614d5737c-guide",
+  "title": "How to Deploy llamafile in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-llamafile-production",
+  "category": "free-tools",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for llamafile.",
+  "targetKeywords": [
+    "llamafile",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://docs.mozilla.ai/llamafile/"
+  ],
+  "priorityScore": 62,
+  "contentGapRationale": "High developer demand for self-hosting llamafile with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2026-12-16T00:04:57.769Z"
+}
