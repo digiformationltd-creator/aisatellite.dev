@@ -14,8 +14,7 @@
   "evidenceUrls": [
     "https://medium.com/"
   ],
-  "status": "rejected",
-  "discoveredAt": "2026-12-16T11:59:21.681Z",
-  "updatedAt": "2026-12-16T11:59:21.681Z",
-  "rejectionReason": "Canonical link unreachable; No license information provided. Public availability does not imply open source.; Ineligible classification: unknown"
+  "status": "discovered",
+  "discoveredAt": "2026-12-17T06:46:46.082Z",
+  "updatedAt": "2026-12-17T06:46:46.082Z"
 }

@@ -14,9 +14,7 @@
   "evidenceUrls": [
     "https://mosparo.io/"
   ],
-  "status": "verified",
-  "discoveredAt": "2026-12-16T11:59:21.701Z",
-  "updatedAt": "2026-12-16T11:59:21.701Z",
-  "lastVerified": "2026-12-16T13:35:29.451Z",
-  "qualityScore": 52
+  "status": "discovered",
+  "discoveredAt": "2026-12-17T06:46:46.225Z",
+  "updatedAt": "2026-12-17T06:46:46.225Z"
 }

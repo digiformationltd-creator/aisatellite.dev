@@ -14,9 +14,7 @@
   "evidenceUrls": [
     "https://viewmend.com/"
   ],
-  "status": "verified",
-  "discoveredAt": "2026-12-16T11:59:21.672Z",
-  "updatedAt": "2026-12-16T11:59:21.672Z",
-  "lastVerified": "2026-12-16T13:51:55.513Z",
-  "qualityScore": 52
+  "status": "discovered",
+  "discoveredAt": "2026-12-17T06:46:46.073Z",
+  "updatedAt": "2026-12-17T06:46:46.073Z"
 }

@@ -14,8 +14,7 @@
   "evidenceUrls": [
     "https://azure.microsoft.com/services/cosmos-db/"
   ],
-  "status": "rejected",
-  "discoveredAt": "2026-12-16T11:59:21.666Z",
-  "updatedAt": "2026-12-16T11:59:21.666Z",
-  "rejectionReason": "Canonical link unreachable; No license information provided. Public availability does not imply open source.; Ineligible classification: unknown"
+  "status": "discovered",
+  "discoveredAt": "2026-12-17T06:46:46.064Z",
+  "updatedAt": "2026-12-17T06:46:46.064Z"
 }

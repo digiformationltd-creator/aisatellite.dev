@@ -14,9 +14,7 @@
   "evidenceUrls": [
     "https://github.com/corecode/dma"
   ],
-  "status": "verified",
-  "discoveredAt": "2026-12-16T11:59:21.697Z",
-  "updatedAt": "2026-12-16T11:59:21.697Z",
-  "lastVerified": "2026-12-16T13:24:12.181Z",
-  "qualityScore": 55
+  "status": "discovered",
+  "discoveredAt": "2026-12-17T06:46:46.219Z",
+  "updatedAt": "2026-12-17T06:46:46.219Z"
 }

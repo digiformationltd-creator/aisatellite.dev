@@ -1,0 +1,20 @@
+{
+  "id": "dayglance-16756518b9f5",
+  "canonicalUrl": "https://www.glance-apps.com/apps/dayglance",
+  "name": "dayGLANCE",
+  "description": "Day planner with drag-and-drop time blocking, inbox, recurring tasks, habits, routines, goals, projects and Pomodoro focus mode, plus iCal and CalDAV calendar sync. Data stays in the browser, with optional WebDAV or GLANCEvault sync. ([Demo](https://dayglance.app), [Source Code](https://github.com/krelltunez/dayGLANCE), [Clients](https://github.com/glance-apps/glance-vault)) `MIT` `Javascript/Docker`",
+  "category": "free-tools",
+  "tags": [
+    "free-tools",
+    "awesome-selfhosted"
+  ],
+  "officialUrl": "https://www.glance-apps.com/apps/dayglance",
+  "freeClassification": "unknown",
+  "freeTierLimitations": [],
+  "evidenceUrls": [
+    "https://www.glance-apps.com/apps/dayglance"
+  ],
+  "status": "discovered",
+  "discoveredAt": "2026-12-17T06:46:46.227Z",
+  "updatedAt": "2026-12-17T06:46:46.227Z"
+}
