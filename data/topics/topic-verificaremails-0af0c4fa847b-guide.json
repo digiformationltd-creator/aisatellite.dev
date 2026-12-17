@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-verificaremails-0af0c4fa847b-guide",
+  "title": "How to Deploy VerificarEmails in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-verificaremails-production",
+  "category": "free-tools",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for VerificarEmails.",
+  "targetKeywords": [
+    "VerificarEmails",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://www.verificaremails.com/en/"
+  ],
+  "priorityScore": 62,
+  "contentGapRationale": "High developer demand for self-hosting VerificarEmails with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2026-12-17T10:48:59.952Z"
+}

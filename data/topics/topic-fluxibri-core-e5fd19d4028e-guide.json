@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-fluxibri-core-e5fd19d4028e-guide",
+  "title": "How to Deploy fluxibri_core in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-fluxibri-core-production",
+  "category": "local-llm",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for fluxibri_core.",
+  "targetKeywords": [
+    "fluxibri_core",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://github.com/mfahsold/fluxibri_core"
+  ],
+  "priorityScore": 95,
+  "contentGapRationale": "High developer demand for self-hosting fluxibri_core with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2026-12-17T10:48:59.946Z"
+}
