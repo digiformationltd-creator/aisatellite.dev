@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-engineeringwithaiharness-7ae7f26e610b-guide",
+  "title": "How to Deploy EngineeringWithAIHarness in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-engineeringwithaiharness-production",
+  "category": "ai-coding",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for EngineeringWithAIHarness.",
+  "targetKeywords": [
+    "EngineeringWithAIHarness",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://github.com/TheBackstoryIs/EngineeringWithAIHarness"
+  ],
+  "priorityScore": 85,
+  "contentGapRationale": "High developer demand for self-hosting EngineeringWithAIHarness with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2026-12-18T10:22:49.618Z"
+}

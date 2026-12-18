@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-supaguard-app-92ad1d2eefe6-guide",
+  "title": "How to Deploy supaguard.app in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-supaguard-app-production",
+  "category": "free-tools",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for supaguard.app.",
+  "targetKeywords": [
+    "supaguard.app",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://supaguard.app/"
+  ],
+  "priorityScore": 62,
+  "contentGapRationale": "High developer demand for self-hosting supaguard.app with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2026-12-18T10:22:49.620Z"
+}
