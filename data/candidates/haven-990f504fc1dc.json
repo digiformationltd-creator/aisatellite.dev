@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://havenweb.org/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-18T06:03:11.735Z",
-  "updatedAt": "2026-12-18T06:03:11.735Z"
+  "updatedAt": "2026-12-18T06:03:11.735Z",
+  "lastVerified": "2026-12-18T08:03:01.978Z",
+  "qualityScore": 52
 }

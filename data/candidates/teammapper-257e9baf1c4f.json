@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://github.com/b310-digital/teammapper"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-18T06:03:11.737Z",
-  "updatedAt": "2026-12-18T06:03:11.737Z"
+  "updatedAt": "2026-12-18T06:03:11.737Z",
+  "lastVerified": "2026-12-18T08:17:47.093Z",
+  "qualityScore": 55
 }

@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://privatebin.info/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-18T06:03:11.738Z",
-  "updatedAt": "2026-12-18T06:03:11.738Z"
+  "updatedAt": "2026-12-18T06:03:11.738Z",
+  "lastVerified": "2026-12-18T08:12:21.353Z",
+  "qualityScore": 52
 }

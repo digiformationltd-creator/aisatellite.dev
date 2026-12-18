@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://onlineornot.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-18T06:03:11.627Z",
-  "updatedAt": "2026-12-18T06:03:11.627Z"
+  "updatedAt": "2026-12-18T06:03:11.627Z",
+  "lastVerified": "2026-12-18T08:10:01.055Z",
+  "qualityScore": 52
 }

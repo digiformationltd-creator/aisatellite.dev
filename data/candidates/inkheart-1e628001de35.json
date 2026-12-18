@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://gitlab.com/Nystik/inkheart"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-18T06:03:11.736Z",
-  "updatedAt": "2026-12-18T06:03:11.736Z"
+  "updatedAt": "2026-12-18T06:03:11.736Z",
+  "lastVerified": "2026-12-18T08:04:11.425Z",
+  "qualityScore": 52
 }

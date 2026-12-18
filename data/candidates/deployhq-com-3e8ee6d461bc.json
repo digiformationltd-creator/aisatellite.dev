@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.deployhq.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-18T06:03:11.623Z",
-  "updatedAt": "2026-12-18T06:03:11.623Z"
+  "updatedAt": "2026-12-18T06:03:11.623Z",
+  "lastVerified": "2026-12-18T07:58:09.145Z",
+  "qualityScore": 52
 }

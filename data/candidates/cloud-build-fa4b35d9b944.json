@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://cloud.google.com/build"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-18T06:03:11.621Z",
-  "updatedAt": "2026-12-18T06:03:11.621Z"
+  "updatedAt": "2026-12-18T06:03:11.621Z",
+  "lastVerified": "2026-12-18T07:56:14.374Z",
+  "qualityScore": 47
 }

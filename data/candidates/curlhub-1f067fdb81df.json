@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://curlhub.io"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-18T06:03:11.622Z",
-  "updatedAt": "2026-12-18T06:03:11.622Z"
+  "updatedAt": "2026-12-18T06:03:11.622Z",
+  "lastVerified": "2026-12-18T07:57:34.061Z",
+  "qualityScore": 52
 }

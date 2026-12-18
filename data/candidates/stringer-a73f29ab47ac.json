@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://github.com/stringer-rss/stringer"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-18T06:03:11.737Z",
-  "updatedAt": "2026-12-18T06:03:11.737Z"
+  "updatedAt": "2026-12-18T06:03:11.737Z",
+  "lastVerified": "2026-12-18T08:17:07.613Z",
+  "qualityScore": 55
 }

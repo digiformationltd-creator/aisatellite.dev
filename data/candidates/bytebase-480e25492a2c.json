@@ -15,8 +15,10 @@
   "evidenceUrls": [
     "https://www.bytebase.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-18T06:03:11.736Z",
   "updatedAt": "2026-12-18T06:03:13.130Z",
-  "githubStars": 0
+  "githubStars": 0,
+  "lastVerified": "2026-12-18T07:55:28.344Z",
+  "qualityScore": 52
 }

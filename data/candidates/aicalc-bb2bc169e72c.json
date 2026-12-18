@@ -28,7 +28,9 @@
   "evidenceUrls": [
     "https://github.com/w932635477-bit/aicalc"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-18T06:03:12.230Z",
-  "updatedAt": "2026-12-18T06:03:12.230Z"
+  "updatedAt": "2026-12-18T06:03:12.230Z",
+  "lastVerified": "2026-12-18T07:52:47.961Z",
+  "qualityScore": 78
 }

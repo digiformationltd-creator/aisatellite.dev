@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://getscreen.me"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-18T06:03:11.633Z",
-  "updatedAt": "2026-12-18T06:03:11.633Z"
+  "updatedAt": "2026-12-18T06:03:11.633Z",
+  "lastVerified": "2026-12-18T08:02:07.509Z",
+  "qualityScore": 52
 }

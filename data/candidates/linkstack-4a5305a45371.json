@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://linkstack.org/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-18T06:03:11.738Z",
-  "updatedAt": "2026-12-18T06:03:11.738Z"
+  "updatedAt": "2026-12-18T06:03:11.738Z",
+  "lastVerified": "2026-12-18T08:06:04.055Z",
+  "qualityScore": 52
 }

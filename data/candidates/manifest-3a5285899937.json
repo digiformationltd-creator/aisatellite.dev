@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://manifest.build"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-18T06:03:11.739Z",
-  "updatedAt": "2026-12-18T06:03:11.739Z"
+  "updatedAt": "2026-12-18T06:03:11.739Z",
+  "lastVerified": "2026-12-18T08:07:24.931Z",
+  "qualityScore": 52
 }

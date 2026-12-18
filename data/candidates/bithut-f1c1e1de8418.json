@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://bithut.app"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-18T06:03:11.629Z",
-  "updatedAt": "2026-12-18T06:03:11.629Z"
+  "updatedAt": "2026-12-18T06:03:11.629Z",
+  "lastVerified": "2026-12-18T07:55:01.465Z",
+  "qualityScore": 52
 }

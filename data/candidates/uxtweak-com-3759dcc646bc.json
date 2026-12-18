@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.uxtweak.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-18T06:03:11.632Z",
-  "updatedAt": "2026-12-18T06:03:11.632Z"
+  "updatedAt": "2026-12-18T06:03:11.632Z",
+  "lastVerified": "2026-12-18T08:19:26.288Z",
+  "qualityScore": 52
 }

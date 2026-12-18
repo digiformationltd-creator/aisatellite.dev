@@ -25,7 +25,9 @@
   "evidenceUrls": [
     "https://github.com/MrZ2026/ai-instruction-doctor"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-18T06:03:13.128Z",
-  "updatedAt": "2026-12-18T06:03:13.128Z"
+  "updatedAt": "2026-12-18T06:03:13.128Z",
+  "lastVerified": "2026-12-18T07:52:44.788Z",
+  "qualityScore": 78
 }

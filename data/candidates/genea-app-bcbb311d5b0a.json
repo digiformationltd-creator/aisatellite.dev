@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.genea.app/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-18T06:03:11.737Z",
-  "updatedAt": "2026-12-18T06:03:11.737Z"
+  "updatedAt": "2026-12-18T06:03:11.737Z",
+  "lastVerified": "2026-12-18T08:01:58.671Z",
+  "qualityScore": 52
 }

@@ -14,7 +14,8 @@
   "evidenceUrls": [
     "https://azure.microsoft.com/services/kubernetes-service/"
   ],
-  "status": "discovered",
+  "status": "rejected",
   "discoveredAt": "2026-12-18T06:03:11.621Z",
-  "updatedAt": "2026-12-18T06:03:11.621Z"
+  "updatedAt": "2026-12-18T06:03:11.621Z",
+  "rejectionReason": "Canonical link unreachable; No license information provided. Public availability does not imply open source.; Ineligible classification: unknown"
 }

@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://esmira.kl.ac.at"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-18T06:03:11.738Z",
-  "updatedAt": "2026-12-18T06:03:11.738Z"
+  "updatedAt": "2026-12-18T06:03:11.738Z",
+  "lastVerified": "2026-12-18T07:59:54.151Z",
+  "qualityScore": 52
 }

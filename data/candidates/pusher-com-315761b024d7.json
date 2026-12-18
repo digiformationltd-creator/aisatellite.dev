@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://pusher.com/beams"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-18T06:03:11.629Z",
-  "updatedAt": "2026-12-18T06:03:11.629Z"
+  "updatedAt": "2026-12-18T06:03:11.629Z",
+  "lastVerified": "2026-12-18T08:12:39.906Z",
+  "qualityScore": 52
 }

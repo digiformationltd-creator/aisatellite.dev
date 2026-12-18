@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://github.com/flohoss/gocron"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-18T06:03:11.735Z",
-  "updatedAt": "2026-12-18T06:03:11.735Z"
+  "updatedAt": "2026-12-18T06:03:11.735Z",
+  "lastVerified": "2026-12-18T08:02:35.030Z",
+  "qualityScore": 55
 }

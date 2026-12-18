@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://nextcloud.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-18T06:03:11.737Z",
-  "updatedAt": "2026-12-18T06:03:11.737Z"
+  "updatedAt": "2026-12-18T06:03:11.737Z",
+  "lastVerified": "2026-12-18T08:09:16.853Z",
+  "qualityScore": 52
 }

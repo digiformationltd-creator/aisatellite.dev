@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://middleware.io/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-18T06:03:11.627Z",
-  "updatedAt": "2026-12-18T06:03:11.627Z"
+  "updatedAt": "2026-12-18T06:03:11.627Z",
+  "lastVerified": "2026-12-18T08:08:12.073Z",
+  "qualityScore": 52
 }

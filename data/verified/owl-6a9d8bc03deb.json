@@ -2,13 +2,10 @@
   "id": "owl-6a9d8bc03deb",
   "canonicalUrl": "https://github.com/jwmoss/owl",
   "name": "owl",
-  "description": "Ansible playbooks that turn an AMD Strix Halo (Ryzen AI Max+ 395, 128 GB) into a local LLM server: ROCm plus halogen, gufo, Strata or Project Maya, with an OpenAI-compatible API.",
+  "description": "NixOS module for local LLMs on AMD Strix Halo (Ryzen AI Max+ 395, 128 GB). Switch between Maya, gufo and Halogen with systemd.",
   "category": "local-llm",
   "tags": [
-    "agent-skills",
     "amd",
-    "ansible",
-    "ansible-playbook",
     "deepseek",
     "gfx1151",
     "homelab",
@@ -17,14 +14,16 @@
     "llm-inference",
     "llm-serving",
     "local-llm",
+    "nix",
+    "nix-flake",
+    "nixos",
     "openai-api",
     "qwen",
     "radeon",
     "rocm",
     "ryzen-ai",
     "self-hosted",
-    "strix-halo",
-    "ubuntu"
+    "strix-halo"
   ],
   "repositoryUrl": "https://github.com/jwmoss/owl",
   "licenseSpdx": "MIT",
@@ -33,13 +32,13 @@
   "freeTierLimitations": [],
   "githubStars": 1,
   "githubForks": 0,
-  "lastRepositoryUpdate": "2026-12-07T07:22:51Z",
+  "lastRepositoryUpdate": "2026-12-17T06:07:47Z",
   "evidenceUrls": [
     "https://github.com/jwmoss/owl"
   ],
   "status": "verified",
-  "discoveredAt": "2026-12-07T09:15:21.953Z",
-  "updatedAt": "2026-12-07T09:15:21.953Z",
-  "lastVerified": "2026-12-16T13:38:16.158Z",
+  "discoveredAt": "2026-12-17T06:46:47.454Z",
+  "updatedAt": "2026-12-17T06:46:47.454Z",
+  "lastVerified": "2026-12-18T08:10:57.714Z",
   "qualityScore": 78
 }

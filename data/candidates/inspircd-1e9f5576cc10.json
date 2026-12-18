@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.inspircd.org/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-18T06:03:11.736Z",
-  "updatedAt": "2026-12-18T06:03:11.736Z"
+  "updatedAt": "2026-12-18T06:03:11.736Z",
+  "lastVerified": "2026-12-18T08:04:14.138Z",
+  "qualityScore": 52
 }

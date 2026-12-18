@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://forwardemail.net"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-18T06:03:11.628Z",
-  "updatedAt": "2026-12-18T06:03:11.628Z"
+  "updatedAt": "2026-12-18T06:03:11.628Z",
+  "lastVerified": "2026-12-18T08:01:16.263Z",
+  "qualityScore": 52
 }

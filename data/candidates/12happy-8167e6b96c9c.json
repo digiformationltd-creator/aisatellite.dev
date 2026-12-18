@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.12hpy.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-18T06:03:11.627Z",
-  "updatedAt": "2026-12-18T06:03:11.627Z"
+  "updatedAt": "2026-12-18T06:03:11.627Z",
+  "lastVerified": "2026-12-18T07:52:02.508Z",
+  "qualityScore": 52
 }

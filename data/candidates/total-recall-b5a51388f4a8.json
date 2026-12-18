@@ -26,7 +26,9 @@
   "evidenceUrls": [
     "https://github.com/strvmarv/total-recall"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-18T06:03:13.128Z",
-  "updatedAt": "2026-12-18T06:03:13.128Z"
+  "updatedAt": "2026-12-18T06:03:13.128Z",
+  "lastVerified": "2026-12-18T08:18:35.363Z",
+  "qualityScore": 80
 }

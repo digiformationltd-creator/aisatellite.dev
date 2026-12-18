@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://synadia.com/ngs"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-18T06:03:11.626Z",
-  "updatedAt": "2026-12-18T06:03:11.626Z"
+  "updatedAt": "2026-12-18T06:03:11.626Z",
+  "lastVerified": "2026-12-18T08:17:29.798Z",
+  "qualityScore": 52
 }

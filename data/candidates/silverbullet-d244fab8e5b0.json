@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://silverbullet.md/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-18T06:03:11.738Z",
-  "updatedAt": "2026-12-18T06:03:11.738Z"
+  "updatedAt": "2026-12-18T06:03:11.738Z",
+  "lastVerified": "2026-12-18T08:15:30.558Z",
+  "qualityScore": 52
 }

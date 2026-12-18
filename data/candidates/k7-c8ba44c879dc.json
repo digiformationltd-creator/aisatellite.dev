@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://github.com/kaybi-gh/K7"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-18T06:03:11.737Z",
-  "updatedAt": "2026-12-18T06:03:11.737Z"
+  "updatedAt": "2026-12-18T06:03:11.737Z",
+  "lastVerified": "2026-12-18T08:05:04.993Z",
+  "qualityScore": 55
 }

@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://openfingerprint.com"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-18T06:03:11.622Z",
-  "updatedAt": "2026-12-18T06:03:11.622Z"
+  "updatedAt": "2026-12-18T06:03:11.622Z",
+  "lastVerified": "2026-12-18T08:10:17.005Z",
+  "qualityScore": 52
 }

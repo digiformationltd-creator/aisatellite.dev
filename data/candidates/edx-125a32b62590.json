@@ -15,8 +15,10 @@
   "evidenceUrls": [
     "https://www.edx.org/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-18T06:03:11.737Z",
   "updatedAt": "2026-12-18T06:03:13.130Z",
-  "githubStars": 0
+  "githubStars": 0,
+  "lastVerified": "2026-12-18T07:59:24.755Z",
+  "qualityScore": 52
 }

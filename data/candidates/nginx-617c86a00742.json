@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://nginx.org/en/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-18T06:03:11.739Z",
-  "updatedAt": "2026-12-18T06:03:11.739Z"
+  "updatedAt": "2026-12-18T06:03:11.739Z",
+  "lastVerified": "2026-12-18T08:09:19.784Z",
+  "qualityScore": 52
 }

@@ -35,7 +35,9 @@
   "evidenceUrls": [
     "https://github.com/Picomupassage/LLM-Context-Token-Compressor"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-18T06:03:12.679Z",
-  "updatedAt": "2026-12-18T06:03:12.679Z"
+  "updatedAt": "2026-12-18T06:03:12.679Z",
+  "lastVerified": "2026-12-18T08:06:09.129Z",
+  "qualityScore": 66
 }

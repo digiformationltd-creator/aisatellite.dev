@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://littlelink.io/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-18T06:03:11.738Z",
-  "updatedAt": "2026-12-18T06:03:11.738Z"
+  "updatedAt": "2026-12-18T06:03:11.738Z",
+  "lastVerified": "2026-12-18T08:06:06.463Z",
+  "qualityScore": 52
 }

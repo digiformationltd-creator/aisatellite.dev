@@ -2,7 +2,7 @@
   "id": "modal-a464761d5c69",
   "canonicalUrl": "https://modal.com/",
   "name": "Modal",
-  "description": "AI-driven IaaS with generous compute, storage; offers $30 (might be limited to $5 on certain accounts) of free monthly credits",
+  "description": "AI-driven IaaS; offers $30 of free monthly credits; first TB-month of persistent storage never costs credits",
   "category": "free-tools",
   "tags": [
     "free-tools",
@@ -15,8 +15,8 @@
     "https://modal.com"
   ],
   "status": "verified",
-  "discoveredAt": "2026-12-16T11:59:21.676Z",
-  "updatedAt": "2026-12-16T11:59:21.676Z",
-  "lastVerified": "2026-12-16T13:35:24.751Z",
+  "discoveredAt": "2026-12-18T06:03:11.630Z",
+  "updatedAt": "2026-12-18T06:03:11.630Z",
+  "lastVerified": "2026-12-18T08:08:32.928Z",
   "qualityScore": 52
 }

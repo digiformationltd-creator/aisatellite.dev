@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://gitlab.com/noosfero/noosfero"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-18T06:03:11.736Z",
-  "updatedAt": "2026-12-18T06:03:11.736Z"
+  "updatedAt": "2026-12-18T06:03:11.736Z",
+  "lastVerified": "2026-12-18T08:09:29.376Z",
+  "qualityScore": 52
 }

@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.mailjet.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-18T06:03:11.628Z",
-  "updatedAt": "2026-12-18T06:03:11.628Z"
+  "updatedAt": "2026-12-18T06:03:11.628Z",
+  "lastVerified": "2026-12-18T08:07:15.918Z",
+  "qualityScore": 52
 }

@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://developers.cloudflare.com/1.1.1.1/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-18T06:03:11.630Z",
-  "updatedAt": "2026-12-18T06:03:11.630Z"
+  "updatedAt": "2026-12-18T06:03:11.630Z",
+  "lastVerified": "2026-12-18T07:52:01.964Z",
+  "qualityScore": 52
 }

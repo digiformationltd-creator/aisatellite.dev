@@ -27,7 +27,7 @@
   "documentationUrl": "https://www.asimsaleem.dev",
   "licenseSpdx": "CC-BY-4.0",
   "licenseEvidenceUrl": "https://github.com/asimcreative/ai-coding-prompts/blob/main/LICENSE",
-  "freeClassification": "open_source",
+  "freeClassification": "unknown",
   "freeTierLimitations": [],
   "githubStars": 0,
   "githubForks": 0,
@@ -35,7 +35,9 @@
   "evidenceUrls": [
     "https://github.com/asimcreative/ai-coding-prompts"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-17T06:46:47.995Z",
-  "updatedAt": "2026-12-17T06:46:47.995Z"
+  "updatedAt": "2026-12-17T06:46:47.995Z",
+  "lastVerified": "2026-12-18T07:52:43.253Z",
+  "qualityScore": 75
 }

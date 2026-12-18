@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://flowctl.net"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-18T06:03:11.735Z",
-  "updatedAt": "2026-12-18T06:03:11.735Z"
+  "updatedAt": "2026-12-18T06:03:11.735Z",
+  "lastVerified": "2026-12-18T08:00:45.416Z",
+  "qualityScore": 52
 }

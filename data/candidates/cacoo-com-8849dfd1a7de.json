@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://cacoo.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-18T06:03:11.630Z",
-  "updatedAt": "2026-12-18T06:03:11.630Z"
+  "updatedAt": "2026-12-18T06:03:11.630Z",
+  "lastVerified": "2026-12-18T07:55:30.770Z",
+  "qualityScore": 52
 }

@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://hedgedoc.org/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-18T06:03:11.738Z",
-  "updatedAt": "2026-12-18T06:03:11.738Z"
+  "updatedAt": "2026-12-18T06:03:11.738Z",
+  "lastVerified": "2026-12-18T08:03:04.585Z",
+  "qualityScore": 52
 }

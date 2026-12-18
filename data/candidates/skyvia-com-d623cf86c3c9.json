@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://skyvia.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-18T06:03:11.630Z",
-  "updatedAt": "2026-12-18T06:03:11.630Z"
+  "updatedAt": "2026-12-18T06:03:11.630Z",
+  "lastVerified": "2026-12-18T08:15:51.703Z",
+  "qualityScore": 52
 }

@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://openwebhook.co"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-18T06:03:11.623Z",
-  "updatedAt": "2026-12-18T06:03:11.623Z"
+  "updatedAt": "2026-12-18T06:03:11.623Z",
+  "lastVerified": "2026-12-18T08:10:41.580Z",
+  "qualityScore": 52
 }

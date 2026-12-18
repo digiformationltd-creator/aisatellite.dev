@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://weatherxu.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-18T06:03:11.622Z",
-  "updatedAt": "2026-12-18T06:03:11.622Z"
+  "updatedAt": "2026-12-18T06:03:11.622Z",
+  "lastVerified": "2026-12-18T08:20:05.818Z",
+  "qualityScore": 52
 }

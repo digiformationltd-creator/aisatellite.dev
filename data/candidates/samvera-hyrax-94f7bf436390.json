@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://samvera.org/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-18T06:03:11.736Z",
-  "updatedAt": "2026-12-18T06:03:11.736Z"
+  "updatedAt": "2026-12-18T06:03:11.736Z",
+  "lastVerified": "2026-12-18T08:14:23.412Z",
+  "qualityScore": 52
 }

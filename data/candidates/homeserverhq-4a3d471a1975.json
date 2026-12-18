@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.homeserverhq.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-18T06:03:11.739Z",
-  "updatedAt": "2026-12-18T06:03:11.739Z"
+  "updatedAt": "2026-12-18T06:03:11.739Z",
+  "lastVerified": "2026-12-18T08:03:25.057Z",
+  "qualityScore": 52
 }

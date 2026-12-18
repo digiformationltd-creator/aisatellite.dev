@@ -20,7 +20,9 @@
   "evidenceUrls": [
     "https://github.com/ainzooai/AINZOO"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-17T06:46:46.993Z",
-  "updatedAt": "2026-12-17T06:46:46.993Z"
+  "updatedAt": "2026-12-17T06:46:46.993Z",
+  "lastVerified": "2026-12-18T07:52:50.660Z",
+  "qualityScore": 75
 }

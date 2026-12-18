@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://github.com/teikei/teikei"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-18T06:03:11.736Z",
-  "updatedAt": "2026-12-18T06:03:11.736Z"
+  "updatedAt": "2026-12-18T06:03:11.736Z",
+  "lastVerified": "2026-12-18T08:17:50.885Z",
+  "qualityScore": 55
 }

@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://gofile.io/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-18T06:03:11.631Z",
-  "updatedAt": "2026-12-18T06:03:11.631Z"
+  "updatedAt": "2026-12-18T06:03:11.631Z",
+  "lastVerified": "2026-12-18T08:02:36.778Z",
+  "qualityScore": 52
 }

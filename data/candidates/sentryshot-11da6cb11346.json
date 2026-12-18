@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://codeberg.org/SentryShot/sentryshot"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-18T06:03:11.739Z",
-  "updatedAt": "2026-12-18T06:03:11.739Z"
+  "updatedAt": "2026-12-18T06:03:11.739Z",
+  "lastVerified": "2026-12-18T08:14:55.396Z",
+  "qualityScore": 52
 }

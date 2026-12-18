@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://cloud.google.com/kubernetes-engine"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-18T06:03:11.621Z",
-  "updatedAt": "2026-12-18T06:03:11.621Z"
+  "updatedAt": "2026-12-18T06:03:11.621Z",
+  "lastVerified": "2026-12-18T08:02:42.528Z",
+  "qualityScore": 52
 }

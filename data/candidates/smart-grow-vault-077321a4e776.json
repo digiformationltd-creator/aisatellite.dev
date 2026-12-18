@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://vault.smart-grow.app/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-18T06:03:11.624Z",
-  "updatedAt": "2026-12-18T06:03:11.624Z"
+  "updatedAt": "2026-12-18T06:03:11.624Z",
+  "lastVerified": "2026-12-18T08:15:55.145Z",
+  "qualityScore": 52
 }

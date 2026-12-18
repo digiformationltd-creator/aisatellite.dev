@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://revecto.dev"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-18T06:03:11.622Z",
-  "updatedAt": "2026-12-18T06:03:11.622Z"
+  "updatedAt": "2026-12-18T06:03:11.622Z",
+  "lastVerified": "2026-12-18T08:13:42.732Z",
+  "qualityScore": 52
 }

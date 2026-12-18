@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://imgbb.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-18T06:03:11.631Z",
-  "updatedAt": "2026-12-18T06:03:11.631Z"
+  "updatedAt": "2026-12-18T06:03:11.631Z",
+  "lastVerified": "2026-12-18T08:04:03.447Z",
+  "qualityScore": 52
 }

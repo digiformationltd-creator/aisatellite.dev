@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://isitdisposable.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-18T06:03:11.628Z",
-  "updatedAt": "2026-12-18T06:03:11.628Z"
+  "updatedAt": "2026-12-18T06:03:11.628Z",
+  "lastVerified": "2026-12-18T08:04:42.762Z",
+  "qualityScore": 52
 }

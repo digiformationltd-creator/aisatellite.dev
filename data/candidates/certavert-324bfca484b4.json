@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://certavert.com/monitoring"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-18T06:03:11.624Z",
-  "updatedAt": "2026-12-18T06:03:11.624Z"
+  "updatedAt": "2026-12-18T06:03:11.624Z",
+  "lastVerified": "2026-12-18T07:55:44.806Z",
+  "qualityScore": 52
 }

@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://inspect.software/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-18T06:03:11.624Z",
-  "updatedAt": "2026-12-18T06:03:11.624Z"
+  "updatedAt": "2026-12-18T06:03:11.624Z",
+  "lastVerified": "2026-12-18T08:04:13.188Z",
+  "qualityScore": 52
 }

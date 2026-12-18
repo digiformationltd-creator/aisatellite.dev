@@ -39,7 +39,9 @@
   "evidenceUrls": [
     "https://github.com/ahtx/kindi"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-17T06:46:47.454Z",
-  "updatedAt": "2026-12-17T06:46:47.454Z"
+  "updatedAt": "2026-12-17T06:46:47.454Z",
+  "lastVerified": "2026-12-18T08:05:19.435Z",
+  "qualityScore": 92
 }

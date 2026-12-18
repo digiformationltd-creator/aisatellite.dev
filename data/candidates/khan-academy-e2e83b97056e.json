@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.khanacademy.org/computing/computer-programming"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-18T06:03:11.627Z",
-  "updatedAt": "2026-12-18T06:03:11.627Z"
+  "updatedAt": "2026-12-18T06:03:11.627Z",
+  "lastVerified": "2026-12-18T08:05:15.258Z",
+  "qualityScore": 52
 }

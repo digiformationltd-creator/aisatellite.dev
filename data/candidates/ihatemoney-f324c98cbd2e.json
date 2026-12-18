@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://ihatemoney.org/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-18T06:03:11.738Z",
-  "updatedAt": "2026-12-18T06:03:11.738Z"
+  "updatedAt": "2026-12-18T06:03:11.738Z",
+  "lastVerified": "2026-12-18T08:04:00.539Z",
+  "qualityScore": 52
 }

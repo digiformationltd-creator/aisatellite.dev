@@ -27,7 +27,9 @@
   "evidenceUrls": [
     "https://github.com/mahi80/smartIDE"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-18T06:03:13.128Z",
-  "updatedAt": "2026-12-18T06:03:13.128Z"
+  "updatedAt": "2026-12-18T06:03:13.128Z",
+  "lastVerified": "2026-12-18T08:15:56.645Z",
+  "qualityScore": 75
 }

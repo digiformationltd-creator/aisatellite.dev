@@ -1,0 +1,33 @@
+{
+  "id": "ai-instruction-doctor-738d702a9dc2",
+  "canonicalUrl": "https://github.com/MrZ2026/ai-instruction-doctor",
+  "name": "ai-instruction-doctor",
+  "description": "Don't let old rules hold back your new model. Reduce token waste by finding outdated instructions in AGENTS.md, skills, and memory that make your AI coding assistant reread files, repeat work, or stop too soon.",
+  "category": "ai-coding",
+  "tags": [
+    "agent-skills",
+    "agents-md",
+    "ai-agent",
+    "ai-coding",
+    "claude-code",
+    "codex",
+    "context-engineering",
+    "prompt-engineering"
+  ],
+  "repositoryUrl": "https://github.com/MrZ2026/ai-instruction-doctor",
+  "licenseSpdx": "MIT",
+  "licenseEvidenceUrl": "https://github.com/MrZ2026/ai-instruction-doctor/blob/main/LICENSE",
+  "freeClassification": "open_source",
+  "freeTierLimitations": [],
+  "githubStars": 1,
+  "githubForks": 0,
+  "lastRepositoryUpdate": "2026-12-18T03:14:09Z",
+  "evidenceUrls": [
+    "https://github.com/MrZ2026/ai-instruction-doctor"
+  ],
+  "status": "verified",
+  "discoveredAt": "2026-12-18T06:03:13.128Z",
+  "updatedAt": "2026-12-18T06:03:13.128Z",
+  "lastVerified": "2026-12-18T07:52:44.788Z",
+  "qualityScore": 78
+}

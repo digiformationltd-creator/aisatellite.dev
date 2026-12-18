@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://zonomi.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-18T06:03:11.630Z",
-  "updatedAt": "2026-12-18T06:03:11.630Z"
+  "updatedAt": "2026-12-18T06:03:11.630Z",
+  "lastVerified": "2026-12-18T08:21:14.430Z",
+  "qualityScore": 52
 }

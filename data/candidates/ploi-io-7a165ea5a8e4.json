@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://ploi.io/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-18T06:03:11.626Z",
-  "updatedAt": "2026-12-18T06:03:11.626Z"
+  "updatedAt": "2026-12-18T06:03:11.626Z",
+  "lastVerified": "2026-12-18T08:11:54.904Z",
+  "qualityScore": 52
 }

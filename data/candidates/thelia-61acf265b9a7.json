@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://thelia.net/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-18T06:03:11.736Z",
-  "updatedAt": "2026-12-18T06:03:11.736Z"
+  "updatedAt": "2026-12-18T06:03:11.736Z",
+  "lastVerified": "2026-12-18T08:18:12.324Z",
+  "qualityScore": 52
 }
