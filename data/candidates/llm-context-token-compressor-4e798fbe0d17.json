@@ -1,0 +1,41 @@
+{
+  "id": "llm-context-token-compressor-4e798fbe0d17",
+  "canonicalUrl": "https://github.com/Picomupassage/LLM-Context-Token-Compressor",
+  "name": "LLM-Context-Token-Compressor",
+  "description": "Local SQLite compression plugin reducing AI coding agent token usage",
+  "category": "local-llm",
+  "tags": [
+    "chatgpt-llm-long-context-context-drift",
+    "llm",
+    "llm-agents",
+    "llm-context",
+    "llm-context-builder",
+    "llm-context-compression",
+    "llm-context-creation",
+    "llm-context-generator",
+    "llm-context-management",
+    "llm-context-optimization",
+    "llm-context-window",
+    "llm-evaluation",
+    "llm-inference",
+    "llm-security",
+    "llm-serving",
+    "llm-tools",
+    "llm-training",
+    "llmops",
+    "long-context-llm",
+    "long-context-llms"
+  ],
+  "repositoryUrl": "https://github.com/Picomupassage/LLM-Context-Token-Compressor",
+  "freeClassification": "unknown",
+  "freeTierLimitations": [],
+  "githubStars": 96,
+  "githubForks": 7,
+  "lastRepositoryUpdate": "2026-12-18T05:57:20Z",
+  "evidenceUrls": [
+    "https://github.com/Picomupassage/LLM-Context-Token-Compressor"
+  ],
+  "status": "discovered",
+  "discoveredAt": "2026-12-18T06:03:12.679Z",
+  "updatedAt": "2026-12-18T06:03:12.679Z"
+}

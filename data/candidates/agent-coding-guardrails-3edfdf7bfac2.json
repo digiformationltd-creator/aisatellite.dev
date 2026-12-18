@@ -1,0 +1,30 @@
+{
+  "id": "agent-coding-guardrails-3edfdf7bfac2",
+  "canonicalUrl": "https://github.com/AuroCaffe/agent-coding-guardrails",
+  "name": "agent-coding-guardrails",
+  "description": "Share project rules across AI coding assistants. Load rules by repository, restore them after context compaction and check Git diffs before the agent finishes. Built-in adapters for Codex, Claude Code and Antigravity.",
+  "category": "ai-coding",
+  "tags": [
+    "ai-coding",
+    "antigravity",
+    "claude-code",
+    "codex",
+    "developer-tools",
+    "guardrails",
+    "hooks"
+  ],
+  "repositoryUrl": "https://github.com/AuroCaffe/agent-coding-guardrails",
+  "licenseSpdx": "MIT",
+  "licenseEvidenceUrl": "https://github.com/AuroCaffe/agent-coding-guardrails/blob/main/LICENSE",
+  "freeClassification": "open_source",
+  "freeTierLimitations": [],
+  "githubStars": 6,
+  "githubForks": 1,
+  "lastRepositoryUpdate": "2026-12-18T04:44:17Z",
+  "evidenceUrls": [
+    "https://github.com/AuroCaffe/agent-coding-guardrails"
+  ],
+  "status": "discovered",
+  "discoveredAt": "2026-12-18T06:03:13.128Z",
+  "updatedAt": "2026-12-18T06:03:13.128Z"
+}

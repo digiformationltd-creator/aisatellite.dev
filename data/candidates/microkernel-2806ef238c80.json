@@ -35,13 +35,11 @@
   "freeTierLimitations": [],
   "githubStars": 221,
   "githubForks": 17,
-  "lastRepositoryUpdate": "2026-12-16T11:28:49Z",
+  "lastRepositoryUpdate": "2026-12-18T05:55:17Z",
   "evidenceUrls": [
     "https://github.com/NON-OS/microkernel"
   ],
-  "status": "verified",
-  "discoveredAt": "2026-12-16T11:59:23.075Z",
-  "updatedAt": "2026-12-16T11:59:23.075Z",
-  "lastVerified": "2026-12-16T13:34:32.139Z",
-  "qualityScore": 92
+  "status": "discovered",
+  "discoveredAt": "2026-12-18T06:03:12.679Z",
+  "updatedAt": "2026-12-18T06:03:12.679Z"
 }

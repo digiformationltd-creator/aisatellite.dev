@@ -1,0 +1,32 @@
+{
+  "id": "ult-df845f09702d",
+  "canonicalUrl": "https://github.com/Vaskrokodile/Ult",
+  "name": "Ult",
+  "description": "Bare-metal CUDA megakernel & Pure Rust local LLM engine (710 tok/s LFM3, 90.5 tok/s Qwen4-35B @ 128K, 278.6 tok/s Nanbeige @ 128K on RTX 3060) + local dashboard, Auto-vLLM, /orchestrator & OpenAI /v1 API.",
+  "category": "local-llm",
+  "tags": [
+    "cuda",
+    "cudagraph",
+    "llm-inference",
+    "local-llm",
+    "moe",
+    "multi-agent",
+    "openai-compatible",
+    "quantization",
+    "rust",
+    "speculative-decoding",
+    "vllm"
+  ],
+  "repositoryUrl": "https://github.com/Vaskrokodile/Ult",
+  "freeClassification": "unknown",
+  "freeTierLimitations": [],
+  "githubStars": 8,
+  "githubForks": 0,
+  "lastRepositoryUpdate": "2026-12-18T04:44:38Z",
+  "evidenceUrls": [
+    "https://github.com/Vaskrokodile/Ult"
+  ],
+  "status": "discovered",
+  "discoveredAt": "2026-12-18T06:03:12.679Z",
+  "updatedAt": "2026-12-18T06:03:12.679Z"
+}
