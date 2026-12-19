@@ -1,0 +1,20 @@
+{
+  "id": "hollowbeat-fc7e092cb726",
+  "canonicalUrl": "https://hollowbeat.com/",
+  "name": "Hollowbeat",
+  "description": "Monitor cron jobs, automations, and scheduled tasks for missed, late, and failed runs. Free tier: 3 watches and email alerts, no credit card required.",
+  "category": "free-tools",
+  "tags": [
+    "free-tools",
+    "free-for-dev"
+  ],
+  "officialUrl": "https://hollowbeat.com",
+  "freeClassification": "unknown",
+  "freeTierLimitations": [],
+  "evidenceUrls": [
+    "https://hollowbeat.com"
+  ],
+  "status": "discovered",
+  "discoveredAt": "2026-12-19T05:50:56.554Z",
+  "updatedAt": "2026-12-19T05:50:56.554Z"
+}

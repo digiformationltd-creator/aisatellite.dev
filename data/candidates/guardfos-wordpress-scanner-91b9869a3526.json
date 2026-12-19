@@ -1,0 +1,20 @@
+{
+  "id": "guardfos-wordpress-scanner-91b9869a3526",
+  "canonicalUrl": "https://guardfos.com/wordpress-scanner",
+  "name": "Guardfos WordPress Scanner",
+  "description": "Free online website security scanner for WordPress and WooCommerce sites. Runs 30+ passive checks (SSL/HSTS, security headers, outdated WordPress core and plugins, exposed sensitive files, user enumeration, XML-RPC, WAF, SPF/DMARC, suspicious third-party scripts and more), no signup required.",
+  "category": "free-tools",
+  "tags": [
+    "free-tools",
+    "free-for-dev"
+  ],
+  "officialUrl": "https://guardfos.com/wordpress-scanner/",
+  "freeClassification": "unknown",
+  "freeTierLimitations": [],
+  "evidenceUrls": [
+    "https://guardfos.com/wordpress-scanner/"
+  ],
+  "status": "discovered",
+  "discoveredAt": "2026-12-19T05:50:56.550Z",
+  "updatedAt": "2026-12-19T05:50:56.550Z"
+}

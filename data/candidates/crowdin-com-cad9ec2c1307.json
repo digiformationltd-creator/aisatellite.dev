@@ -14,9 +14,7 @@
   "evidenceUrls": [
     "https://crowdin.com/"
   ],
-  "status": "verified",
-  "discoveredAt": "2026-12-18T06:03:11.626Z",
-  "updatedAt": "2026-12-18T06:03:11.626Z",
-  "lastVerified": "2026-12-18T07:57:30.248Z",
-  "qualityScore": 52
+  "status": "discovered",
+  "discoveredAt": "2026-12-19T05:50:56.553Z",
+  "updatedAt": "2026-12-19T05:50:56.553Z"
 }

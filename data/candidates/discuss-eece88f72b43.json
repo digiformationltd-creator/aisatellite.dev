@@ -1,0 +1,20 @@
+{
+  "id": "discuss-eece88f72b43",
+  "canonicalUrl": "https://karthikeyankc.github.io/discuss",
+  "name": "Discuss",
+  "description": "Ultra-lightweight, fast, and flexible SQLite commenting system with a customizable widget, headless mode, full moderation dashboard, spam controls, multi-site support, import/export, and plugins (alternative to Disqus, giscus, Isso, Remark42). ([Demo](https://karthikeyankc.github.io/discuss/#live), [Source Code](https://github.com/karthikeyankc/discuss)) `AGPL-3.0/MIT` `Nodejs`",
+  "category": "free-tools",
+  "tags": [
+    "free-tools",
+    "awesome-selfhosted"
+  ],
+  "officialUrl": "https://karthikeyankc.github.io/discuss/",
+  "freeClassification": "unknown",
+  "freeTierLimitations": [],
+  "evidenceUrls": [
+    "https://karthikeyankc.github.io/discuss/"
+  ],
+  "status": "discovered",
+  "discoveredAt": "2026-12-19T05:50:56.628Z",
+  "updatedAt": "2026-12-19T05:50:56.628Z"
+}

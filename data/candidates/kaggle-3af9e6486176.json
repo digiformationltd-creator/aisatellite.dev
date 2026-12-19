@@ -14,9 +14,7 @@
   "evidenceUrls": [
     "https://www.kaggle.com/"
   ],
-  "status": "verified",
-  "discoveredAt": "2026-12-18T06:03:11.621Z",
-  "updatedAt": "2026-12-18T06:03:11.621Z",
-  "lastVerified": "2026-12-18T08:05:05.080Z",
-  "qualityScore": 52
+  "status": "discovered",
+  "discoveredAt": "2026-12-19T05:50:56.544Z",
+  "updatedAt": "2026-12-19T05:50:56.544Z"
 }

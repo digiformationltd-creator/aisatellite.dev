@@ -14,8 +14,7 @@
   "evidenceUrls": [
     "https://apiary.io/"
   ],
-  "status": "rejected",
-  "discoveredAt": "2026-12-18T06:03:11.632Z",
-  "updatedAt": "2026-12-18T06:03:11.632Z",
-  "rejectionReason": "Canonical link unreachable; No license information provided. Public availability does not imply open source.; Ineligible classification: unknown"
+  "status": "discovered",
+  "discoveredAt": "2026-12-19T05:50:56.563Z",
+  "updatedAt": "2026-12-19T05:50:56.563Z"
 }

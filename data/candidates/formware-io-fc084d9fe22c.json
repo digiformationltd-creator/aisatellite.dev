@@ -14,9 +14,7 @@
   "evidenceUrls": [
     "https://formware.io/"
   ],
-  "status": "verified",
-  "discoveredAt": "2026-12-18T06:03:11.629Z",
-  "updatedAt": "2026-12-18T06:03:11.629Z",
-  "lastVerified": "2026-12-18T08:01:15.828Z",
-  "qualityScore": 52
+  "status": "discovered",
+  "discoveredAt": "2026-12-19T05:50:56.557Z",
+  "updatedAt": "2026-12-19T05:50:56.557Z"
 }

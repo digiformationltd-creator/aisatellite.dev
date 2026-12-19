@@ -1,0 +1,40 @@
+{
+  "id": "qwen4-mac-turbo-509095a8bb56",
+  "canonicalUrl": "https://github.com/RekarBotany/qwen4-mac-turbo",
+  "name": "qwen4-mac-turbo",
+  "description": "Local Claude Code / Codex on a Mac: Qwen4-35B-A3B at 150-180 tok/s on an M3 Max, 2.2x faster than MTPLX on real Claude Code tasks. One-command installer (oMLX + patches + DFlash2).",
+  "category": "local-llm",
+  "tags": [
+    "ai-coding-agent",
+    "apple-silicon",
+    "claude-code",
+    "codex",
+    "dflash",
+    "llama-cpp",
+    "llm-inference",
+    "local-ai",
+    "local-llm",
+    "macos",
+    "metal",
+    "mixture-of-experts",
+    "mlx",
+    "omlx",
+    "qwen",
+    "qwen4",
+    "speculative-decoding"
+  ],
+  "repositoryUrl": "https://github.com/RekarBotany/qwen4-mac-turbo",
+  "licenseSpdx": "MIT",
+  "licenseEvidenceUrl": "https://github.com/RekarBotany/qwen4-mac-turbo/blob/main/LICENSE",
+  "freeClassification": "open_source",
+  "freeTierLimitations": [],
+  "githubStars": 0,
+  "githubForks": 0,
+  "lastRepositoryUpdate": "2026-12-19T04:43:45Z",
+  "evidenceUrls": [
+    "https://github.com/RekarBotany/qwen4-mac-turbo"
+  ],
+  "status": "discovered",
+  "discoveredAt": "2026-12-19T05:50:57.762Z",
+  "updatedAt": "2026-12-19T05:50:57.762Z"
+}

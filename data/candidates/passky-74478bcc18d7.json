@@ -1,0 +1,20 @@
+{
+  "id": "passky-74478bcc18d7",
+  "canonicalUrl": "https://passky.org/",
+  "name": "Passky",
+  "description": "Password manager with encrypted vaults, passkeys, autofill, sharing, and apps for desktop, Android and browsers. ([Source Code](https://github.com/Rabbit-Company/Passky-Server), [Clients](https://passky.org/download)) `EUPL-1.2` `Docker/Bun`",
+  "category": "free-tools",
+  "tags": [
+    "free-tools",
+    "awesome-selfhosted"
+  ],
+  "officialUrl": "https://passky.org",
+  "freeClassification": "unknown",
+  "freeTierLimitations": [],
+  "evidenceUrls": [
+    "https://passky.org"
+  ],
+  "status": "discovered",
+  "discoveredAt": "2026-12-19T05:50:56.632Z",
+  "updatedAt": "2026-12-19T05:50:56.632Z"
+}
