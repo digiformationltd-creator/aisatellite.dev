@@ -15,8 +15,10 @@
   "evidenceUrls": [
     "https://kan.bn/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-19T05:50:56.633Z",
   "updatedAt": "2026-12-19T05:50:58.249Z",
-  "githubStars": 0
+  "githubStars": 0,
+  "lastVerified": "2026-12-19T07:44:57.449Z",
+  "qualityScore": 52
 }

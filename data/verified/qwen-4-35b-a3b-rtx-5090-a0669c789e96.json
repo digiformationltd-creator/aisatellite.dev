@@ -1,0 +1,40 @@
+{
+  "id": "qwen-4-35b-a3b-rtx-5090-a0669c789e96",
+  "canonicalUrl": "https://github.com/celesrenata/qwen-4-35b-a3b-rtx-5090",
+  "name": "qwen-4-35b-a3b-rtx-5090",
+  "description": "FOXFIRE: Qwen4-35B-A3B local inference on one RTX 5090 (Basalt, NVFP4 experts and KV, FP8 indexer, DFlash2 speculation, 16 x 262K context, vision), with NixOS deployment, GPU job queue and benchmark tooling",
+  "category": "local-llm",
+  "tags": [
+    "benchmark",
+    "blackwell",
+    "cuda",
+    "fp8",
+    "llm-inference",
+    "local-llm",
+    "long-context",
+    "mixture-of-experts",
+    "nix-flake",
+    "nixos",
+    "nvfp4",
+    "qwen",
+    "qwen4",
+    "rtx-5090",
+    "speculative-decoding"
+  ],
+  "repositoryUrl": "https://github.com/celesrenata/qwen-4-35b-a3b-rtx-5090",
+  "licenseSpdx": "MIT",
+  "licenseEvidenceUrl": "https://github.com/celesrenata/qwen-4-35b-a3b-rtx-5090/blob/main/LICENSE",
+  "freeClassification": "open_source",
+  "freeTierLimitations": [],
+  "githubStars": 0,
+  "githubForks": 0,
+  "lastRepositoryUpdate": "2026-12-19T04:28:08Z",
+  "evidenceUrls": [
+    "https://github.com/celesrenata/qwen-4-35b-a3b-rtx-5090"
+  ],
+  "status": "verified",
+  "discoveredAt": "2026-12-19T05:50:57.762Z",
+  "updatedAt": "2026-12-19T05:50:57.762Z",
+  "lastVerified": "2026-12-19T07:51:37.189Z",
+  "qualityScore": 78
+}

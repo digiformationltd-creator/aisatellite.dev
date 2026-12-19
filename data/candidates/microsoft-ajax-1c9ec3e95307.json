@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://learn.microsoft.com/en-us/aspnet/ajax/cdn/overview"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-19T05:50:56.557Z",
-  "updatedAt": "2026-12-19T05:50:56.557Z"
+  "updatedAt": "2026-12-19T05:50:56.557Z",
+  "lastVerified": "2026-12-19T07:47:27.825Z",
+  "qualityScore": 52
 }

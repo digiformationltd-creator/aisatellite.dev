@@ -36,7 +36,9 @@
   "evidenceUrls": [
     "https://github.com/hariharan-uiux/aix-vault"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-19T05:50:57.261Z",
-  "updatedAt": "2026-12-19T05:50:57.261Z"
+  "updatedAt": "2026-12-19T05:50:57.261Z",
+  "lastVerified": "2026-12-19T07:34:09.774Z",
+  "qualityScore": 75
 }

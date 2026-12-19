@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.grampsweb.org/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-19T05:50:56.630Z",
-  "updatedAt": "2026-12-19T05:50:56.630Z"
+  "updatedAt": "2026-12-19T05:50:56.630Z",
+  "lastVerified": "2026-12-19T07:42:52.863Z",
+  "qualityScore": 52
 }

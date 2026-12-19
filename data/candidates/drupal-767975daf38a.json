@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.drupal.org/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-19T05:50:56.628Z",
-  "updatedAt": "2026-12-19T05:50:56.628Z"
+  "updatedAt": "2026-12-19T05:50:56.628Z",
+  "lastVerified": "2026-12-19T07:39:50.262Z",
+  "qualityScore": 52
 }

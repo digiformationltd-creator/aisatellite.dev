@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.jamf.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-19T05:50:56.551Z",
-  "updatedAt": "2026-12-19T05:50:56.551Z"
+  "updatedAt": "2026-12-19T05:50:56.551Z",
+  "lastVerified": "2026-12-19T07:44:41.020Z",
+  "qualityScore": 52
 }

@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://github.com/gbbirkisson/spis"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-19T05:50:56.632Z",
-  "updatedAt": "2026-12-19T05:50:56.632Z"
+  "updatedAt": "2026-12-19T05:50:56.632Z",
+  "lastVerified": "2026-12-19T07:54:45.731Z",
+  "qualityScore": 55
 }

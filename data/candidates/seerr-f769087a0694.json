@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://github.com/seerr-team/seerr"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-19T05:50:56.631Z",
-  "updatedAt": "2026-12-19T05:50:56.631Z"
+  "updatedAt": "2026-12-19T05:50:56.631Z",
+  "lastVerified": "2026-12-19T07:53:22.341Z",
+  "qualityScore": 55
 }

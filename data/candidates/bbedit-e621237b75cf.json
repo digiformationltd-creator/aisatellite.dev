@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.barebones.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-19T05:50:56.563Z",
-  "updatedAt": "2026-12-19T05:50:56.563Z"
+  "updatedAt": "2026-12-19T05:50:56.563Z",
+  "lastVerified": "2026-12-19T07:35:56.081Z",
+  "qualityScore": 52
 }

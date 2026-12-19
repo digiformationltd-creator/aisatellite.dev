@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://allratestoday.com"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-19T05:50:56.565Z",
-  "updatedAt": "2026-12-19T05:50:56.565Z"
+  "updatedAt": "2026-12-19T05:50:56.565Z",
+  "lastVerified": "2026-12-19T07:34:18.093Z",
+  "qualityScore": 52
 }

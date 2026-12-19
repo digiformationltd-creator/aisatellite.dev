@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://simplebackups.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-19T05:50:56.566Z",
-  "updatedAt": "2026-12-19T05:50:56.566Z"
+  "updatedAt": "2026-12-19T05:50:56.566Z",
+  "lastVerified": "2026-12-19T07:53:56.500Z",
+  "qualityScore": 52
 }

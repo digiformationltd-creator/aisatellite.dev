@@ -1,0 +1,43 @@
+{
+  "id": "fermi-infer-c14489cee747",
+  "canonicalUrl": "https://github.com/chongliujia/fermi-infer",
+  "name": "fermi-infer",
+  "description": "A Rust inference engine for local LLM serving on CPU, Metal, and CUDA. Export prediction models to C99 for microcontrollers.",
+  "category": "local-llm",
+  "tags": [
+    "apple-silicon",
+    "continuous-batching",
+    "cuda",
+    "edge-ai",
+    "embedded-ai",
+    "inference-engine",
+    "kv-cache",
+    "llm",
+    "llm-inference",
+    "llm-serving",
+    "local-llm",
+    "metal",
+    "microcontrollers",
+    "quantization",
+    "rust",
+    "tinyml"
+  ],
+  "repositoryUrl": "https://github.com/chongliujia/fermi-infer",
+  "officialUrl": "https://github.com/chongliujia/fermi-infer/blob/main/docs/guide.md",
+  "documentationUrl": "https://github.com/chongliujia/fermi-infer/blob/main/docs/guide.md",
+  "licenseSpdx": "Apache-2.0",
+  "licenseEvidenceUrl": "https://github.com/chongliujia/fermi-infer/blob/main/LICENSE",
+  "freeClassification": "open_source",
+  "freeTierLimitations": [],
+  "githubStars": 0,
+  "githubForks": 0,
+  "lastRepositoryUpdate": "2026-12-19T04:58:39Z",
+  "evidenceUrls": [
+    "https://github.com/chongliujia/fermi-infer"
+  ],
+  "status": "verified",
+  "discoveredAt": "2026-12-19T05:50:57.762Z",
+  "updatedAt": "2026-12-19T05:50:57.762Z",
+  "lastVerified": "2026-12-19T07:40:51.915Z",
+  "qualityScore": 89
+}

@@ -1,0 +1,33 @@
+{
+  "id": "basalt-9808a458e52f",
+  "canonicalUrl": "https://github.com/jesdga95/basalt",
+  "name": "basalt",
+  "description": "Local inference engine optimized for NVIDIA Blackwell",
+  "category": "local-llm",
+  "tags": [
+    "blackwell",
+    "cuda",
+    "llm-inference",
+    "local-llm",
+    "moe",
+    "nvidia"
+  ],
+  "repositoryUrl": "https://github.com/jesdga95/basalt",
+  "officialUrl": "https://basaltllm.com",
+  "documentationUrl": "https://basaltllm.com",
+  "licenseSpdx": "MIT",
+  "licenseEvidenceUrl": "https://github.com/jesdga95/basalt/blob/main/LICENSE",
+  "freeClassification": "open_source",
+  "freeTierLimitations": [],
+  "githubStars": 8361,
+  "githubForks": 1357,
+  "lastRepositoryUpdate": "2026-12-19T05:49:58Z",
+  "evidenceUrls": [
+    "https://github.com/jesdga95/basalt"
+  ],
+  "status": "verified",
+  "discoveredAt": "2026-12-19T05:50:57.762Z",
+  "updatedAt": "2026-12-19T05:50:57.762Z",
+  "lastVerified": "2026-12-19T07:35:54.511Z",
+  "qualityScore": 94
+}

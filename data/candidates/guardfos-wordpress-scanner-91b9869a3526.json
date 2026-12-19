@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://guardfos.com/wordpress-scanner/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-19T05:50:56.550Z",
-  "updatedAt": "2026-12-19T05:50:56.550Z"
+  "updatedAt": "2026-12-19T05:50:56.550Z",
+  "lastVerified": "2026-12-19T07:43:02.861Z",
+  "qualityScore": 52
 }

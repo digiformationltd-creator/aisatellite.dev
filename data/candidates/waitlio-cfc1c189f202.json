@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://waitlio.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-19T05:50:56.557Z",
-  "updatedAt": "2026-12-19T05:50:56.557Z"
+  "updatedAt": "2026-12-19T05:50:56.557Z",
+  "lastVerified": "2026-12-19T07:57:53.040Z",
+  "qualityScore": 52
 }

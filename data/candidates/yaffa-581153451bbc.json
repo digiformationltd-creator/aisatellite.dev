@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.yaffa.cc"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-19T05:50:56.632Z",
-  "updatedAt": "2026-12-19T05:50:56.632Z"
+  "updatedAt": "2026-12-19T05:50:56.632Z",
+  "lastVerified": "2026-12-19T07:58:40.684Z",
+  "qualityScore": 52
 }

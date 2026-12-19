@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://logflare.app/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-19T05:50:56.553Z",
-  "updatedAt": "2026-12-19T05:50:56.553Z"
+  "updatedAt": "2026-12-19T05:50:56.553Z",
+  "lastVerified": "2026-12-19T07:46:26.474Z",
+  "qualityScore": 52
 }

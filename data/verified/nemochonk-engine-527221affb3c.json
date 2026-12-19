@@ -1,0 +1,35 @@
+{
+  "id": "nemochonk-engine-527221affb3c",
+  "canonicalUrl": "https://github.com/ouroborosofficial/nemochonk-engine",
+  "name": "nemochonk-engine",
+  "description": "High-performance local inference engine and asymmetric imatrix quantization toolkit for Mistral 5 Nano (NemoChonk-95B-A7B), built on Basalt",
+  "category": "local-llm",
+  "tags": [
+    "consumer-gpu",
+    "cuda",
+    "llm-inference",
+    "local-llm",
+    "mistral",
+    "mixture-of-experts",
+    "nemochonk",
+    "quantization",
+    "rtx-5080",
+    "speculative-decoding"
+  ],
+  "repositoryUrl": "https://github.com/ouroborosofficial/nemochonk-engine",
+  "licenseSpdx": "MIT",
+  "licenseEvidenceUrl": "https://github.com/ouroborosofficial/nemochonk-engine/blob/main/LICENSE",
+  "freeClassification": "open_source",
+  "freeTierLimitations": [],
+  "githubStars": 2,
+  "githubForks": 0,
+  "lastRepositoryUpdate": "2026-12-19T04:41:20Z",
+  "evidenceUrls": [
+    "https://github.com/ouroborosofficial/nemochonk-engine"
+  ],
+  "status": "verified",
+  "discoveredAt": "2026-12-19T05:50:57.762Z",
+  "updatedAt": "2026-12-19T05:50:57.762Z",
+  "lastVerified": "2026-12-19T07:48:18.861Z",
+  "qualityScore": 78
+}

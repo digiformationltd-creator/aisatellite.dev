@@ -24,7 +24,9 @@
   "evidenceUrls": [
     "https://github.com/AuroCaffe/agent-coding-guardrails"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-19T05:50:58.244Z",
-  "updatedAt": "2026-12-19T05:50:58.244Z"
+  "updatedAt": "2026-12-19T05:50:58.244Z",
+  "lastVerified": "2026-12-19T07:33:56.569Z",
+  "qualityScore": 78
 }

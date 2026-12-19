@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://plot.ly/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-19T05:50:56.560Z",
-  "updatedAt": "2026-12-19T05:50:56.560Z"
+  "updatedAt": "2026-12-19T05:50:56.560Z",
+  "lastVerified": "2026-12-19T07:50:44.693Z",
+  "qualityScore": 52
 }

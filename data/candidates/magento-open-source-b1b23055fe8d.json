@@ -14,7 +14,8 @@
   "evidenceUrls": [
     "https://business.adobe.com/products/magento/magento-commerce.html"
   ],
-  "status": "discovered",
+  "status": "rejected",
   "discoveredAt": "2026-12-19T05:50:56.629Z",
-  "updatedAt": "2026-12-19T05:50:56.629Z"
+  "updatedAt": "2026-12-19T05:50:56.629Z",
+  "rejectionReason": "Canonical link unreachable; No license information provided. Public availability does not imply open source.; Ineligible classification: unknown"
 }

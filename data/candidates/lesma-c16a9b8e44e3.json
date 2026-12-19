@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://lesma.eu"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-19T05:50:56.632Z",
-  "updatedAt": "2026-12-19T05:50:56.632Z"
+  "updatedAt": "2026-12-19T05:50:56.632Z",
+  "lastVerified": "2026-12-19T07:45:29.516Z",
+  "qualityScore": 52
 }

@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.sublimetext.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-19T05:50:56.564Z",
-  "updatedAt": "2026-12-19T05:50:56.564Z"
+  "updatedAt": "2026-12-19T05:50:56.564Z",
+  "lastVerified": "2026-12-19T07:55:25.026Z",
+  "qualityScore": 52
 }

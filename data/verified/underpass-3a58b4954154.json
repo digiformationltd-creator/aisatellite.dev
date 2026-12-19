@@ -1,0 +1,22 @@
+{
+  "id": "underpass-3a58b4954154",
+  "canonicalUrl": "https://getunderpass.com/",
+  "name": "Underpass",
+  "description": "Mesh VPN that connects all your computers and servers in one private network, with direct encrypted connections, remote control and AI agents that fix machines after you approve. Free plan for up to 6 users and 100 devices, with every feature included and commercial use allowed.",
+  "category": "free-tools",
+  "tags": [
+    "free-tools",
+    "free-for-dev"
+  ],
+  "officialUrl": "https://getunderpass.com/",
+  "freeClassification": "unknown",
+  "freeTierLimitations": [],
+  "evidenceUrls": [
+    "https://getunderpass.com/"
+  ],
+  "status": "verified",
+  "discoveredAt": "2026-12-19T05:50:56.559Z",
+  "updatedAt": "2026-12-19T05:50:56.559Z",
+  "lastVerified": "2026-12-19T07:57:12.127Z",
+  "qualityScore": 52
+}

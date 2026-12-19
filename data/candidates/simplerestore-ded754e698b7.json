@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://simplerestore.io"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-19T05:50:56.566Z",
-  "updatedAt": "2026-12-19T05:50:56.566Z"
+  "updatedAt": "2026-12-19T05:50:56.566Z",
+  "lastVerified": "2026-12-19T07:54:00.083Z",
+  "qualityScore": 52
 }

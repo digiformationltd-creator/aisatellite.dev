@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://colanode.com"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-19T05:50:56.630Z",
-  "updatedAt": "2026-12-19T05:50:56.630Z"
+  "updatedAt": "2026-12-19T05:50:56.630Z",
+  "lastVerified": "2026-12-19T07:37:43.841Z",
+  "qualityScore": 52
 }

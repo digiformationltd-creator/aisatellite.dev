@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.braintrustdata.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-19T05:50:56.557Z",
-  "updatedAt": "2026-12-19T05:50:56.557Z"
+  "updatedAt": "2026-12-19T05:50:56.557Z",
+  "lastVerified": "2026-12-19T07:36:21.602Z",
+  "qualityScore": 52
 }

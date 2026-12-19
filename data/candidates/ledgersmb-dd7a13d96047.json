@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://ledgersmb.org/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-19T05:50:56.633Z",
-  "updatedAt": "2026-12-19T05:50:56.633Z"
+  "updatedAt": "2026-12-19T05:50:56.633Z",
+  "lastVerified": "2026-12-19T07:45:25.645Z",
+  "qualityScore": 52
 }

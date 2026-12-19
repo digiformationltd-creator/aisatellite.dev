@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.pmwiki.org"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-19T05:50:56.634Z",
-  "updatedAt": "2026-12-19T05:50:56.634Z"
+  "updatedAt": "2026-12-19T05:50:56.634Z",
+  "lastVerified": "2026-12-19T07:50:47.049Z",
+  "qualityScore": 52
 }

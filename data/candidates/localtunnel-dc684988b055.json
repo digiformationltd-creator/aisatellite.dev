@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://theboroer.github.io/localtunnel-www/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-19T05:50:56.559Z",
-  "updatedAt": "2026-12-19T05:50:56.559Z"
+  "updatedAt": "2026-12-19T05:50:56.559Z",
+  "lastVerified": "2026-12-19T07:46:23.615Z",
+  "qualityScore": 52
 }

@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://developer.microsoft.com/microsoft-365/dev-program"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-19T05:50:56.566Z",
-  "updatedAt": "2026-12-19T05:50:56.566Z"
+  "updatedAt": "2026-12-19T05:50:56.566Z",
+  "lastVerified": "2026-12-19T07:47:27.642Z",
+  "qualityScore": 52
 }

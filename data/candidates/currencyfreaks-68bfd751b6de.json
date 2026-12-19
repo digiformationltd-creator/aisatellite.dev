@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://currencyfreaks.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-19T05:50:56.565Z",
-  "updatedAt": "2026-12-19T05:50:56.565Z"
+  "updatedAt": "2026-12-19T05:50:56.565Z",
+  "lastVerified": "2026-12-19T07:38:21.242Z",
+  "qualityScore": 52
 }

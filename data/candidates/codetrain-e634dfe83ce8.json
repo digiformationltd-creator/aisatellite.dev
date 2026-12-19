@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://codetrain.ai"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-19T05:50:56.555Z",
-  "updatedAt": "2026-12-19T05:50:56.555Z"
+  "updatedAt": "2026-12-19T05:50:56.555Z",
+  "lastVerified": "2026-12-19T07:37:29.309Z",
+  "qualityScore": 52
 }

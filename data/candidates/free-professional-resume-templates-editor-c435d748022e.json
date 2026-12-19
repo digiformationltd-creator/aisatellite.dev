@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.overleaf.com/latex/templates/tagged/cv"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-19T05:50:56.555Z",
-  "updatedAt": "2026-12-19T05:50:56.555Z"
+  "updatedAt": "2026-12-19T05:50:56.555Z",
+  "lastVerified": "2026-12-19T07:41:41.749Z",
+  "qualityScore": 52
 }

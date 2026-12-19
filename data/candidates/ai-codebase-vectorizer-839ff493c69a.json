@@ -31,7 +31,9 @@
   "evidenceUrls": [
     "https://github.com/1HUNZ/AI-Codebase-Vectorizer"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-19T05:50:58.244Z",
-  "updatedAt": "2026-12-19T05:50:58.244Z"
+  "updatedAt": "2026-12-19T05:50:58.244Z",
+  "lastVerified": "2026-12-19T07:34:00.844Z",
+  "qualityScore": 64
 }
