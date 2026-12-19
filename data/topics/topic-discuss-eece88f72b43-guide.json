@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-discuss-eece88f72b43-guide",
+  "title": "How to Deploy Discuss in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-discuss-production",
+  "category": "free-tools",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for Discuss.",
+  "targetKeywords": [
+    "Discuss",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://karthikeyankc.github.io/discuss/"
+  ],
+  "priorityScore": 62,
+  "contentGapRationale": "High developer demand for self-hosting Discuss with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2026-12-19T09:53:57.108Z"
+}

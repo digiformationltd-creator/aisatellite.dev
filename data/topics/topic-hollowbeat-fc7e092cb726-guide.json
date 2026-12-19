@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-hollowbeat-fc7e092cb726-guide",
+  "title": "How to Deploy Hollowbeat in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-hollowbeat-production",
+  "category": "free-tools",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for Hollowbeat.",
+  "targetKeywords": [
+    "Hollowbeat",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://hollowbeat.com"
+  ],
+  "priorityScore": 62,
+  "contentGapRationale": "High developer demand for self-hosting Hollowbeat with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2026-12-19T09:53:57.108Z"
+}

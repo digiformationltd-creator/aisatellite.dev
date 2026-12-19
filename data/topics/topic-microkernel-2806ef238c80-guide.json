@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-microkernel-2806ef238c80-guide",
+  "title": "How to Deploy microkernel in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-microkernel-production",
+  "category": "local-llm",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for microkernel.",
+  "targetKeywords": [
+    "microkernel",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://github.com/NON-OS/microkernel"
+  ],
+  "priorityScore": 95,
+  "contentGapRationale": "High developer demand for self-hosting microkernel with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2026-12-19T09:53:57.109Z"
+}
