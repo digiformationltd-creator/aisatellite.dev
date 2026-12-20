@@ -1,0 +1,20 @@
+{
+  "id": "upstash-box-ae39f95461e0",
+  "canonicalUrl": "https://upstash.com/box",
+  "name": "Upstash Box",
+  "description": "Cloud microVMs for agents; 5 CPU-hrs per month & 10 concurrent boxes, each with 2 vCPU, 4GB RAM, 10GB disk & 1h idle sleep",
+  "category": "free-tools",
+  "tags": [
+    "free-tools",
+    "free-for-dev"
+  ],
+  "officialUrl": "https://upstash.com/box",
+  "freeClassification": "unknown",
+  "freeTierLimitations": [],
+  "evidenceUrls": [
+    "https://upstash.com/box"
+  ],
+  "status": "discovered",
+  "discoveredAt": "2026-12-20T05:48:32.197Z",
+  "updatedAt": "2026-12-20T05:48:32.197Z"
+}

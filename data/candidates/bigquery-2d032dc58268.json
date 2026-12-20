@@ -14,9 +14,7 @@
   "evidenceUrls": [
     "https://cloud.google.com/bigquery"
   ],
-  "status": "verified",
-  "discoveredAt": "2026-12-19T05:50:56.544Z",
-  "updatedAt": "2026-12-19T05:50:56.544Z",
-  "lastVerified": "2026-12-19T07:36:05.057Z",
-  "qualityScore": 52
+  "status": "discovered",
+  "discoveredAt": "2026-12-20T05:48:32.188Z",
+  "updatedAt": "2026-12-20T05:48:32.188Z"
 }

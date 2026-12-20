@@ -1,0 +1,43 @@
+{
+  "id": "mac-agent-turbo-0656288bdd56",
+  "canonicalUrl": "https://github.com/RekarBotany/mac-agent-turbo",
+  "name": "mac-agent-turbo",
+  "description": "Local Claude Code / Codex on a Mac: Qwen4-35B-A3B at 150-180 tok/s, plus Meta's Muse Glimmer 1.5 from its official 4-bit weights (and an uncensored build) solving 34/34 agent coding exercises through Claude Code. One-command installer, every patch included.",
+  "category": "local-llm",
+  "tags": [
+    "abliterated",
+    "ai-coding-agent",
+    "apple-silicon",
+    "claude-code",
+    "codex",
+    "dflash",
+    "llama-cpp",
+    "llm-inference",
+    "local-ai",
+    "local-llm",
+    "macos",
+    "metal",
+    "mixture-of-experts",
+    "mlx",
+    "muse-glimmer",
+    "omlx",
+    "qwen",
+    "qwen4",
+    "speculative-decoding",
+    "uncensored"
+  ],
+  "repositoryUrl": "https://github.com/RekarBotany/mac-agent-turbo",
+  "licenseSpdx": "MIT",
+  "licenseEvidenceUrl": "https://github.com/RekarBotany/mac-agent-turbo/blob/main/LICENSE",
+  "freeClassification": "open_source",
+  "freeTierLimitations": [],
+  "githubStars": 0,
+  "githubForks": 0,
+  "lastRepositoryUpdate": "2026-12-20T05:20:05Z",
+  "evidenceUrls": [
+    "https://github.com/RekarBotany/mac-agent-turbo"
+  ],
+  "status": "discovered",
+  "discoveredAt": "2026-12-20T05:48:33.279Z",
+  "updatedAt": "2026-12-20T05:48:33.279Z"
+}

@@ -14,8 +14,7 @@
   "evidenceUrls": [
     "https://savannah.nongnu.org/"
   ],
-  "status": "rejected",
-  "discoveredAt": "2026-12-19T05:50:56.546Z",
-  "updatedAt": "2026-12-19T05:50:56.546Z",
-  "rejectionReason": "Canonical link unreachable; No license information provided. Public availability does not imply open source.; Ineligible classification: unknown"
+  "status": "discovered",
+  "discoveredAt": "2026-12-20T05:48:32.189Z",
+  "updatedAt": "2026-12-20T05:48:32.189Z"
 }

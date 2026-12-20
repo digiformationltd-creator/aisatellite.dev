@@ -16,10 +16,8 @@
     "https://heyform.net/",
     "https://heyform.net"
   ],
-  "status": "verified",
-  "discoveredAt": "2026-12-19T05:50:56.632Z",
-  "updatedAt": "2026-12-19T05:50:58.249Z",
-  "githubStars": 0,
-  "lastVerified": "2026-12-19T07:43:17.467Z",
-  "qualityScore": 57
+  "status": "discovered",
+  "discoveredAt": "2026-12-20T05:48:32.295Z",
+  "updatedAt": "2026-12-20T05:48:33.660Z",
+  "githubStars": 0
 }

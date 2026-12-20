@@ -28,13 +28,11 @@
   "freeTierLimitations": [],
   "githubStars": 6,
   "githubForks": 1,
-  "lastRepositoryUpdate": "2026-12-17T06:09:58Z",
+  "lastRepositoryUpdate": "2026-12-20T04:22:28Z",
   "evidenceUrls": [
     "https://github.com/evanwtf/local-llm"
   ],
-  "status": "verified",
-  "discoveredAt": "2026-12-17T06:46:47.454Z",
-  "updatedAt": "2026-12-17T06:46:47.454Z",
-  "lastVerified": "2026-12-19T07:46:09.629Z",
-  "qualityScore": 78
+  "status": "discovered",
+  "discoveredAt": "2026-12-20T05:48:33.279Z",
+  "updatedAt": "2026-12-20T05:48:33.279Z"
 }

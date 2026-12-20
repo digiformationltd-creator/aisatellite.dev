@@ -33,15 +33,13 @@
   "licenseEvidenceUrl": "https://github.com/1bit-MONSTER/engine/blob/main/LICENSE",
   "freeClassification": "open_source",
   "freeTierLimitations": [],
-  "githubStars": 13,
+  "githubStars": 14,
   "githubForks": 2,
-  "lastRepositoryUpdate": "2026-12-17T06:04:22Z",
+  "lastRepositoryUpdate": "2026-12-20T05:47:46Z",
   "evidenceUrls": [
     "https://github.com/1bit-MONSTER/engine"
   ],
-  "status": "verified",
-  "discoveredAt": "2026-12-17T06:46:47.454Z",
-  "updatedAt": "2026-12-17T06:46:47.454Z",
-  "lastVerified": "2026-12-19T07:40:20.459Z",
-  "qualityScore": 91
+  "status": "discovered",
+  "discoveredAt": "2026-12-20T05:48:33.279Z",
+  "updatedAt": "2026-12-20T05:48:33.279Z"
 }

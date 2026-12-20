@@ -1,0 +1,20 @@
+{
+  "id": "railway-2117f23fb145",
+  "canonicalUrl": "https://railway.com/",
+  "name": "Railway",
+  "description": "Deploy containers, databases, sandboxes, etc. Free plan includes $5 in monthly credits, 3 services (1 vCPU, 0.5GB RAM each), 0.5GB volume storage & 10GB bucket storage (higher resources limits during 1st month)",
+  "category": "free-tools",
+  "tags": [
+    "free-tools",
+    "free-for-dev"
+  ],
+  "officialUrl": "https://railway.com/",
+  "freeClassification": "unknown",
+  "freeTierLimitations": [],
+  "evidenceUrls": [
+    "https://railway.com/"
+  ],
+  "status": "discovered",
+  "discoveredAt": "2026-12-20T05:48:32.196Z",
+  "updatedAt": "2026-12-20T05:48:32.196Z"
+}

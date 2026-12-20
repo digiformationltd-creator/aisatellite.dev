@@ -14,8 +14,7 @@
   "evidenceUrls": [
     "https://azure.microsoft.com/products/service-bus/"
   ],
-  "status": "rejected",
-  "discoveredAt": "2026-12-19T05:50:56.545Z",
-  "updatedAt": "2026-12-19T05:50:56.545Z",
-  "rejectionReason": "Canonical link unreachable; No license information provided. Public availability does not imply open source.; Ineligible classification: unknown"
+  "status": "discovered",
+  "discoveredAt": "2026-12-20T05:48:32.188Z",
+  "updatedAt": "2026-12-20T05:48:32.188Z"
 }

@@ -32,14 +32,12 @@
   "freeClassification": "open_source",
   "freeTierLimitations": [],
   "githubStars": 5,
-  "githubForks": 24,
-  "lastRepositoryUpdate": "2026-12-18T16:40:05Z",
+  "githubForks": 23,
+  "lastRepositoryUpdate": "2026-12-19T08:07:55Z",
   "evidenceUrls": [
     "https://github.com/nikomarinovic/awesome-links"
   ],
-  "status": "verified",
-  "discoveredAt": "2026-12-19T05:50:57.261Z",
-  "updatedAt": "2026-12-19T05:50:57.261Z",
-  "lastVerified": "2026-12-19T07:35:16.320Z",
-  "qualityScore": 78
+  "status": "discovered",
+  "discoveredAt": "2026-12-20T05:48:32.861Z",
+  "updatedAt": "2026-12-20T05:48:32.861Z"
 }

@@ -1,0 +1,20 @@
+{
+  "id": "hoody-c702183520b1",
+  "canonicalUrl": "https://hoody.com/",
+  "name": "Hoody",
+  "description": "Cloud Linux machines for AI & dev; 3 always-on computers with 2 vCPU, 3GB RAM & 20GB disk each for free (limited stock), no card required; desktop GUI, shell, etc. included",
+  "category": "free-tools",
+  "tags": [
+    "free-tools",
+    "free-for-dev"
+  ],
+  "officialUrl": "https://hoody.com/",
+  "freeClassification": "unknown",
+  "freeTierLimitations": [],
+  "evidenceUrls": [
+    "https://hoody.com/"
+  ],
+  "status": "discovered",
+  "discoveredAt": "2026-12-20T05:48:32.197Z",
+  "updatedAt": "2026-12-20T05:48:32.197Z"
+}

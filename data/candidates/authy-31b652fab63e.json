@@ -14,9 +14,7 @@
   "evidenceUrls": [
     "https://authy.com"
   ],
-  "status": "verified",
-  "discoveredAt": "2026-12-19T05:50:56.551Z",
-  "updatedAt": "2026-12-19T05:50:56.551Z",
-  "lastVerified": "2026-12-19T07:35:02.371Z",
-  "qualityScore": 52
+  "status": "discovered",
+  "discoveredAt": "2026-12-20T05:48:32.193Z",
+  "updatedAt": "2026-12-20T05:48:32.193Z"
 }
