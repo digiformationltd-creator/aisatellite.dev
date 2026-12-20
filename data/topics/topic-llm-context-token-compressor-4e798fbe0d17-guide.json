@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-llm-context-token-compressor-4e798fbe0d17-guide",
+  "title": "How to Deploy LLM-Context-Token-Compressor in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-llm-context-token-compressor-production",
+  "category": "local-llm",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for LLM-Context-Token-Compressor.",
+  "targetKeywords": [
+    "LLM-Context-Token-Compressor",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://github.com/Picomupassage/LLM-Context-Token-Compressor"
+  ],
+  "priorityScore": 76,
+  "contentGapRationale": "High developer demand for self-hosting LLM-Context-Token-Compressor with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2026-12-20T09:57:29.644Z"
+}
