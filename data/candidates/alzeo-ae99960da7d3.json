@@ -11,7 +11,6 @@
     "gb10",
     "image-generation",
     "llm-inference",
-    "local-ai",
     "local-llm",
     "nemotron",
     "nvfp4",
@@ -20,6 +19,7 @@
     "opencode",
     "private-ai",
     "qwen",
+    "qwen4",
     "self-hosted",
     "sglang",
     "speculative-decoding",
@@ -33,15 +33,13 @@
   "licenseEvidenceUrl": "https://github.com/hasso5703/alzeo/blob/main/LICENSE",
   "freeClassification": "open_source",
   "freeTierLimitations": [],
-  "githubStars": 270,
-  "githubForks": 24,
-  "lastRepositoryUpdate": "2026-11-20T06:24:02Z",
+  "githubStars": 304,
+  "githubForks": 28,
+  "lastRepositoryUpdate": "2026-12-21T06:21:47Z",
   "evidenceUrls": [
     "https://github.com/hasso5703/alzeo"
   ],
-  "status": "verified",
-  "discoveredAt": "2026-11-20T07:54:05.851Z",
-  "updatedAt": "2026-11-20T07:54:05.851Z",
-  "lastVerified": "2026-12-19T07:34:20.913Z",
-  "qualityScore": 92
+  "status": "discovered",
+  "discoveredAt": "2026-12-21T06:39:56.137Z",
+  "updatedAt": "2026-12-21T06:39:56.137Z"
 }

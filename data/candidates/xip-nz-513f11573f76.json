@@ -1,0 +1,20 @@
+{
+  "id": "xip-nz-513f11573f76",
+  "canonicalUrl": "https://xip.nz/",
+  "name": "xip.nz",
+  "description": "Free public wildcard DNS for local development and testing provided by [BTIT](https://btit.nz) and hosted in Wellington, New Zealand. A hostname such as `app.192-168-1-42.xip.nz` resolves to `192.168.1.42`. No account or API key required.",
+  "category": "free-tools",
+  "tags": [
+    "free-tools",
+    "free-for-dev"
+  ],
+  "officialUrl": "https://xip.nz/",
+  "freeClassification": "unknown",
+  "freeTierLimitations": [],
+  "evidenceUrls": [
+    "https://xip.nz/"
+  ],
+  "status": "discovered",
+  "discoveredAt": "2026-12-21T06:39:55.127Z",
+  "updatedAt": "2026-12-21T06:39:55.127Z"
+}

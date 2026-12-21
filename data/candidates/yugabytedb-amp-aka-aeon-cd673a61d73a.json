@@ -1,0 +1,20 @@
+{
+  "id": "yugabytedb-amp-aka-aeon-cd673a61d73a",
+  "canonicalUrl": "https://docs.yugabyte.com/stable/yugabyte-cloud/serverless",
+  "name": "YugabyteDB AMP (aka Aeon)",
+  "description": "Serverless Postgres, offering 1 cluster (currently always-on) with 2 vCPU, 16GB RAM & 100GB disk",
+  "category": "free-tools",
+  "tags": [
+    "free-tools",
+    "free-for-dev"
+  ],
+  "officialUrl": "https://docs.yugabyte.com/stable/yugabyte-cloud/serverless/",
+  "freeClassification": "unknown",
+  "freeTierLimitations": [],
+  "evidenceUrls": [
+    "https://docs.yugabyte.com/stable/yugabyte-cloud/serverless/"
+  ],
+  "status": "discovered",
+  "discoveredAt": "2026-12-21T06:39:55.127Z",
+  "updatedAt": "2026-12-21T06:39:55.127Z"
+}

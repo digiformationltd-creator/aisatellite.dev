@@ -2,7 +2,7 @@
   "id": "continuwuity-083088d0ccf7",
   "canonicalUrl": "https://continuwuity.org/",
   "name": "Continuwuity",
-  "description": "Community-driven Matrix homeserver, the continuation of conduwuit focusing on user experience and new features (fork of Conduit). ([Source Code](https://forgejo.ellis.link/continuwuation/continuwuity)) `Apache-2.0` `Rust/Docker/K8S/deb`",
+  "description": "Community-driven Matrix homeserver, focusing on user experience. ([Source Code](https://forgejo.ellis.link/continuwuation/continuwuity)) `Apache-2.0` `Rust/Docker/K8S/deb/Nix`",
   "category": "free-tools",
   "tags": [
     "free-tools",
@@ -15,6 +15,6 @@
     "https://continuwuity.org/"
   ],
   "status": "discovered",
-  "discoveredAt": "2026-12-20T05:48:32.292Z",
-  "updatedAt": "2026-12-20T05:48:32.292Z"
+  "discoveredAt": "2026-12-21T06:39:55.151Z",
+  "updatedAt": "2026-12-21T06:39:55.151Z"
 }

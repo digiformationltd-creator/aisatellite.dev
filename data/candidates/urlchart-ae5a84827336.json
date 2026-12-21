@@ -1,0 +1,20 @@
+{
+  "id": "urlchart-ae5a84827336",
+  "canonicalUrl": "https://urlchart.com/",
+  "name": "UrlChart",
+  "description": "Legacy Google Image Charts compatible PNG rendering API (including QR codes). Free tier includes 1,000 unique renders/month per IP (edge cache hits uncounted), no signup, API key, or watermark, up to 1000 px / 1 MP.",
+  "category": "free-tools",
+  "tags": [
+    "free-tools",
+    "free-for-dev"
+  ],
+  "officialUrl": "https://urlchart.com",
+  "freeClassification": "unknown",
+  "freeTierLimitations": [],
+  "evidenceUrls": [
+    "https://urlchart.com"
+  ],
+  "status": "discovered",
+  "discoveredAt": "2026-12-21T06:39:55.128Z",
+  "updatedAt": "2026-12-21T06:39:55.128Z"
+}
