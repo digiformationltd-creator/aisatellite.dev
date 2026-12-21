@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-taskotools-521e00887962-guide",
+  "title": "How to Deploy taskotools in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-taskotools-production",
+  "category": "free-ai-tools",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for taskotools.",
+  "targetKeywords": [
+    "taskotools",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://github.com/nomanzofficial/taskotools"
+  ],
+  "priorityScore": 85,
+  "contentGapRationale": "High developer demand for self-hosting taskotools with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2026-12-21T11:34:51.087Z"
+}

@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-maintainerr-50b4299f62c2-guide",
+  "title": "How to Deploy Maintainerr in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-maintainerr-production",
+  "category": "free-tools",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for Maintainerr.",
+  "targetKeywords": [
+    "Maintainerr",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://maintainerr.info"
+  ],
+  "priorityScore": 62,
+  "contentGapRationale": "High developer demand for self-hosting Maintainerr with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2026-12-21T11:34:51.085Z"
+}

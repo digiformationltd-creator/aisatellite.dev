@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-qwen-4-35b-a3b-rtx-5090-a0669c789e96-guide",
+  "title": "How to Deploy qwen-4-35b-a3b-rtx-5090 in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-qwen-4-35b-a3b-rtx-5090-production",
+  "category": "local-llm",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for qwen-4-35b-a3b-rtx-5090.",
+  "targetKeywords": [
+    "qwen-4-35b-a3b-rtx-5090",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://github.com/celesrenata/qwen-4-35b-a3b-rtx-5090"
+  ],
+  "priorityScore": 88,
+  "contentGapRationale": "High developer demand for self-hosting qwen-4-35b-a3b-rtx-5090 with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2026-12-21T11:34:51.086Z"
+}

@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-smartide-f1b237ee0685-guide",
+  "title": "How to Deploy smartIDE in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-smartide-production",
+  "category": "ai-coding",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for smartIDE.",
+  "targetKeywords": [
+    "smartIDE",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://github.com/mahi80/smartIDE"
+  ],
+  "priorityScore": 85,
+  "contentGapRationale": "High developer demand for self-hosting smartIDE with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2026-12-21T11:34:51.086Z"
+}

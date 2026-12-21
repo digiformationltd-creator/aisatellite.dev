@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-passky-74478bcc18d7-guide",
+  "title": "How to Deploy Passky in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-passky-production",
+  "category": "free-tools",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for Passky.",
+  "targetKeywords": [
+    "Passky",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://passky.org"
+  ],
+  "priorityScore": 62,
+  "contentGapRationale": "High developer demand for self-hosting Passky with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2026-12-21T11:34:51.086Z"
+}
