@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-local-ai-launchpad-1072861c02f1-guide",
+  "title": "How to Deploy local-ai-launchpad in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-local-ai-launchpad-production",
+  "category": "local-llm",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for local-ai-launchpad.",
+  "targetKeywords": [
+    "local-ai-launchpad",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://github.com/kunalsuri/local-ai-launchpad"
+  ],
+  "priorityScore": 88,
+  "contentGapRationale": "High developer demand for self-hosting local-ai-launchpad with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2026-12-22T11:04:31.594Z"
+}

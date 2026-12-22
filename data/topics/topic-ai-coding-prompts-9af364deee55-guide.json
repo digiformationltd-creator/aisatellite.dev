@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-ai-coding-prompts-9af364deee55-guide",
+  "title": "How to Deploy ai-coding-prompts in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-ai-coding-prompts-production",
+  "category": "ai-coding",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for ai-coding-prompts.",
+  "targetKeywords": [
+    "ai-coding-prompts",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://github.com/asimcreative/ai-coding-prompts"
+  ],
+  "priorityScore": 85,
+  "contentGapRationale": "High developer demand for self-hosting ai-coding-prompts with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2026-12-22T11:04:31.592Z"
+}

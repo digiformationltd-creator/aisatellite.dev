@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-qwen3-8-flash-next-fp4-local-dgx-spark-b9f975318e95-guide",
+  "title": "How to Deploy Qwen3.8-Flash-Next-FP4-Local-DGX-Spark in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-qwen3-8-flash-next-fp4-local-dgx-spark-production",
+  "category": "local-llm",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for Qwen3.8-Flash-Next-FP4-Local-DGX-Spark.",
+  "targetKeywords": [
+    "Qwen3.8-Flash-Next-FP4-Local-DGX-Spark",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://github.com/Haki0x/Qwen3.8-Flash-Next-FP4-Local-DGX-Spark"
+  ],
+  "priorityScore": 95,
+  "contentGapRationale": "High developer demand for self-hosting Qwen3.8-Flash-Next-FP4-Local-DGX-Spark with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2026-12-22T11:04:31.595Z"
+}

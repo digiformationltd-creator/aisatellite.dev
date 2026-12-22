@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-railway-2117f23fb145-guide",
+  "title": "How to Deploy Railway in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-railway-production",
+  "category": "free-tools",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for Railway.",
+  "targetKeywords": [
+    "Railway",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://railway.com/"
+  ],
+  "priorityScore": 62,
+  "contentGapRationale": "High developer demand for self-hosting Railway with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2026-12-22T11:04:31.595Z"
+}

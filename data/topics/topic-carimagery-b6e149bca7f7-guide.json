@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-carimagery-b6e149bca7f7-guide",
+  "title": "How to Deploy Carimagery in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-carimagery-production",
+  "category": "free-tools",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for Carimagery.",
+  "targetKeywords": [
+    "Carimagery",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://carimageryapi.com"
+  ],
+  "priorityScore": 62,
+  "contentGapRationale": "High developer demand for self-hosting Carimagery with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2026-12-22T11:04:31.592Z"
+}

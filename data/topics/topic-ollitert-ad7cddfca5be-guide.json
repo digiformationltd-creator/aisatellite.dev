@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-ollitert-ad7cddfca5be-guide",
+  "title": "How to Deploy OlliteRT in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-ollitert-production",
+  "category": "local-llm",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for OlliteRT.",
+  "targetKeywords": [
+    "OlliteRT",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://github.com/NightMean/OlliteRT"
+  ],
+  "priorityScore": 91,
+  "contentGapRationale": "High developer demand for self-hosting OlliteRT with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2026-12-22T11:04:31.595Z"
+}
