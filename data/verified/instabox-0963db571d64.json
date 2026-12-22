@@ -2,7 +2,7 @@
   "id": "instabox-0963db571d64",
   "canonicalUrl": "https://instabox.sh/",
   "name": "InstaBox",
-  "description": "Cloud Linux machine for AI agents and developers, running on Firecracker microVMs with Docker and common toolchains preinstalled. Free plan: one 4 vCPU / 8 GiB machine, 20 GiB disk, 5 snapshots and 100 GiB egress per month, no credit card required. Not a persistent VPS: a free machine pauses after 30 minutes idle and runs at most 8 hours per session.",
+  "description": "Cloud Linux machine for AI agents and developers, running on Firecracker microVMs with Docker and common toolchains preinstalled. Free plan: one 4 vCPU / 8 GiB machine, 20 GiB workspace disk, 16GiB root disk, 5 snapshots and 100 GiB egress per month, no credit card required. Not a persistent VPS: a free machine pauses after 30 minutes idle and runs at most 8 hours per session.",
   "category": "free-tools",
   "tags": [
     "free-tools",
@@ -15,8 +15,8 @@
     "https://instabox.sh/"
   ],
   "status": "verified",
-  "discoveredAt": "2026-12-19T05:50:56.558Z",
-  "updatedAt": "2026-12-19T05:50:56.558Z",
-  "lastVerified": "2026-12-19T07:44:15.476Z",
+  "discoveredAt": "2026-12-22T07:11:56.939Z",
+  "updatedAt": "2026-12-22T07:11:56.939Z",
+  "lastVerified": "2026-12-22T08:44:53.856Z",
   "qualityScore": 52
 }

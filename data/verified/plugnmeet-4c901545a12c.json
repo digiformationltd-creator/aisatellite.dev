@@ -2,7 +2,7 @@
   "id": "plugnmeet-4c901545a12c",
   "canonicalUrl": "https://www.plugnmeet.org/",
   "name": "plugNmeet",
-  "description": "Scalable and high performance web conferencing system. ([Demo](https://demo.plugnmeet.com/login.html), [Source Code](https://github.com/mynaparrot/plugNmeet-server)) `MIT` `Docker/Go`",
+  "description": "Scalable and high performance web conferencing system. ([Demo](https://demo.plugnmeet.com/login.html), [Source Code](https://github.com/mynaparrot/plugNmeet)) `MIT` `Docker/Go`",
   "category": "free-tools",
   "tags": [
     "free-tools",
@@ -15,8 +15,8 @@
     "https://www.plugnmeet.org/"
   ],
   "status": "verified",
-  "discoveredAt": "2026-12-19T05:50:56.628Z",
-  "updatedAt": "2026-12-19T05:50:56.628Z",
-  "lastVerified": "2026-12-19T07:50:44.788Z",
+  "discoveredAt": "2026-12-22T07:11:56.973Z",
+  "updatedAt": "2026-12-22T07:11:56.973Z",
+  "lastVerified": "2026-12-22T08:51:48.930Z",
   "qualityScore": 52
 }

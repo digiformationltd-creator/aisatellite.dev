@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://github.com/Stirling-Tools/Stirling-PDF"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-22T07:11:56.974Z",
-  "updatedAt": "2026-12-22T07:11:56.974Z"
+  "updatedAt": "2026-12-22T07:11:56.974Z",
+  "lastVerified": "2026-12-22T08:56:42.077Z",
+  "qualityScore": 55
 }

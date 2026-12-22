@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://wagtail.io/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-22T07:11:56.973Z",
-  "updatedAt": "2026-12-22T07:11:56.973Z"
+  "updatedAt": "2026-12-22T07:11:56.973Z",
+  "lastVerified": "2026-12-22T08:59:34.154Z",
+  "qualityScore": 52
 }

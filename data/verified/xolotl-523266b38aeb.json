@@ -2,7 +2,7 @@
   "id": "xolotl-523266b38aeb",
   "canonicalUrl": "https://github.com/Indras-Mirror/Xolotl",
   "name": "Xolotl",
-  "description": "Xolotl: run DeepSeek-V4.1-Flash, all 552B, as a local coding agent on one gaming PC (RTX 4090 + 110 GB RAM): ~33 tok/s agent, ~41 fast, 512K context. Plus Inkling-2-Mini (own engine: 512K on 24 GB, vision, MTP drafter), GLM-5.3-Flash, Qwen3.8, LFM3-Omni. MoE experts tiered across VRAM, RAM and NVMe (Xolotl Direct). OpenAI + Anthropic API.",
+  "description": "Xolotl: DeepSeek-V4.1-Flash (552B) as a local coding agent on one gaming PC (RTX 4090 + 110 GB RAM), ~33-41 tok/s, 512K. Qwen4-35B-A3B at 214-264 tok/s with its full 1M context on one 4090. Plus Inkling-2-Mini, GLM-5.3-Flash, ERNIE-5.5, Qwen3.8, LFM3-Omni. Experts tiered across VRAM, RAM and NVMe. OpenAI + Anthropic API.",
   "category": "local-llm",
   "tags": [
     "abliteration",
@@ -22,8 +22,8 @@
     "project-maya",
     "quantization",
     "qwen",
+    "qwen4",
     "rtx-4090",
-    "strata",
     "uncensored"
   ],
   "repositoryUrl": "https://github.com/Indras-Mirror/Xolotl",
@@ -33,15 +33,15 @@
   "licenseEvidenceUrl": "https://github.com/Indras-Mirror/Xolotl/blob/main/LICENSE",
   "freeClassification": "open_source",
   "freeTierLimitations": [],
-  "githubStars": 584,
-  "githubForks": 80,
-  "lastRepositoryUpdate": "2026-12-01T16:40:50Z",
+  "githubStars": 634,
+  "githubForks": 87,
+  "lastRepositoryUpdate": "2026-12-22T07:03:47Z",
   "evidenceUrls": [
     "https://github.com/Indras-Mirror/Xolotl"
   ],
   "status": "verified",
-  "discoveredAt": "2026-12-01T16:52:15.057Z",
-  "updatedAt": "2026-12-01T16:52:15.057Z",
-  "lastVerified": "2026-12-19T07:58:37.669Z",
+  "discoveredAt": "2026-12-22T07:11:57.984Z",
+  "updatedAt": "2026-12-22T07:11:57.984Z",
+  "lastVerified": "2026-12-22T09:00:27.546Z",
   "qualityScore": 92
 }

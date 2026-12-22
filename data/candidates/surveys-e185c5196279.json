@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://zoho.com/surveys"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-22T07:11:56.923Z",
-  "updatedAt": "2026-12-22T07:11:56.923Z"
+  "updatedAt": "2026-12-22T07:11:56.923Z",
+  "lastVerified": "2026-12-22T08:57:00.702Z",
+  "qualityScore": 47
 }

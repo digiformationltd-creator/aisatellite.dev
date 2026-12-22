@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.icedrive.net/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-22T07:11:56.941Z",
-  "updatedAt": "2026-12-22T07:11:56.941Z"
+  "updatedAt": "2026-12-22T07:11:56.941Z",
+  "lastVerified": "2026-12-22T08:44:37.934Z",
+  "qualityScore": 52
 }

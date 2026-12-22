@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.heliumedu.com"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-22T07:11:56.977Z",
-  "updatedAt": "2026-12-22T07:11:56.977Z"
+  "updatedAt": "2026-12-22T07:11:56.977Z",
+  "lastVerified": "2026-12-22T08:43:45.428Z",
+  "qualityScore": 52
 }

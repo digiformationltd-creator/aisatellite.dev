@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://fileshot.io"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-22T07:11:56.941Z",
-  "updatedAt": "2026-12-22T07:11:56.941Z"
+  "updatedAt": "2026-12-22T07:11:56.941Z",
+  "lastVerified": "2026-12-22T08:41:18.409Z",
+  "qualityScore": 52
 }

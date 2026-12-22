@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://intodns.ai"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-22T07:11:56.929Z",
-  "updatedAt": "2026-12-22T07:11:56.929Z"
+  "updatedAt": "2026-12-22T07:11:56.929Z",
+  "lastVerified": "2026-12-22T08:45:00.087Z",
+  "qualityScore": 52
 }

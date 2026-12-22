@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://chibisafe.app"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-22T07:11:56.975Z",
-  "updatedAt": "2026-12-22T07:11:56.975Z"
+  "updatedAt": "2026-12-22T07:11:56.975Z",
+  "lastVerified": "2026-12-22T08:37:23.140Z",
+  "qualityScore": 52
 }

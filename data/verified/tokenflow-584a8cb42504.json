@@ -1,0 +1,33 @@
+{
+  "id": "tokenflow-584a8cb42504",
+  "canonicalUrl": "https://github.com/siddheshgunjal/TokenFlow",
+  "name": "TokenFlow",
+  "description": "Local first desktop application to track Local AI and frontier API usage",
+  "category": "local-llm",
+  "tags": [
+    "llm-inference",
+    "llm-tools",
+    "local-llm",
+    "rust-lang",
+    "tauri-app",
+    "utility"
+  ],
+  "repositoryUrl": "https://github.com/siddheshgunjal/TokenFlow",
+  "officialUrl": "https://token-flow.xyz/",
+  "documentationUrl": "https://token-flow.xyz/",
+  "licenseSpdx": "GPL-3.0",
+  "licenseEvidenceUrl": "https://github.com/siddheshgunjal/TokenFlow/blob/main/LICENSE",
+  "freeClassification": "open_source",
+  "freeTierLimitations": [],
+  "githubStars": 1,
+  "githubForks": 0,
+  "lastRepositoryUpdate": "2026-12-21T06:31:05Z",
+  "evidenceUrls": [
+    "https://github.com/siddheshgunjal/TokenFlow"
+  ],
+  "status": "verified",
+  "discoveredAt": "2026-12-21T06:39:56.137Z",
+  "updatedAt": "2026-12-21T06:39:56.137Z",
+  "lastVerified": "2026-12-22T08:58:13.829Z",
+  "qualityScore": 89
+}

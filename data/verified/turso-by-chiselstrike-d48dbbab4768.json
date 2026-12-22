@@ -2,7 +2,7 @@
   "id": "turso-by-chiselstrike-d48dbbab4768",
   "canonicalUrl": "https://turso.tech/",
   "name": "Turso by ChiselStrike",
-  "description": "Turso is SQLite Developer Experience in an Edge Database. Turso provides a Free Forever starter plan, 9 GB of total storage, Up to 500 databases, Up to 3 locations, 1 billion row reads per month, and Local development support with SQLite.",
+  "description": "Turso is SQLite Developer Experience in an Edge Database. Turso provides a Free Forever starter plan, 5 GB of total storage, Up to 100 databases, Up to 3 locations, 500M row reads per month, and Local development support with SQLite.",
   "category": "free-tools",
   "tags": [
     "free-tools",
@@ -15,8 +15,8 @@
     "https://turso.tech/"
   ],
   "status": "verified",
-  "discoveredAt": "2026-12-19T05:50:56.559Z",
-  "updatedAt": "2026-12-19T05:50:56.559Z",
-  "lastVerified": "2026-12-19T07:57:02.653Z",
+  "discoveredAt": "2026-12-22T07:11:56.940Z",
+  "updatedAt": "2026-12-22T07:11:56.940Z",
+  "lastVerified": "2026-12-22T08:58:43.753Z",
   "qualityScore": 52
 }

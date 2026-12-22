@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://github.com/neosy/elengrab"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-22T07:11:56.977Z",
-  "updatedAt": "2026-12-22T07:11:56.977Z"
+  "updatedAt": "2026-12-22T07:11:56.977Z",
+  "lastVerified": "2026-12-22T08:40:24.277Z",
+  "qualityScore": 55
 }

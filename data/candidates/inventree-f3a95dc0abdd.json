@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://docs.inventree.org/en/latest/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-22T07:11:56.977Z",
-  "updatedAt": "2026-12-22T07:11:56.977Z"
+  "updatedAt": "2026-12-22T07:11:56.977Z",
+  "lastVerified": "2026-12-22T08:45:03.876Z",
+  "qualityScore": 52
 }

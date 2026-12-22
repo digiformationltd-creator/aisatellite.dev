@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://koha-community.org/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-22T07:11:56.974Z",
-  "updatedAt": "2026-12-22T07:11:56.974Z"
+  "updatedAt": "2026-12-22T07:11:56.974Z",
+  "lastVerified": "2026-12-22T08:45:57.343Z",
+  "qualityScore": 52
 }

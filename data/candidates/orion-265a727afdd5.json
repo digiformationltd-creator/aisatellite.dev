@@ -33,7 +33,9 @@
   "evidenceUrls": [
     "https://github.com/concrete-sangminlee/orion"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-22T07:11:58.413Z",
-  "updatedAt": "2026-12-22T07:11:58.413Z"
+  "updatedAt": "2026-12-22T07:11:58.413Z",
+  "lastVerified": "2026-12-22T08:50:25.412Z",
+  "qualityScore": 89
 }

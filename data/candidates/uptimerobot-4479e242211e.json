@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://uptimerobot.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-22T07:11:56.934Z",
-  "updatedAt": "2026-12-22T07:11:56.934Z"
+  "updatedAt": "2026-12-22T07:11:56.934Z",
+  "lastVerified": "2026-12-22T08:59:01.528Z",
+  "qualityScore": 52
 }

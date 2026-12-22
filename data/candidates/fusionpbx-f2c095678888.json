@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.fusionpbx.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-22T07:11:56.972Z",
-  "updatedAt": "2026-12-22T07:11:56.972Z"
+  "updatedAt": "2026-12-22T07:11:56.972Z",
+  "lastVerified": "2026-12-22T08:42:22.785Z",
+  "qualityScore": 52
 }

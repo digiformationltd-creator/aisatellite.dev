@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.sweego.io/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-22T07:11:56.936Z",
-  "updatedAt": "2026-12-22T07:11:56.936Z"
+  "updatedAt": "2026-12-22T07:11:56.936Z",
+  "lastVerified": "2026-12-22T08:57:05.033Z",
+  "qualityScore": 52
 }

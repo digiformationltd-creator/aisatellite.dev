@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://codeberg.org/xavidcr/slcl"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-22T07:11:56.975Z",
-  "updatedAt": "2026-12-22T07:11:56.975Z"
+  "updatedAt": "2026-12-22T07:11:56.975Z",
+  "lastVerified": "2026-12-22T08:55:44.649Z",
+  "qualityScore": 52
 }

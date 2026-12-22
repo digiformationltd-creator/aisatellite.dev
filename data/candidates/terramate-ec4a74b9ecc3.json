@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://terramate.io/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-22T07:11:56.927Z",
-  "updatedAt": "2026-12-22T07:11:56.927Z"
+  "updatedAt": "2026-12-22T07:11:56.927Z",
+  "lastVerified": "2026-12-22T08:57:42.983Z",
+  "qualityScore": 52
 }

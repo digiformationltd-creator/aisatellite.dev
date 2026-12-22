@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.seafile.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-22T07:11:56.926Z",
-  "updatedAt": "2026-12-22T07:11:56.926Z"
+  "updatedAt": "2026-12-22T07:11:56.926Z",
+  "lastVerified": "2026-12-22T08:54:40.144Z",
+  "qualityScore": 52
 }

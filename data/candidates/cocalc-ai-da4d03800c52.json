@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://cocalc.ai/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-22T07:11:56.943Z",
-  "updatedAt": "2026-12-22T07:11:56.943Z"
+  "updatedAt": "2026-12-22T07:11:56.943Z",
+  "lastVerified": "2026-12-22T08:37:52.490Z",
+  "qualityScore": 52
 }

@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://fonts.google.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-22T07:11:56.937Z",
-  "updatedAt": "2026-12-22T07:11:56.937Z"
+  "updatedAt": "2026-12-22T07:11:56.937Z",
+  "lastVerified": "2026-12-22T08:43:20.660Z",
+  "qualityScore": 52
 }

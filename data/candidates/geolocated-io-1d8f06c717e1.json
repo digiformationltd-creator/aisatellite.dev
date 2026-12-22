@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://geolocated.io"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-22T07:11:56.924Z",
-  "updatedAt": "2026-12-22T07:11:56.924Z"
+  "updatedAt": "2026-12-22T07:11:56.924Z",
+  "lastVerified": "2026-12-22T08:42:43.170Z",
+  "qualityScore": 52
 }

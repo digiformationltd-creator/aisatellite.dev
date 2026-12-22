@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.point.poker/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-22T07:11:56.940Z",
-  "updatedAt": "2026-12-22T07:11:56.940Z"
+  "updatedAt": "2026-12-22T07:11:56.940Z",
+  "lastVerified": "2026-12-22T08:51:56.827Z",
+  "qualityScore": 52
 }

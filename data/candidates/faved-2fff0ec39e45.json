@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://faved.to/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-22T07:11:56.971Z",
-  "updatedAt": "2026-12-22T07:11:56.971Z"
+  "updatedAt": "2026-12-22T07:11:56.971Z",
+  "lastVerified": "2026-12-22T08:41:06.938Z",
+  "qualityScore": 52
 }

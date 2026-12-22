@@ -2,7 +2,7 @@
   "id": "forgejo-a3e692fd1a61",
   "canonicalUrl": "https://forgejo.org/",
   "name": "Forgejo",
-  "description": "Lightweight software forge focused on scaling, federation, and privacy (fork of Gitea). ([Demo](https://next.forgejo.org), [Source Code](https://codeberg.org/forgejo/forgejo/), [Clients](https://codeberg.org/forgejo-contrib/delightful-forgejo)) `MIT` `Docker/Go`",
+  "description": "Lightweight software forge focused on scaling, federation, and privacy (fork of Gitea). ([Demo](https://next.forgejo.org), [Source Code](https://codeberg.org/forgejo/forgejo/), [Clients](https://codeberg.org/forgejo-contrib/delightful-forgejo)) `AGPL-3.0` `Docker/Go`",
   "category": "free-tools",
   "tags": [
     "free-tools",
@@ -15,8 +15,8 @@
     "https://forgejo.org"
   ],
   "status": "verified",
-  "discoveredAt": "2026-12-19T05:50:56.633Z",
-  "updatedAt": "2026-12-19T05:50:56.633Z",
-  "lastVerified": "2026-12-19T07:41:23.941Z",
+  "discoveredAt": "2026-12-22T07:11:56.982Z",
+  "updatedAt": "2026-12-22T07:11:56.982Z",
+  "lastVerified": "2026-12-22T08:41:44.926Z",
   "qualityScore": 52
 }

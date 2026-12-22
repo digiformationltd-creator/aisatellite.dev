@@ -1,0 +1,43 @@
+{
+  "id": "qalt-c3d4ee8512b7",
+  "canonicalUrl": "https://github.com/kea9997/QALT",
+  "name": "QALT",
+  "description": "Local CUDA inference for DeepSeek, Qwen and Mistral. Run a 223 GB DeepSeek model on a 24 GB laptop GPU with RAM and NVMe offload, or use Mistral Nano at 128K on two RTX 3090s. OpenAI and Anthropic compatible APIs on Windows.",
+  "category": "local-llm",
+  "tags": [
+    "anthropic-api",
+    "cuda",
+    "deepseek",
+    "deepseek-v4",
+    "expert-offloading",
+    "gguf",
+    "linux",
+    "llm-inference",
+    "local-llm",
+    "moe",
+    "multi-gpu",
+    "nvme-offload",
+    "openai-compatible",
+    "rtx-3090",
+    "rtx-5090",
+    "rust",
+    "speculative-decoding",
+    "windows"
+  ],
+  "repositoryUrl": "https://github.com/kea9997/QALT",
+  "licenseSpdx": "MIT",
+  "licenseEvidenceUrl": "https://github.com/kea9997/QALT/blob/main/LICENSE",
+  "freeClassification": "open_source",
+  "freeTierLimitations": [],
+  "githubStars": 7,
+  "githubForks": 2,
+  "lastRepositoryUpdate": "2026-12-20T05:44:42Z",
+  "evidenceUrls": [
+    "https://github.com/kea9997/QALT"
+  ],
+  "status": "verified",
+  "discoveredAt": "2026-12-20T05:48:33.279Z",
+  "updatedAt": "2026-12-20T05:48:33.279Z",
+  "lastVerified": "2026-12-22T08:52:46.786Z",
+  "qualityScore": 78
+}

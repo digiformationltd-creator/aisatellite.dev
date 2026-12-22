@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://discord.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-22T07:11:56.925Z",
-  "updatedAt": "2026-12-22T07:11:56.925Z"
+  "updatedAt": "2026-12-22T07:11:56.925Z",
+  "lastVerified": "2026-12-22T08:39:35.903Z",
+  "qualityScore": 52
 }

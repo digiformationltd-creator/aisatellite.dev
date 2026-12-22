@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://docs.opencloud.eu/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-22T07:11:56.975Z",
-  "updatedAt": "2026-12-22T07:11:56.975Z"
+  "updatedAt": "2026-12-22T07:11:56.975Z",
+  "lastVerified": "2026-12-22T08:49:59.895Z",
+  "qualityScore": 52
 }

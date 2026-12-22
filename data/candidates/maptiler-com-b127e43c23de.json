@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.maptiler.com/cloud/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-22T07:11:56.943Z",
-  "updatedAt": "2026-12-22T07:11:56.943Z"
+  "updatedAt": "2026-12-22T07:11:56.943Z",
+  "lastVerified": "2026-12-22T08:47:44.919Z",
+  "qualityScore": 52
 }

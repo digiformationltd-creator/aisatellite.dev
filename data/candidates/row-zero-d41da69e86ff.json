@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://rowzero.com"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-22T07:11:56.944Z",
-  "updatedAt": "2026-12-22T07:11:56.944Z"
+  "updatedAt": "2026-12-22T07:11:56.944Z",
+  "lastVerified": "2026-12-22T08:53:55.404Z",
+  "qualityScore": 52
 }

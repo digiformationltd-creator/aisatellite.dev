@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://kraken.io/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-22T07:11:56.941Z",
-  "updatedAt": "2026-12-22T07:11:56.941Z"
+  "updatedAt": "2026-12-22T07:11:56.941Z",
+  "lastVerified": "2026-12-22T08:45:58.797Z",
+  "qualityScore": 52
 }

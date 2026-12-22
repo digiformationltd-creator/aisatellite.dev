@@ -1,0 +1,22 @@
+{
+  "id": "reverhost-30dc64e43e93",
+  "canonicalUrl": "https://reverhost.com/",
+  "name": "Reverhost",
+  "description": "Host Docker apps, Postgres databases and S3 storage. Free plan includes 5 apps (0.5 vCPU, 256MB RAM each), 5 databases (128MB each), 5 buckets (256MB each) and 150 build minutes/month. Apps sleep after 60 minutes idle.",
+  "category": "free-tools",
+  "tags": [
+    "free-tools",
+    "free-for-dev"
+  ],
+  "officialUrl": "https://reverhost.com/",
+  "freeClassification": "unknown",
+  "freeTierLimitations": [],
+  "evidenceUrls": [
+    "https://reverhost.com/"
+  ],
+  "status": "verified",
+  "discoveredAt": "2026-12-22T07:11:56.938Z",
+  "updatedAt": "2026-12-22T07:11:56.938Z",
+  "lastVerified": "2026-12-22T08:53:43.736Z",
+  "qualityScore": 52
+}

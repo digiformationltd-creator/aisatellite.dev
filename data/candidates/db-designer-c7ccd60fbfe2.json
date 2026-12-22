@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.dbdesigner.net/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-22T07:11:56.924Z",
-  "updatedAt": "2026-12-22T07:11:56.924Z"
+  "updatedAt": "2026-12-22T07:11:56.924Z",
+  "lastVerified": "2026-12-22T08:38:58.261Z",
+  "qualityScore": 52
 }

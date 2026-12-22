@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://docs.termix.site/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-22T07:11:56.981Z",
-  "updatedAt": "2026-12-22T07:11:56.981Z"
+  "updatedAt": "2026-12-22T07:11:56.981Z",
+  "lastVerified": "2026-12-22T08:57:42.907Z",
+  "qualityScore": 52
 }

@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://dnsexit.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-22T07:11:56.936Z",
-  "updatedAt": "2026-12-22T07:11:56.936Z"
+  "updatedAt": "2026-12-22T07:11:56.936Z",
+  "lastVerified": "2026-12-22T08:39:42.575Z",
+  "qualityScore": 52
 }
