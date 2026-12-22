@@ -1,0 +1,20 @@
+{
+  "id": "wolfsms-3459edef82dd",
+  "canonicalUrl": "https://usewolfsms.com/",
+  "name": "WolfSMS",
+  "description": "Let AI agents like Claude and ChatGPT read and send SMS from your own Android phone or iPhone. Free to use with 1 phone and unlimited agents.",
+  "category": "free-tools",
+  "tags": [
+    "free-tools",
+    "free-for-dev"
+  ],
+  "officialUrl": "https://usewolfsms.com",
+  "freeClassification": "unknown",
+  "freeTierLimitations": [],
+  "evidenceUrls": [
+    "https://usewolfsms.com"
+  ],
+  "status": "discovered",
+  "discoveredAt": "2026-12-22T07:11:56.931Z",
+  "updatedAt": "2026-12-22T07:11:56.931Z"
+}

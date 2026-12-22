@@ -1,0 +1,29 @@
+{
+  "id": "tokentrix-b7398ec71ac7",
+  "canonicalUrl": "https://github.com/samarth2030/tokentrix",
+  "name": "tokentrix",
+  "description": "Free, local-first hub of 25 browser-based AI & developer tools (LLM token counter, API cost calc, JSON-to-Zod, .env validator, JWT decoder). No login.",
+  "category": "free-ai-tools",
+  "tags": [
+    "ai-tools",
+    "developer-tools",
+    "llm",
+    "local-first",
+    "nextjs",
+    "typescript"
+  ],
+  "repositoryUrl": "https://github.com/samarth2030/tokentrix",
+  "officialUrl": "https://tokentrix.vercel.app",
+  "documentationUrl": "https://tokentrix.vercel.app",
+  "freeClassification": "unknown",
+  "freeTierLimitations": [],
+  "githubStars": 0,
+  "githubForks": 0,
+  "lastRepositoryUpdate": "2026-12-22T04:49:53Z",
+  "evidenceUrls": [
+    "https://github.com/samarth2030/tokentrix"
+  ],
+  "status": "discovered",
+  "discoveredAt": "2026-12-22T07:11:57.452Z",
+  "updatedAt": "2026-12-22T07:11:57.452Z"
+}

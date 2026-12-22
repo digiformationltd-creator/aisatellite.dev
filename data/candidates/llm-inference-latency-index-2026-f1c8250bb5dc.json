@@ -1,0 +1,29 @@
+{
+  "id": "llm-inference-latency-index-2026-f1c8250bb5dc",
+  "canonicalUrl": "https://github.com/99plug/llm-inference-latency-index-2026",
+  "name": "llm-inference-latency-index-2026",
+  "description": "2026 LLM, GPU & Voice AI Inference Latency, Tokens/Sec & $/1M Token TCO Benchmark Dataset (Frontier API vs vLLM/SGLang NVFP4 vs Replicate vs ElevenAgents vs Local MLX) — by 99plug.com",
+  "category": "local-llm",
+  "tags": [
+    "ai-benchmarks",
+    "finops",
+    "llm-inference",
+    "mcp",
+    "sglang",
+    "vllm"
+  ],
+  "repositoryUrl": "https://github.com/99plug/llm-inference-latency-index-2026",
+  "officialUrl": "https://99plug.com/inference-pricing",
+  "documentationUrl": "https://99plug.com/inference-pricing",
+  "freeClassification": "unknown",
+  "freeTierLimitations": [],
+  "githubStars": 0,
+  "githubForks": 0,
+  "lastRepositoryUpdate": "2026-12-22T06:26:21Z",
+  "evidenceUrls": [
+    "https://github.com/99plug/llm-inference-latency-index-2026"
+  ],
+  "status": "discovered",
+  "discoveredAt": "2026-12-22T07:11:57.984Z",
+  "updatedAt": "2026-12-22T07:11:57.984Z"
+}

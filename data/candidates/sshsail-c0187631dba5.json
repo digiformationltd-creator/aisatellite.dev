@@ -1,0 +1,32 @@
+{
+  "id": "sshsail-c0187631dba5",
+  "canonicalUrl": "https://github.com/zatxm/sshsail",
+  "name": "sshsail",
+  "description": "跨平台轻量终端，内置 AI 助手和 ZCode，支持多助手协作编程、SSH、文件传输和远程桌面。 Lightweight cross-platform SSH terminal with an AI assistant, ZCode for multi-agent coding, file transfers and remote desktops.",
+  "category": "ai-coding",
+  "tags": [
+    "ai-agents",
+    "ai-coding",
+    "ai-tools",
+    "golang",
+    "rdp",
+    "sftp",
+    "ssh",
+    "ssh-client",
+    "ssh-key",
+    "terminal",
+    "vnc-client"
+  ],
+  "repositoryUrl": "https://github.com/zatxm/sshsail",
+  "freeClassification": "unknown",
+  "freeTierLimitations": [],
+  "githubStars": 4,
+  "githubForks": 0,
+  "lastRepositoryUpdate": "2026-12-22T02:36:43Z",
+  "evidenceUrls": [
+    "https://github.com/zatxm/sshsail"
+  ],
+  "status": "discovered",
+  "discoveredAt": "2026-12-22T07:11:58.413Z",
+  "updatedAt": "2026-12-22T07:11:58.413Z"
+}
