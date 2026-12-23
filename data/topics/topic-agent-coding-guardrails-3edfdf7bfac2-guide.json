@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-agent-coding-guardrails-3edfdf7bfac2-guide",
+  "title": "How to Deploy agent-coding-guardrails in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-agent-coding-guardrails-production",
+  "category": "ai-coding",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for agent-coding-guardrails.",
+  "targetKeywords": [
+    "agent-coding-guardrails",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://github.com/AuroCaffe/agent-coding-guardrails"
+  ],
+  "priorityScore": 88,
+  "contentGapRationale": "High developer demand for self-hosting agent-coding-guardrails with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2026-12-23T11:14:07.942Z"
+}

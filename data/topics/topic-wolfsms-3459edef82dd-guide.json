@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-wolfsms-3459edef82dd-guide",
+  "title": "How to Deploy WolfSMS in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-wolfsms-production",
+  "category": "free-tools",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for WolfSMS.",
+  "targetKeywords": [
+    "WolfSMS",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://usewolfsms.com"
+  ],
+  "priorityScore": 62,
+  "contentGapRationale": "High developer demand for self-hosting WolfSMS with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2026-12-23T11:14:07.948Z"
+}

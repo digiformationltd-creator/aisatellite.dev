@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-gameaitools-site-4154142e7676-guide",
+  "title": "How to Deploy gameaitools-site in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-gameaitools-site-production",
+  "category": "free-ai-tools",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for gameaitools-site.",
+  "targetKeywords": [
+    "gameaitools-site",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://github.com/seosila/gameaitools-site"
+  ],
+  "priorityScore": 85,
+  "contentGapRationale": "High developer demand for self-hosting gameaitools-site with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2026-12-23T11:14:07.944Z"
+}

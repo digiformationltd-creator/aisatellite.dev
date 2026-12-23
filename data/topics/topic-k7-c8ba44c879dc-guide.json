@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-k7-c8ba44c879dc-guide",
+  "title": "How to Deploy K7 in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-k7-production",
+  "category": "free-tools",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for K7.",
+  "targetKeywords": [
+    "K7",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://github.com/kaybi-gh/K7"
+  ],
+  "priorityScore": 65,
+  "contentGapRationale": "High developer demand for self-hosting K7 with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2026-12-23T11:14:07.944Z"
+}

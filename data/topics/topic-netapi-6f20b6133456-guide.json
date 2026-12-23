@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-netapi-6f20b6133456-guide",
+  "title": "How to Deploy NetAPI in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-netapi-production",
+  "category": "free-tools",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for NetAPI.",
+  "targetKeywords": [
+    "NetAPI",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://netapi.com/help/api/"
+  ],
+  "priorityScore": 62,
+  "contentGapRationale": "High developer demand for self-hosting NetAPI with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2026-12-23T11:14:07.945Z"
+}

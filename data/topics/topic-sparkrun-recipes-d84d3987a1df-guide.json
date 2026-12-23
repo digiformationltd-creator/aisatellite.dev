@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-sparkrun-recipes-d84d3987a1df-guide",
+  "title": "How to Deploy sparkrun-recipes in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-sparkrun-recipes-production",
+  "category": "local-llm",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for sparkrun-recipes.",
+  "targetKeywords": [
+    "sparkrun-recipes",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://github.com/styles01/sparkrun-recipes"
+  ],
+  "priorityScore": 87,
+  "contentGapRationale": "High developer demand for self-hosting sparkrun-recipes with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2026-12-23T11:14:07.947Z"
+}
