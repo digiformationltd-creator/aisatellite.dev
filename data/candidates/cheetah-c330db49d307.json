@@ -23,13 +23,11 @@
   "freeTierLimitations": [],
   "githubStars": 66,
   "githubForks": 5,
-  "lastRepositoryUpdate": "2026-12-18T05:48:33Z",
+  "lastRepositoryUpdate": "2026-12-23T05:20:43Z",
   "evidenceUrls": [
     "https://github.com/DA3M0/Cheetah"
   ],
-  "status": "verified",
-  "discoveredAt": "2026-12-18T06:03:12.679Z",
-  "updatedAt": "2026-12-18T06:03:12.679Z",
-  "lastVerified": "2026-12-22T08:37:22.465Z",
-  "qualityScore": 80
+  "status": "discovered",
+  "discoveredAt": "2026-12-23T06:46:54.411Z",
+  "updatedAt": "2026-12-23T06:46:54.411Z"
 }

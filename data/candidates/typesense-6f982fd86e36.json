@@ -14,9 +14,7 @@
   "evidenceUrls": [
     "https://typesense.org"
   ],
-  "status": "verified",
-  "discoveredAt": "2026-12-22T07:11:56.981Z",
-  "updatedAt": "2026-12-22T07:11:56.981Z",
-  "lastVerified": "2026-12-22T08:58:49.417Z",
-  "qualityScore": 52
+  "status": "discovered",
+  "discoveredAt": "2026-12-23T06:46:53.101Z",
+  "updatedAt": "2026-12-23T06:46:53.101Z"
 }

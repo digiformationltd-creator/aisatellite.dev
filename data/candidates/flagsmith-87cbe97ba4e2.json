@@ -15,10 +15,8 @@
   "evidenceUrls": [
     "https://flagsmith.com"
   ],
-  "status": "verified",
-  "discoveredAt": "2026-12-22T07:11:56.981Z",
-  "updatedAt": "2026-12-22T07:11:58.417Z",
-  "githubStars": 0,
-  "lastVerified": "2026-12-22T08:41:24.978Z",
-  "qualityScore": 52
+  "status": "discovered",
+  "discoveredAt": "2026-12-23T06:46:53.101Z",
+  "updatedAt": "2026-12-23T06:46:54.978Z",
+  "githubStars": 0
 }

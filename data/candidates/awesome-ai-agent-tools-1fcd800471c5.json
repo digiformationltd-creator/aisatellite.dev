@@ -34,14 +34,12 @@
   "freeClassification": "open_source",
   "freeTierLimitations": [],
   "githubStars": 97,
-  "githubForks": 338,
-  "lastRepositoryUpdate": "2026-12-22T05:38:03Z",
+  "githubForks": 345,
+  "lastRepositoryUpdate": "2026-12-23T04:53:32Z",
   "evidenceUrls": [
     "https://github.com/michielhdoteth/awesome-ai-agent-tools"
   ],
-  "status": "verified",
-  "discoveredAt": "2026-12-22T07:11:58.413Z",
-  "updatedAt": "2026-12-22T07:11:58.413Z",
-  "lastVerified": "2026-12-22T08:35:54.270Z",
-  "qualityScore": 91
+  "status": "discovered",
+  "discoveredAt": "2026-12-23T06:46:54.974Z",
+  "updatedAt": "2026-12-23T06:46:54.974Z"
 }

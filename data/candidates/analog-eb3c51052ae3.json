@@ -14,9 +14,7 @@
   "evidenceUrls": [
     "https://github.com/orangecoloured/analog"
   ],
-  "status": "verified",
-  "discoveredAt": "2026-12-22T07:11:56.970Z",
-  "updatedAt": "2026-12-22T07:11:56.970Z",
-  "lastVerified": "2026-12-22T08:35:12.548Z",
-  "qualityScore": 55
+  "status": "discovered",
+  "discoveredAt": "2026-12-23T06:46:53.095Z",
+  "updatedAt": "2026-12-23T06:46:53.095Z"
 }

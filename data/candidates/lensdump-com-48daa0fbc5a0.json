@@ -14,9 +14,7 @@
   "evidenceUrls": [
     "https://lensdump.com/"
   ],
-  "status": "verified",
-  "discoveredAt": "2026-12-22T07:11:56.942Z",
-  "updatedAt": "2026-12-22T07:11:56.942Z",
-  "lastVerified": "2026-12-22T08:46:13.389Z",
-  "qualityScore": 47
+  "status": "discovered",
+  "discoveredAt": "2026-12-23T06:46:53.030Z",
+  "updatedAt": "2026-12-23T06:46:53.030Z"
 }

@@ -5,6 +5,7 @@
   "description": "Turn your Mac into a local LLM server: MLX on Metal, OpenAI + Anthropic API + MCP, pure Swift. Point Claude Code at it.",
   "category": "local-llm",
   "tags": [
+    "agentic-ai",
     "anthropic-api",
     "apple-silicon",
     "claude-code",
@@ -12,13 +13,17 @@
     "homebrew",
     "inference-server",
     "llm-inference",
+    "llms-txt",
     "local-llm",
     "mcp",
     "metal",
     "mlx",
+    "modelscope",
     "on-device-ai",
     "openai-api",
+    "quantization",
     "qwen",
+    "speculative-decoding",
     "swift"
   ],
   "repositoryUrl": "https://github.com/goodmai/basalt",
@@ -28,15 +33,13 @@
   "licenseEvidenceUrl": "https://github.com/goodmai/basalt/blob/main/LICENSE",
   "freeClassification": "open_source",
   "freeTierLimitations": [],
-  "githubStars": 28,
+  "githubStars": 49,
   "githubForks": 2,
-  "lastRepositoryUpdate": "2026-12-16T11:43:17Z",
+  "lastRepositoryUpdate": "2026-12-23T05:30:46Z",
   "evidenceUrls": [
     "https://github.com/goodmai/basalt"
   ],
-  "status": "verified",
-  "discoveredAt": "2026-12-16T11:59:23.074Z",
-  "updatedAt": "2026-12-16T11:59:23.074Z",
-  "lastVerified": "2026-12-22T08:36:14.626Z",
-  "qualityScore": 91
+  "status": "discovered",
+  "discoveredAt": "2026-12-23T06:46:54.411Z",
+  "updatedAt": "2026-12-23T06:46:54.411Z"
 }

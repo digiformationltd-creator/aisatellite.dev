@@ -27,15 +27,13 @@
   "documentationUrl": "https://nodespace.ai",
   "freeClassification": "unknown",
   "freeTierLimitations": [],
-  "githubStars": 8,
+  "githubStars": 7,
   "githubForks": 1,
-  "lastRepositoryUpdate": "2026-12-16T10:27:22Z",
+  "lastRepositoryUpdate": "2026-12-23T05:52:30Z",
   "evidenceUrls": [
     "https://github.com/NodeSpaceAI/nodespace-core"
   ],
-  "status": "verified",
-  "discoveredAt": "2026-12-16T11:59:23.640Z",
-  "updatedAt": "2026-12-16T11:59:23.640Z",
-  "lastVerified": "2026-12-22T08:49:19.990Z",
-  "qualityScore": 75
+  "status": "discovered",
+  "discoveredAt": "2026-12-23T06:46:54.974Z",
+  "updatedAt": "2026-12-23T06:46:54.974Z"
 }

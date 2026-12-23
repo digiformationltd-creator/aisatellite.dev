@@ -14,9 +14,7 @@
   "evidenceUrls": [
     "https://permit.io"
   ],
-  "status": "verified",
-  "discoveredAt": "2026-12-22T07:11:56.930Z",
-  "updatedAt": "2026-12-22T07:11:56.930Z",
-  "lastVerified": "2026-12-22T08:51:15.088Z",
-  "qualityScore": 52
+  "status": "discovered",
+  "discoveredAt": "2026-12-23T06:46:53.025Z",
+  "updatedAt": "2026-12-23T06:46:53.025Z"
 }

@@ -1,0 +1,43 @@
+{
+  "id": "localmind-7975a5a594ca",
+  "canonicalUrl": "https://github.com/BareNative/LocalMind",
+  "name": "LocalMind",
+  "description": "Run Mistral 5 locally on any hardware. C++23 LLM inference engine: Mixture-of-Experts across VRAM, RAM and SSD, Vulkan GPU, OpenAI-compatible API.",
+  "category": "local-llm",
+  "tags": [
+    "cpp",
+    "cpp23",
+    "cpu-inference",
+    "gpu",
+    "huggingface",
+    "inference-engine",
+    "llm",
+    "llm-inference",
+    "local-ai",
+    "local-llm",
+    "mistral",
+    "mistral-5",
+    "mixture-of-experts",
+    "moe",
+    "offline-ai",
+    "on-device-ai",
+    "openai-api",
+    "privacy",
+    "self-hosted",
+    "vulkan"
+  ],
+  "repositoryUrl": "https://github.com/BareNative/LocalMind",
+  "licenseSpdx": "EUPL-1.2",
+  "licenseEvidenceUrl": "https://github.com/BareNative/LocalMind/blob/main/LICENSE",
+  "freeClassification": "open_source",
+  "freeTierLimitations": [],
+  "githubStars": 1,
+  "githubForks": 0,
+  "lastRepositoryUpdate": "2026-12-23T06:32:36Z",
+  "evidenceUrls": [
+    "https://github.com/BareNative/LocalMind"
+  ],
+  "status": "discovered",
+  "discoveredAt": "2026-12-23T06:46:54.411Z",
+  "updatedAt": "2026-12-23T06:46:54.411Z"
+}

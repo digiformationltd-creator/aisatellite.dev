@@ -1,0 +1,29 @@
+{
+  "id": "inferwhy-5e9da43c3eda",
+  "canonicalUrl": "https://github.com/mqasimca/inferwhy",
+  "name": "inferwhy",
+  "description": "Benchmark local LLM inference and explain latency, throughput and queueing in Rust.",
+  "category": "local-llm",
+  "tags": [
+    "benchmarking",
+    "cli",
+    "gpu-monitoring",
+    "latency",
+    "llama-cpp",
+    "llm-inference",
+    "nvml",
+    "rust"
+  ],
+  "repositoryUrl": "https://github.com/mqasimca/inferwhy",
+  "freeClassification": "unknown",
+  "freeTierLimitations": [],
+  "githubStars": 0,
+  "githubForks": 0,
+  "lastRepositoryUpdate": "2026-12-23T04:57:27Z",
+  "evidenceUrls": [
+    "https://github.com/mqasimca/inferwhy"
+  ],
+  "status": "discovered",
+  "discoveredAt": "2026-12-23T06:46:54.411Z",
+  "updatedAt": "2026-12-23T06:46:54.411Z"
+}

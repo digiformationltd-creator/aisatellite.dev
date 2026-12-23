@@ -14,8 +14,7 @@
   "evidenceUrls": [
     "https://www.asterisk.org/"
   ],
-  "status": "rejected",
-  "discoveredAt": "2026-12-22T07:11:56.972Z",
-  "updatedAt": "2026-12-22T07:11:56.972Z",
-  "rejectionReason": "Canonical link unreachable; No license information provided. Public availability does not imply open source.; Ineligible classification: unknown"
+  "status": "discovered",
+  "discoveredAt": "2026-12-23T06:46:53.096Z",
+  "updatedAt": "2026-12-23T06:46:53.096Z"
 }

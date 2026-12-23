@@ -14,9 +14,7 @@
   "evidenceUrls": [
     "https://docspring.com"
   ],
-  "status": "verified",
-  "discoveredAt": "2026-12-22T07:11:56.924Z",
-  "updatedAt": "2026-12-22T07:11:56.924Z",
-  "lastVerified": "2026-12-22T08:39:49.973Z",
-  "qualityScore": 52
+  "status": "discovered",
+  "discoveredAt": "2026-12-23T06:46:53.020Z",
+  "updatedAt": "2026-12-23T06:46:53.020Z"
 }

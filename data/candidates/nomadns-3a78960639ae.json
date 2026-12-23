@@ -14,9 +14,7 @@
   "evidenceUrls": [
     "https://nomadns.net"
   ],
-  "status": "verified",
-  "discoveredAt": "2026-12-22T07:11:56.939Z",
-  "updatedAt": "2026-12-22T07:11:56.939Z",
-  "lastVerified": "2026-12-22T08:49:22.581Z",
-  "qualityScore": 52
+  "status": "discovered",
+  "discoveredAt": "2026-12-23T06:46:53.029Z",
+  "updatedAt": "2026-12-23T06:46:53.029Z"
 }

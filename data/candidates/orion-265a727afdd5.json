@@ -29,13 +29,11 @@
   "freeTierLimitations": [],
   "githubStars": 2,
   "githubForks": 0,
-  "lastRepositoryUpdate": "2026-12-22T03:52:21Z",
+  "lastRepositoryUpdate": "2026-12-23T06:30:07Z",
   "evidenceUrls": [
     "https://github.com/concrete-sangminlee/orion"
   ],
-  "status": "verified",
-  "discoveredAt": "2026-12-22T07:11:58.413Z",
-  "updatedAt": "2026-12-22T07:11:58.413Z",
-  "lastVerified": "2026-12-22T08:50:25.412Z",
-  "qualityScore": 89
+  "status": "discovered",
+  "discoveredAt": "2026-12-23T06:46:54.974Z",
+  "updatedAt": "2026-12-23T06:46:54.974Z"
 }

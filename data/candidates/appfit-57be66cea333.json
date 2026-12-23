@@ -14,8 +14,7 @@
   "evidenceUrls": [
     "https://appfit.io"
   ],
-  "status": "rejected",
-  "discoveredAt": "2026-12-22T07:11:56.943Z",
-  "updatedAt": "2026-12-22T07:11:56.943Z",
-  "rejectionReason": "Canonical link unreachable; No license information provided. Public availability does not imply open source.; Ineligible classification: unknown"
+  "status": "discovered",
+  "discoveredAt": "2026-12-23T06:46:53.031Z",
+  "updatedAt": "2026-12-23T06:46:53.031Z"
 }

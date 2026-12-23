@@ -16,9 +16,8 @@
     "https://simplelogin.io/",
     "https://simplelogin.io"
   ],
-  "status": "rejected",
-  "discoveredAt": "2026-12-22T07:11:56.971Z",
-  "updatedAt": "2026-12-22T07:11:58.415Z",
-  "githubStars": 0,
-  "rejectionReason": "Canonical link unreachable; No license information provided. Public availability does not imply open source.; Ineligible classification: unknown"
+  "status": "discovered",
+  "discoveredAt": "2026-12-23T06:46:53.096Z",
+  "updatedAt": "2026-12-23T06:46:54.977Z",
+  "githubStars": 0
 }

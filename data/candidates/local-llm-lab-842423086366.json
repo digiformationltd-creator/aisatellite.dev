@@ -1,0 +1,37 @@
+{
+  "id": "local-llm-lab-842423086366",
+  "canonicalUrl": "https://github.com/youpi0214/local-llm-lab",
+  "name": "local-llm-lab",
+  "description": "An agent-guided toolkit for building, deploying, benchmarking, and maintaining your own local-first AI infrastructure. From hardware discovery to hybrid coding orchestration.",
+  "category": "local-llm",
+  "tags": [
+    "agent-orchestration",
+    "ai-agents",
+    "ai-infrastructure",
+    "benchmarking",
+    "coding-agents",
+    "hardware-discovery",
+    "hybrid-ai",
+    "llm-inference",
+    "llm-infrastructure",
+    "local-ai",
+    "local-llm",
+    "opencode",
+    "privacy-first",
+    "self-hosted"
+  ],
+  "repositoryUrl": "https://github.com/youpi0214/local-llm-lab",
+  "licenseSpdx": "Apache-2.0",
+  "licenseEvidenceUrl": "https://github.com/youpi0214/local-llm-lab/blob/main/LICENSE",
+  "freeClassification": "open_source",
+  "freeTierLimitations": [],
+  "githubStars": 51,
+  "githubForks": 3,
+  "lastRepositoryUpdate": "2026-12-23T06:27:44Z",
+  "evidenceUrls": [
+    "https://github.com/youpi0214/local-llm-lab"
+  ],
+  "status": "discovered",
+  "discoveredAt": "2026-12-23T06:46:54.411Z",
+  "updatedAt": "2026-12-23T06:46:54.411Z"
+}
