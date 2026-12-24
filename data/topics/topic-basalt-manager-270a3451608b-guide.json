@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-basalt-manager-270a3451608b-guide",
+  "title": "How to Deploy basalt-manager in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-basalt-manager-production",
+  "category": "local-llm",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for basalt-manager.",
+  "targetKeywords": [
+    "basalt-manager",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://github.com/AGS26/basalt-manager"
+  ],
+  "priorityScore": 88,
+  "contentGapRationale": "High developer demand for self-hosting basalt-manager with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2026-12-24T11:13:12.429Z"
+}

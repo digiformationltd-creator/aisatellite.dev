@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-spork-57c807992c5c-guide",
+  "title": "How to Deploy spork in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-spork-production",
+  "category": "local-llm",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for spork.",
+  "targetKeywords": [
+    "spork",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://github.com/bambash/spork"
+  ],
+  "priorityScore": 95,
+  "contentGapRationale": "High developer demand for self-hosting spork with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2026-12-24T11:13:12.436Z"
+}

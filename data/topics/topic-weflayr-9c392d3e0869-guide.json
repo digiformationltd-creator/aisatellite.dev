@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-weflayr-9c392d3e0869-guide",
+  "title": "How to Deploy Weflayr in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-weflayr-production",
+  "category": "free-tools",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for Weflayr.",
+  "targetKeywords": [
+    "Weflayr",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://weflayr.com/"
+  ],
+  "priorityScore": 62,
+  "contentGapRationale": "High developer demand for self-hosting Weflayr with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2026-12-24T11:13:12.440Z"
+}

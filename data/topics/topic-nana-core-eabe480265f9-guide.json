@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-nana-core-eabe480265f9-guide",
+  "title": "How to Deploy nana-core in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-nana-core-production",
+  "category": "local-llm",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for nana-core.",
+  "targetKeywords": [
+    "nana-core",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://github.com/Broken-Steel-Scavs/nana-core"
+  ],
+  "priorityScore": 95,
+  "contentGapRationale": "High developer demand for self-hosting nana-core with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2026-12-24T11:13:12.434Z"
+}

@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-rokid-agentic-workflow-44b6c136f2d7-guide",
+  "title": "How to Deploy Rokid-agentic-workflow in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-rokid-agentic-workflow-production",
+  "category": "ai-coding",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for Rokid-agentic-workflow.",
+  "targetKeywords": [
+    "Rokid-agentic-workflow",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://github.com/MagicKidd/Rokid-agentic-workflow"
+  ],
+  "priorityScore": 85,
+  "contentGapRationale": "High developer demand for self-hosting Rokid-agentic-workflow with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2026-12-24T11:13:12.435Z"
+}
