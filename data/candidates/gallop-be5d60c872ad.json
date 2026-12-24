@@ -1,0 +1,38 @@
+{
+  "id": "gallop-be5d60c872ad",
+  "canonicalUrl": "https://github.com/zh30/gallop",
+  "name": "gallop",
+  "description": "Pure-Rust + hand-written Metal 4 local LLM engine & native GPUI macOS app for Qwen4-35B-A3B and Inkling-2-Mini — built for Claude Code & Pi Agent on Apple Silicon.",
+  "category": "local-llm",
+  "tags": [
+    "anthropic-api",
+    "apple-silicon",
+    "claude-code",
+    "deltanet",
+    "gpui",
+    "llm",
+    "llm-inference",
+    "local-llm",
+    "macos",
+    "metal",
+    "moe",
+    "pi-agent",
+    "qwen4",
+    "rust",
+    "speculative-decoding"
+  ],
+  "repositoryUrl": "https://github.com/zh30/gallop",
+  "licenseSpdx": "Apache-2.0",
+  "licenseEvidenceUrl": "https://github.com/zh30/gallop/blob/main/LICENSE",
+  "freeClassification": "open_source",
+  "freeTierLimitations": [],
+  "githubStars": 0,
+  "githubForks": 0,
+  "lastRepositoryUpdate": "2026-12-24T06:46:09Z",
+  "evidenceUrls": [
+    "https://github.com/zh30/gallop"
+  ],
+  "status": "discovered",
+  "discoveredAt": "2026-12-24T06:55:16.550Z",
+  "updatedAt": "2026-12-24T06:55:16.550Z"
+}

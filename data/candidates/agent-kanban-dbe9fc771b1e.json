@@ -1,0 +1,39 @@
+{
+  "id": "agent-kanban-dbe9fc771b1e",
+  "canonicalUrl": "https://github.com/nickfast2025/agent-kanban",
+  "name": "agent-kanban",
+  "description": "A local Codex assistant for reasoning effort recommendations, cross-chat topic timelines and token usage. Codex 助手 · 模型换挡建议 · 聊天脉络 · 按对话或主题复盘用量",
+  "category": "ai-coding",
+  "tags": [
+    "agent-kanban",
+    "ai-coding",
+    "chat-history",
+    "codex",
+    "codex-assistant",
+    "codex-cli",
+    "coding-agents",
+    "conversation-history",
+    "developer-tools",
+    "kanban",
+    "local-first",
+    "openai-codex",
+    "python",
+    "reasoning-effort",
+    "token-usage",
+    "topic-tracking"
+  ],
+  "repositoryUrl": "https://github.com/nickfast2025/agent-kanban",
+  "officialUrl": "https://nickfast2025.github.io/agent-kanban/",
+  "documentationUrl": "https://nickfast2025.github.io/agent-kanban/",
+  "freeClassification": "unknown",
+  "freeTierLimitations": [],
+  "githubStars": 0,
+  "githubForks": 0,
+  "lastRepositoryUpdate": "2026-12-24T06:34:48Z",
+  "evidenceUrls": [
+    "https://github.com/nickfast2025/agent-kanban"
+  ],
+  "status": "discovered",
+  "discoveredAt": "2026-12-24T06:55:17.031Z",
+  "updatedAt": "2026-12-24T06:55:17.031Z"
+}

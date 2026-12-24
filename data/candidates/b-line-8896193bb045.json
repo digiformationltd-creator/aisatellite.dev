@@ -1,0 +1,39 @@
+{
+  "id": "b-line-8896193bb045",
+  "canonicalUrl": "https://github.com/nxtlvlyt/b-line",
+  "name": "b-line",
+  "description": "B-Line: High-throughput local LLM inference for Intel Arc Pro B70/B65/B60 (Muse-Glimmer 1.5, Qwen4, Qwen3.8, DeepSeek, NemoChonk).",
+  "category": "local-llm",
+  "tags": [
+    "arc-pro-b70",
+    "battlemage",
+    "dblaze",
+    "dflash",
+    "gguf",
+    "intel-arc",
+    "llm-inference",
+    "local-ai",
+    "muse-glimmer",
+    "nemochonk",
+    "qwen4",
+    "speculative-decoding",
+    "sycl",
+    "xenithium"
+  ],
+  "repositoryUrl": "https://github.com/nxtlvlyt/b-line",
+  "officialUrl": "https://huggingface.co/nxtlvltech",
+  "documentationUrl": "https://huggingface.co/nxtlvltech",
+  "licenseSpdx": "Apache-2.0",
+  "licenseEvidenceUrl": "https://github.com/nxtlvlyt/b-line/blob/main/LICENSE",
+  "freeClassification": "open_source",
+  "freeTierLimitations": [],
+  "githubStars": 127,
+  "githubForks": 33,
+  "lastRepositoryUpdate": "2026-12-24T06:19:57Z",
+  "evidenceUrls": [
+    "https://github.com/nxtlvlyt/b-line"
+  ],
+  "status": "discovered",
+  "discoveredAt": "2026-12-24T06:55:16.550Z",
+  "updatedAt": "2026-12-24T06:55:16.550Z"
+}
