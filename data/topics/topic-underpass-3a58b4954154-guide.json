@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-underpass-3a58b4954154-guide",
+  "title": "How to Deploy Underpass in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-underpass-production",
+  "category": "free-tools",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for Underpass.",
+  "targetKeywords": [
+    "Underpass",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://getunderpass.com/"
+  ],
+  "priorityScore": 62,
+  "contentGapRationale": "High developer demand for self-hosting Underpass with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2026-12-25T11:22:22.599Z"
+}

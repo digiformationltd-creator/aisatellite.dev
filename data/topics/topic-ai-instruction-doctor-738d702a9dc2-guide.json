@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-ai-instruction-doctor-738d702a9dc2-guide",
+  "title": "How to Deploy ai-instruction-doctor in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-ai-instruction-doctor-production",
+  "category": "ai-coding",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for ai-instruction-doctor.",
+  "targetKeywords": [
+    "ai-instruction-doctor",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://github.com/MrZ2026/ai-instruction-doctor"
+  ],
+  "priorityScore": 88,
+  "contentGapRationale": "High developer demand for self-hosting ai-instruction-doctor with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2026-12-25T11:22:22.594Z"
+}

@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-qalt-c3d4ee8512b7-guide",
+  "title": "How to Deploy QALT in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-qalt-production",
+  "category": "local-llm",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for QALT.",
+  "targetKeywords": [
+    "QALT",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://github.com/kea9997/QALT"
+  ],
+  "priorityScore": 88,
+  "contentGapRationale": "High developer demand for self-hosting QALT with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2026-12-25T11:22:22.597Z"
+}

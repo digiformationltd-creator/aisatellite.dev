@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-splashboard-b63a85cbf1f1-guide",
+  "title": "How to Deploy splashboard in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-splashboard-production",
+  "category": "local-llm",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for splashboard.",
+  "targetKeywords": [
+    "splashboard",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://github.com/arnavprabhu/splashboard"
+  ],
+  "priorityScore": 95,
+  "contentGapRationale": "High developer demand for self-hosting splashboard with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2026-12-25T11:22:22.598Z"
+}

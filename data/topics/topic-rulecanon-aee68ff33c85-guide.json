@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-rulecanon-aee68ff33c85-guide",
+  "title": "How to Deploy rulecanon in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-rulecanon-production",
+  "category": "ai-coding",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for rulecanon.",
+  "targetKeywords": [
+    "rulecanon",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://github.com/emmy470/rulecanon"
+  ],
+  "priorityScore": 88,
+  "contentGapRationale": "High developer demand for self-hosting rulecanon with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2026-12-25T11:22:22.597Z"
+}

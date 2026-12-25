@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-miyori-24ff3be03de1-guide",
+  "title": "How to Deploy Miyori in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-miyori-production",
+  "category": "local-llm",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for Miyori.",
+  "targetKeywords": [
+    "Miyori",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://github.com/sayomiyori/Miyori"
+  ],
+  "priorityScore": 95,
+  "contentGapRationale": "High developer demand for self-hosting Miyori with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2026-12-25T11:22:22.596Z"
+}

@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-cmp100-100-unlock-0103e5845777-guide",
+  "title": "How to Deploy cmp100-100-unlock in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-cmp100-100-unlock-production",
+  "category": "local-llm",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for cmp100-100-unlock.",
+  "targetKeywords": [
+    "cmp100-100-unlock",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://github.com/6Robert123/cmp100-100-unlock"
+  ],
+  "priorityScore": 90,
+  "contentGapRationale": "High developer demand for self-hosting cmp100-100-unlock with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2026-12-25T11:22:22.594Z"
+}

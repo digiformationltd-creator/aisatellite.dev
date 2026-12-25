@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-sshsail-c0187631dba5-guide",
+  "title": "How to Deploy sshsail in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-sshsail-production",
+  "category": "ai-coding",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for sshsail.",
+  "targetKeywords": [
+    "sshsail",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://github.com/zatxm/sshsail"
+  ],
+  "priorityScore": 74,
+  "contentGapRationale": "High developer demand for self-hosting sshsail with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2026-12-25T11:22:22.598Z"
+}

@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-lucy-engine-dc59689e0b91-guide",
+  "title": "How to Deploy lucy-engine in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-lucy-engine-production",
+  "category": "local-llm",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for lucy-engine.",
+  "targetKeywords": [
+    "lucy-engine",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://github.com/lucy-labs/lucy-engine"
+  ],
+  "priorityScore": 88,
+  "contentGapRationale": "High developer demand for self-hosting lucy-engine with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2026-12-25T11:22:22.596Z"
+}

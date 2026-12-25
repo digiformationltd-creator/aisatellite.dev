@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-llm-inference-latency-index-2026-f1c8250bb5dc-guide",
+  "title": "How to Deploy llm-inference-latency-index-2026 in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-llm-inference-latency-index-2026-production",
+  "category": "local-llm",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for llm-inference-latency-index-2026.",
+  "targetKeywords": [
+    "llm-inference-latency-index-2026",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://github.com/99plug/llm-inference-latency-index-2026"
+  ],
+  "priorityScore": 85,
+  "contentGapRationale": "High developer demand for self-hosting llm-inference-latency-index-2026 with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2026-12-25T11:22:22.596Z"
+}

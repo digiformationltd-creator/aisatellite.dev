@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-xip-nz-513f11573f76-guide",
+  "title": "How to Deploy xip.nz in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-xip-nz-production",
+  "category": "free-tools",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for xip.nz.",
+  "targetKeywords": [
+    "xip.nz",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://xip.nz/"
+  ],
+  "priorityScore": 62,
+  "contentGapRationale": "High developer demand for self-hosting xip.nz with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2026-12-25T11:22:22.599Z"
+}

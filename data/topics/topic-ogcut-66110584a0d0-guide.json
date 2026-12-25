@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-ogcut-66110584a0d0-guide",
+  "title": "How to Deploy ogcut in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-ogcut-production",
+  "category": "free-tools",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for ogcut.",
+  "targetKeywords": [
+    "ogcut",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://ogcut.rjdp.space"
+  ],
+  "priorityScore": 62,
+  "contentGapRationale": "High developer demand for self-hosting ogcut with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2026-12-25T11:22:22.596Z"
+}

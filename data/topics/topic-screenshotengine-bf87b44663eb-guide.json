@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-screenshotengine-bf87b44663eb-guide",
+  "title": "How to Deploy ScreenshotEngine in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-screenshotengine-production",
+  "category": "free-tools",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for ScreenshotEngine.",
+  "targetKeywords": [
+    "ScreenshotEngine",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://www.screenshotengine.com"
+  ],
+  "priorityScore": 62,
+  "contentGapRationale": "High developer demand for self-hosting ScreenshotEngine with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2026-12-25T11:22:22.597Z"
+}

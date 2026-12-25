@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-yugabytedb-amp-aka-aeon-cd673a61d73a-guide",
+  "title": "How to Deploy YugabyteDB AMP (aka Aeon) in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-yugabytedb-amp-aka-aeon--production",
+  "category": "free-tools",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for YugabyteDB AMP (aka Aeon).",
+  "targetKeywords": [
+    "YugabyteDB AMP (aka Aeon)",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://docs.yugabyte.com/stable/yugabyte-cloud/serverless/"
+  ],
+  "priorityScore": 62,
+  "contentGapRationale": "High developer demand for self-hosting YugabyteDB AMP (aka Aeon) with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2026-12-25T11:22:22.599Z"
+}
