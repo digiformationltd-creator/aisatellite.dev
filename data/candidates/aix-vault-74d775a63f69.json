@@ -32,13 +32,11 @@
   "freeTierLimitations": [],
   "githubStars": 0,
   "githubForks": 0,
-  "lastRepositoryUpdate": "2026-12-17T04:43:32Z",
+  "lastRepositoryUpdate": "2026-12-24T08:24:05Z",
   "evidenceUrls": [
     "https://github.com/hariharan-uiux/aix-vault"
   ],
-  "status": "verified",
-  "discoveredAt": "2026-12-21T06:39:55.717Z",
-  "updatedAt": "2026-12-21T06:39:55.717Z",
-  "lastVerified": "2026-12-22T08:34:56.768Z",
-  "qualityScore": 75
+  "status": "discovered",
+  "discoveredAt": "2026-12-25T07:14:17.236Z",
+  "updatedAt": "2026-12-25T07:14:17.236Z"
 }

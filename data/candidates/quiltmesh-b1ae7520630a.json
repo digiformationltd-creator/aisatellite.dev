@@ -1,0 +1,32 @@
+{
+  "id": "quiltmesh-b1ae7520630a",
+  "canonicalUrl": "https://github.com/kdsmith18542/quiltmesh",
+  "name": "quiltmesh",
+  "description": "Desktop app and peer-to-peer network for running open AI models on home PCs and laptops: verified downloads, private Local mode, opt-in Shared mode with capped donor slices; no token, no paywall.",
+  "category": "local-llm",
+  "tags": [
+    "distributed-ai",
+    "golang",
+    "llama-cpp",
+    "llm-inference",
+    "peer-to-peer",
+    "quiltmesh",
+    "tauri"
+  ],
+  "repositoryUrl": "https://github.com/kdsmith18542/quiltmesh",
+  "officialUrl": "https://quiltmesh.com",
+  "documentationUrl": "https://quiltmesh.com",
+  "licenseSpdx": "AGPL-3.0",
+  "licenseEvidenceUrl": "https://github.com/kdsmith18542/quiltmesh/blob/main/LICENSE",
+  "freeClassification": "open_source",
+  "freeTierLimitations": [],
+  "githubStars": 0,
+  "githubForks": 0,
+  "lastRepositoryUpdate": "2026-12-25T07:11:40Z",
+  "evidenceUrls": [
+    "https://github.com/kdsmith18542/quiltmesh"
+  ],
+  "status": "discovered",
+  "discoveredAt": "2026-12-25T07:14:17.666Z",
+  "updatedAt": "2026-12-25T07:14:17.666Z"
+}

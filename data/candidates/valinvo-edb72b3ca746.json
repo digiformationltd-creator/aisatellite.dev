@@ -1,0 +1,20 @@
+{
+  "id": "valinvo-edb72b3ca746",
+  "canonicalUrl": "https://valinvo.bmk-hub.com/",
+  "name": "Valinvo",
+  "description": "API that creates and validates XRechnung, ZUGFeRD / Factur-X and Peppol BIS invoices. Free for 100 documents a month with a free key, or 2 invoices a day without a key.",
+  "category": "free-tools",
+  "tags": [
+    "free-tools",
+    "free-for-dev"
+  ],
+  "officialUrl": "https://valinvo.bmk-hub.com",
+  "freeClassification": "unknown",
+  "freeTierLimitations": [],
+  "evidenceUrls": [
+    "https://valinvo.bmk-hub.com"
+  ],
+  "status": "discovered",
+  "discoveredAt": "2026-12-25T07:14:16.697Z",
+  "updatedAt": "2026-12-25T07:14:16.697Z"
+}

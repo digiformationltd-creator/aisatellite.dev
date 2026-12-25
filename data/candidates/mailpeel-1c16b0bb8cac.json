@@ -1,0 +1,20 @@
+{
+  "id": "mailpeel-1c16b0bb8cac",
+  "canonicalUrl": "https://mailpeel.com/",
+  "name": "MailPeel",
+  "description": "AI email parser that turns forwarded emails into structured JSON for webhooks, Google Sheets, CSV, REST API, and MCP. Free tier includes 50 emails/month, 2 parsers, 1 Google Sheet, and 2 read-only API keys, no credit card required.",
+  "category": "free-tools",
+  "tags": [
+    "free-tools",
+    "free-for-dev"
+  ],
+  "officialUrl": "https://mailpeel.com",
+  "freeClassification": "unknown",
+  "freeTierLimitations": [],
+  "evidenceUrls": [
+    "https://mailpeel.com"
+  ],
+  "status": "discovered",
+  "discoveredAt": "2026-12-25T07:14:16.696Z",
+  "updatedAt": "2026-12-25T07:14:16.696Z"
+}

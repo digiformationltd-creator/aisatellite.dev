@@ -1,0 +1,37 @@
+{
+  "id": "tok-proxy-1bf1c051a2a1",
+  "canonicalUrl": "https://github.com/Kevalgor12/tok-proxy",
+  "name": "tok-proxy",
+  "description": "tok: Trim Output, Keep what matters. It cuts the noise from command output (git, tests, npm, docker and more) before your AI coding assistant reads it, so you spend fewer input tokens. Works with Claude Code, Cursor, Antigravity and others. One local binary, no telemetry.",
+  "category": "ai-coding",
+  "tags": [
+    "ai-agents",
+    "ai-coding",
+    "antigravity",
+    "claude-code",
+    "cli",
+    "context-window",
+    "cursor",
+    "developer-tools",
+    "github-copilot",
+    "golang",
+    "llm",
+    "token-optimization",
+    "tokens",
+    "windsurf"
+  ],
+  "repositoryUrl": "https://github.com/Kevalgor12/tok-proxy",
+  "licenseSpdx": "MIT",
+  "licenseEvidenceUrl": "https://github.com/Kevalgor12/tok-proxy/blob/main/LICENSE",
+  "freeClassification": "open_source",
+  "freeTierLimitations": [],
+  "githubStars": 0,
+  "githubForks": 0,
+  "lastRepositoryUpdate": "2026-12-25T04:37:57Z",
+  "evidenceUrls": [
+    "https://github.com/Kevalgor12/tok-proxy"
+  ],
+  "status": "discovered",
+  "discoveredAt": "2026-12-25T07:14:18.112Z",
+  "updatedAt": "2026-12-25T07:14:18.112Z"
+}

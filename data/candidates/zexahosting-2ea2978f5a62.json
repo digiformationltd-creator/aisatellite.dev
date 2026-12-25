@@ -1,0 +1,20 @@
+{
+  "id": "zexahosting-2ea2978f5a62",
+  "canonicalUrl": "https://zexahost.org/",
+  "name": "ZexaHosting",
+  "description": "Deploy Python or Node.js applications on a Swiss infrastructure for absolutely free, no credit card needed. The free tier gives you 0.25vCPU 256MiB RAM and 2GiB Storage, perfect for a simple bot. If we see interest, we will release paid plans as well. One app per user, suspended after 7 days turned off.",
+  "category": "free-tools",
+  "tags": [
+    "free-tools",
+    "free-for-dev"
+  ],
+  "officialUrl": "https://zexahost.org",
+  "freeClassification": "unknown",
+  "freeTierLimitations": [],
+  "evidenceUrls": [
+    "https://zexahost.org"
+  ],
+  "status": "discovered",
+  "discoveredAt": "2026-12-25T07:14:16.707Z",
+  "updatedAt": "2026-12-25T07:14:16.707Z"
+}
