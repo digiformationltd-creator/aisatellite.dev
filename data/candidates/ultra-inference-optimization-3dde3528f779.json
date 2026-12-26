@@ -1,0 +1,32 @@
+{
+  "id": "ultra-inference-optimization-3dde3528f779",
+  "canonicalUrl": "https://github.com/michael-berardi/ultra-inference-optimization",
+  "name": "ultra-inference-optimization",
+  "description": "Find local AI speedups that survive a second test. Reject gains caused by measurement drift, cached prompts or failed answer checks.",
+  "category": "local-llm",
+  "tags": [
+    "benchmarking",
+    "cli",
+    "llama-cpp",
+    "llm-inference",
+    "local-llm",
+    "performance-tuning",
+    "python"
+  ],
+  "repositoryUrl": "https://github.com/michael-berardi/ultra-inference-optimization",
+  "officialUrl": "https://paretocybernetics.com/projects/ultra-inference-optimization/",
+  "documentationUrl": "https://paretocybernetics.com/projects/ultra-inference-optimization/",
+  "licenseSpdx": "MIT",
+  "licenseEvidenceUrl": "https://github.com/michael-berardi/ultra-inference-optimization/blob/main/LICENSE",
+  "freeClassification": "open_source",
+  "freeTierLimitations": [],
+  "githubStars": 0,
+  "githubForks": 0,
+  "lastRepositoryUpdate": "2026-12-26T06:25:03Z",
+  "evidenceUrls": [
+    "https://github.com/michael-berardi/ultra-inference-optimization"
+  ],
+  "status": "discovered",
+  "discoveredAt": "2026-12-26T06:53:22.805Z",
+  "updatedAt": "2026-12-26T06:53:22.805Z"
+}

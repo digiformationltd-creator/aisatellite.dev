@@ -1,0 +1,30 @@
+{
+  "id": "pcore-infer-ce8e52900b33",
+  "canonicalUrl": "https://github.com/Burimuri/pcore-infer",
+  "name": "pcore-infer",
+  "description": "Local GGUF LLM chat in C++20 powered by llama.cpp with N-gram drafting and streaming API, plus a standalone zero-dependency AVX2 CPU inference engine.",
+  "category": "local-llm",
+  "tags": [
+    "avx2",
+    "cpp20",
+    "cpu-inference",
+    "gguf",
+    "llama-cpp",
+    "llm-inference",
+    "speculative-decoding"
+  ],
+  "repositoryUrl": "https://github.com/Burimuri/pcore-infer",
+  "licenseSpdx": "MIT",
+  "licenseEvidenceUrl": "https://github.com/Burimuri/pcore-infer/blob/main/LICENSE",
+  "freeClassification": "open_source",
+  "freeTierLimitations": [],
+  "githubStars": 0,
+  "githubForks": 0,
+  "lastRepositoryUpdate": "2026-12-26T05:45:25Z",
+  "evidenceUrls": [
+    "https://github.com/Burimuri/pcore-infer"
+  ],
+  "status": "discovered",
+  "discoveredAt": "2026-12-26T06:53:22.805Z",
+  "updatedAt": "2026-12-26T06:53:22.805Z"
+}

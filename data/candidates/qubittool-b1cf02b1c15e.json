@@ -35,13 +35,11 @@
   "freeTierLimitations": [],
   "githubStars": 7,
   "githubForks": 1,
-  "lastRepositoryUpdate": "2026-12-13T13:30:38Z",
+  "lastRepositoryUpdate": "2026-12-26T06:24:00Z",
   "evidenceUrls": [
     "https://github.com/qubittool/qubittool"
   ],
-  "status": "verified",
-  "discoveredAt": "2026-12-16T11:59:22.426Z",
-  "updatedAt": "2026-12-16T11:59:22.426Z",
-  "lastVerified": "2026-12-22T08:52:54.692Z",
-  "qualityScore": 89
+  "status": "discovered",
+  "discoveredAt": "2026-12-26T06:53:22.398Z",
+  "updatedAt": "2026-12-26T06:53:22.398Z"
 }

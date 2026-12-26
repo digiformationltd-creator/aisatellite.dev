@@ -32,13 +32,11 @@
   "freeTierLimitations": [],
   "githubStars": 4,
   "githubForks": 0,
-  "lastRepositoryUpdate": "2026-12-22T06:48:20Z",
+  "lastRepositoryUpdate": "2026-12-26T05:37:59Z",
   "evidenceUrls": [
     "https://github.com/statefullm/lim"
   ],
-  "status": "verified",
-  "discoveredAt": "2026-12-22T07:11:57.984Z",
-  "updatedAt": "2026-12-22T07:11:57.984Z",
-  "lastVerified": "2026-12-22T08:46:23.065Z",
-  "qualityScore": 78
+  "status": "discovered",
+  "discoveredAt": "2026-12-26T06:53:22.805Z",
+  "updatedAt": "2026-12-26T06:53:22.805Z"
 }

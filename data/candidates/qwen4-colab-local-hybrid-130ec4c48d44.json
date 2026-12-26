@@ -1,0 +1,31 @@
+{
+  "id": "qwen4-colab-local-hybrid-130ec4c48d44",
+  "canonicalUrl": "https://github.com/jun9100/qwen4-colab-local-hybrid",
+  "name": "qwen4-colab-local-hybrid",
+  "description": "Production-tested Qwen4-35B-A3B NVFP4 self-hosting guide, Basalt/Basalt-Ada tuning recipes (Colab L4 24GB + RTX 5060 Ti 16GB), and sanitized templates",
+  "category": "local-llm",
+  "tags": [
+    "basalt",
+    "basalt-ada",
+    "google-colab",
+    "llm-inference",
+    "nvfp4",
+    "qwen4",
+    "rtx-5060-ti",
+    "self-hosted"
+  ],
+  "repositoryUrl": "https://github.com/jun9100/qwen4-colab-local-hybrid",
+  "licenseSpdx": "MIT",
+  "licenseEvidenceUrl": "https://github.com/jun9100/qwen4-colab-local-hybrid/blob/main/LICENSE",
+  "freeClassification": "open_source",
+  "freeTierLimitations": [],
+  "githubStars": 0,
+  "githubForks": 0,
+  "lastRepositoryUpdate": "2026-12-26T05:50:08Z",
+  "evidenceUrls": [
+    "https://github.com/jun9100/qwen4-colab-local-hybrid"
+  ],
+  "status": "discovered",
+  "discoveredAt": "2026-12-26T06:53:22.805Z",
+  "updatedAt": "2026-12-26T06:53:22.805Z"
+}

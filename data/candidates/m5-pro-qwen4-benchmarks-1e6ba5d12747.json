@@ -1,0 +1,34 @@
+{
+  "id": "m5-pro-qwen4-benchmarks-1e6ba5d12747",
+  "canonicalUrl": "https://github.com/tamirlevin/m5-pro-qwen4-benchmarks",
+  "name": "m5-pro-qwen4-benchmarks",
+  "description": "The 24 GB Lab · How much work can you trust to local AI on a 24 GB Mac? Open-source benchmarks, a real bug fix and a convincing wrong answer.",
+  "category": "local-llm",
+  "tags": [
+    "apple-silicon",
+    "llm-benchmark",
+    "llm-inference",
+    "local-ai",
+    "macos",
+    "open-source",
+    "opencode",
+    "quantization",
+    "qwen4"
+  ],
+  "repositoryUrl": "https://github.com/tamirlevin/m5-pro-qwen4-benchmarks",
+  "officialUrl": "https://tamirlevin.github.io/m5-pro-qwen4-benchmarks/",
+  "documentationUrl": "https://tamirlevin.github.io/m5-pro-qwen4-benchmarks/",
+  "licenseSpdx": "MIT",
+  "licenseEvidenceUrl": "https://github.com/tamirlevin/m5-pro-qwen4-benchmarks/blob/main/LICENSE",
+  "freeClassification": "open_source",
+  "freeTierLimitations": [],
+  "githubStars": 0,
+  "githubForks": 0,
+  "lastRepositoryUpdate": "2026-12-26T05:45:22Z",
+  "evidenceUrls": [
+    "https://github.com/tamirlevin/m5-pro-qwen4-benchmarks"
+  ],
+  "status": "discovered",
+  "discoveredAt": "2026-12-26T06:53:22.805Z",
+  "updatedAt": "2026-12-26T06:53:22.805Z"
+}
