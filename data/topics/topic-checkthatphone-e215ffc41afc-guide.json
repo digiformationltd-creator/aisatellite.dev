@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-checkthatphone-e215ffc41afc-guide",
+  "title": "How to Deploy CheckThatPhone in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-checkthatphone-production",
+  "category": "free-tools",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for CheckThatPhone.",
+  "targetKeywords": [
+    "CheckThatPhone",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://checkthatphone.com"
+  ],
+  "priorityScore": 62,
+  "contentGapRationale": "High developer demand for self-hosting CheckThatPhone with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2026-12-26T10:51:01.659Z"
+}

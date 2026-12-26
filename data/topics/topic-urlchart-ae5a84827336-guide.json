@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-urlchart-ae5a84827336-guide",
+  "title": "How to Deploy UrlChart in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-urlchart-production",
+  "category": "free-tools",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for UrlChart.",
+  "targetKeywords": [
+    "UrlChart",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://urlchart.com"
+  ],
+  "priorityScore": 62,
+  "contentGapRationale": "High developer demand for self-hosting UrlChart with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2026-12-26T10:51:01.665Z"
+}

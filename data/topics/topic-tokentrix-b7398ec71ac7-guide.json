@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-tokentrix-b7398ec71ac7-guide",
+  "title": "How to Deploy tokentrix in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-tokentrix-production",
+  "category": "free-ai-tools",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for tokentrix.",
+  "targetKeywords": [
+    "tokentrix",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://github.com/samarth2030/tokentrix"
+  ],
+  "priorityScore": 85,
+  "contentGapRationale": "High developer demand for self-hosting tokentrix with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2026-12-26T10:51:01.665Z"
+}

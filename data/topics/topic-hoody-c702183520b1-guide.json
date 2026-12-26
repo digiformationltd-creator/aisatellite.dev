@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-hoody-c702183520b1-guide",
+  "title": "How to Deploy Hoody in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-hoody-production",
+  "category": "free-tools",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for Hoody.",
+  "targetKeywords": [
+    "Hoody",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://hoody.com/"
+  ],
+  "priorityScore": 62,
+  "contentGapRationale": "High developer demand for self-hosting Hoody with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2026-12-26T10:51:01.661Z"
+}

@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-dayglance-16756518b9f5-guide",
+  "title": "How to Deploy dayGLANCE in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-dayglance-production",
+  "category": "free-tools",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for dayGLANCE.",
+  "targetKeywords": [
+    "dayGLANCE",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://www.glance-apps.com/apps/dayglance"
+  ],
+  "priorityScore": 62,
+  "contentGapRationale": "High developer demand for self-hosting dayGLANCE with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2026-12-26T10:51:01.660Z"
+}
