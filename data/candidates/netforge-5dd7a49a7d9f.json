@@ -1,0 +1,37 @@
+{
+  "id": "netforge-5dd7a49a7d9f",
+  "canonicalUrl": "https://github.com/emonney/NetForge",
+  "name": "NetForge",
+  "description": "The AI-ready ASP.NET Core 10 + React 19 starter for line-of-business apps — auth, RBAC, a server-driven DataGrid, theming, and i18n/RTL. Beautiful out of the box, and architected so both you and an AI assistant can extend it with ease. Free & MIT",
+  "category": "ai-coding",
+  "tags": [
+    "ai-coding",
+    "aspnet-core",
+    "boilerplate",
+    "dotnet",
+    "line-of-business",
+    "rbac",
+    "react",
+    "shadcn-ui",
+    "starter-template",
+    "tailwindcss",
+    "typescript",
+    "vite"
+  ],
+  "repositoryUrl": "https://github.com/emonney/NetForge",
+  "officialUrl": "https://netforge.ebenmonney.com",
+  "documentationUrl": "https://netforge.ebenmonney.com",
+  "licenseSpdx": "MIT",
+  "licenseEvidenceUrl": "https://github.com/emonney/NetForge/blob/main/LICENSE",
+  "freeClassification": "open_source",
+  "freeTierLimitations": [],
+  "githubStars": 5,
+  "githubForks": 0,
+  "lastRepositoryUpdate": "2026-12-27T02:53:40Z",
+  "evidenceUrls": [
+    "https://github.com/emonney/NetForge"
+  ],
+  "status": "discovered",
+  "discoveredAt": "2026-12-27T06:45:25.300Z",
+  "updatedAt": "2026-12-27T06:45:25.300Z"
+}

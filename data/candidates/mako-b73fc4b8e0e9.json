@@ -1,0 +1,33 @@
+{
+  "id": "mako-b73fc4b8e0e9",
+  "canonicalUrl": "https://github.com/vibeinging/mako",
+  "name": "mako",
+  "description": "Mako — macOS local AI model gateway (Keychain AES-GCM, Anthropic/OpenAI SSE bridge) and Apple Silicon Metal 4 inference engine (MoE paging, REAP pruning, MTP/DFlash2 speculative decoding)",
+  "category": "local-llm",
+  "tags": [
+    "ai-gateway",
+    "apple-silicon",
+    "claude-code",
+    "gguf",
+    "llm-inference",
+    "macos",
+    "mcp",
+    "metal",
+    "moe",
+    "speculative-decoding"
+  ],
+  "repositoryUrl": "https://github.com/vibeinging/mako",
+  "licenseSpdx": "MIT",
+  "licenseEvidenceUrl": "https://github.com/vibeinging/mako/blob/main/LICENSE",
+  "freeClassification": "open_source",
+  "freeTierLimitations": [],
+  "githubStars": 1,
+  "githubForks": 0,
+  "lastRepositoryUpdate": "2026-12-27T06:04:57Z",
+  "evidenceUrls": [
+    "https://github.com/vibeinging/mako"
+  ],
+  "status": "discovered",
+  "discoveredAt": "2026-12-27T06:45:24.921Z",
+  "updatedAt": "2026-12-27T06:45:24.921Z"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "ai-max-395-77b10ee08cf6",
+  "canonicalUrl": "https://github.com/zhuxiangwei/AI-MAX-395",
+  "name": "AI-MAX-395",
+  "description": "Local LLM and video generation on AMD Ryzen AI Max+ 395 (128 GB unified memory). Measured notes, not a tutorial.",
+  "category": "local-llm",
+  "tags": [
+    "amd",
+    "benchmark",
+    "llm-inference",
+    "local-llm",
+    "rocm",
+    "strix-halo",
+    "unified-memory"
+  ],
+  "repositoryUrl": "https://github.com/zhuxiangwei/AI-MAX-395",
+  "licenseSpdx": "MIT",
+  "licenseEvidenceUrl": "https://github.com/zhuxiangwei/AI-MAX-395/blob/main/LICENSE",
+  "freeClassification": "open_source",
+  "freeTierLimitations": [],
+  "githubStars": 0,
+  "githubForks": 0,
+  "lastRepositoryUpdate": "2026-12-27T05:32:38Z",
+  "evidenceUrls": [
+    "https://github.com/zhuxiangwei/AI-MAX-395"
+  ],
+  "status": "discovered",
+  "discoveredAt": "2026-12-27T06:45:24.921Z",
+  "updatedAt": "2026-12-27T06:45:24.921Z"
+}

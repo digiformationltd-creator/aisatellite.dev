@@ -25,15 +25,13 @@
   "licenseEvidenceUrl": "https://github.com/gpustack/genie/blob/main/LICENSE",
   "freeClassification": "open_source",
   "freeTierLimitations": [],
-  "githubStars": 8,
-  "githubForks": 0,
-  "lastRepositoryUpdate": "2026-12-09T12:08:52Z",
+  "githubStars": 12,
+  "githubForks": 2,
+  "lastRepositoryUpdate": "2026-12-27T06:35:59Z",
   "evidenceUrls": [
     "https://github.com/gpustack/genie"
   ],
-  "status": "verified",
-  "discoveredAt": "2026-12-09T12:11:23.171Z",
-  "updatedAt": "2026-12-09T12:11:23.171Z",
-  "lastVerified": "2026-12-22T08:42:38.875Z",
-  "qualityScore": 78
+  "status": "discovered",
+  "discoveredAt": "2026-12-27T06:45:24.921Z",
+  "updatedAt": "2026-12-27T06:45:24.921Z"
 }
