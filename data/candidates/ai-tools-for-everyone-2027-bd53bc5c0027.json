@@ -29,7 +29,9 @@
   "evidenceUrls": [
     "https://github.com/SujanPurkait/AI-Tools-For-Everyone-2027"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-28T07:36:43.634Z",
-  "updatedAt": "2026-12-28T07:36:43.634Z"
+  "updatedAt": "2026-12-28T07:36:43.634Z",
+  "lastVerified": "2026-12-28T09:28:44.316Z",
+  "qualityScore": 89
 }

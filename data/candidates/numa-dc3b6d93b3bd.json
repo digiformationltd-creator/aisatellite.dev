@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://numa.rs/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-28T07:36:43.018Z",
-  "updatedAt": "2026-12-28T07:36:43.018Z"
+  "updatedAt": "2026-12-28T07:36:43.018Z",
+  "lastVerified": "2026-12-28T09:42:58.875Z",
+  "qualityScore": 52
 }

@@ -33,7 +33,9 @@
   "evidenceUrls": [
     "https://github.com/nickfast2025/agent-kanban"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-24T06:55:17.031Z",
-  "updatedAt": "2026-12-24T06:55:17.031Z"
+  "updatedAt": "2026-12-24T06:55:17.031Z",
+  "lastVerified": "2026-12-28T09:28:35.097Z",
+  "qualityScore": 75
 }

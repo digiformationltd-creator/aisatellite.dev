@@ -22,7 +22,9 @@
   "evidenceUrls": [
     "https://github.com/ITERFORM/Limbo"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-27T06:45:24.921Z",
-  "updatedAt": "2026-12-27T06:45:24.921Z"
+  "updatedAt": "2026-12-27T06:45:24.921Z",
+  "lastVerified": "2026-12-28T09:40:09.026Z",
+  "qualityScore": 64
 }

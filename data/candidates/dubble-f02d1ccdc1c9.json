@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://dubble.so/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-28T07:36:42.969Z",
-  "updatedAt": "2026-12-28T07:36:42.969Z"
+  "updatedAt": "2026-12-28T07:36:42.969Z",
+  "lastVerified": "2026-12-28T09:33:51.308Z",
+  "qualityScore": 52
 }

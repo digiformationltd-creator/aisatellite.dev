@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://dacid99.gitlab.io/eonvelope"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-28T07:36:43.015Z",
-  "updatedAt": "2026-12-28T07:36:43.015Z"
+  "updatedAt": "2026-12-28T07:36:43.015Z",
+  "lastVerified": "2026-12-28T09:34:23.628Z",
+  "qualityScore": 52
 }

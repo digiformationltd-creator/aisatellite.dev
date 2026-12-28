@@ -24,7 +24,9 @@
   "evidenceUrls": [
     "https://github.com/Burimuri/pcore-infer"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-26T06:53:22.805Z",
-  "updatedAt": "2026-12-26T06:53:22.805Z"
+  "updatedAt": "2026-12-26T06:53:22.805Z",
+  "lastVerified": "2026-12-28T09:44:25.518Z",
+  "qualityScore": 78
 }

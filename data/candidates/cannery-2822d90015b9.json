@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://cannery.app"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-28T07:36:43.020Z",
-  "updatedAt": "2026-12-28T07:36:43.020Z"
+  "updatedAt": "2026-12-28T07:36:43.020Z",
+  "lastVerified": "2026-12-28T09:30:51.647Z",
+  "qualityScore": 52
 }

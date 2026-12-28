@@ -23,7 +23,9 @@
   "evidenceUrls": [
     "https://github.com/mqasimca/inferwhy"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-23T06:46:54.411Z",
-  "updatedAt": "2026-12-23T06:46:54.411Z"
+  "updatedAt": "2026-12-23T06:46:54.411Z",
+  "lastVerified": "2026-12-28T09:38:23.023Z",
+  "qualityScore": 64
 }

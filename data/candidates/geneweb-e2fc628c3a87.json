@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://github.com/geneweb/geneweb/wiki"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-28T07:36:43.020Z",
-  "updatedAt": "2026-12-28T07:36:43.020Z"
+  "updatedAt": "2026-12-28T07:36:43.020Z",
+  "lastVerified": "2026-12-28T09:36:13.781Z",
+  "qualityScore": 55
 }

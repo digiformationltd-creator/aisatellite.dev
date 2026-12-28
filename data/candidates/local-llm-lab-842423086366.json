@@ -31,7 +31,9 @@
   "evidenceUrls": [
     "https://github.com/youpi0214/local-llm-lab"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-23T06:46:54.411Z",
-  "updatedAt": "2026-12-23T06:46:54.411Z"
+  "updatedAt": "2026-12-23T06:46:54.411Z",
+  "lastVerified": "2026-12-28T09:40:41.097Z",
+  "qualityScore": 80
 }

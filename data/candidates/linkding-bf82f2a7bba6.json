@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://linkding.link/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-28T07:36:43.015Z",
-  "updatedAt": "2026-12-28T07:36:43.015Z"
+  "updatedAt": "2026-12-28T07:36:43.015Z",
+  "lastVerified": "2026-12-28T09:40:13.780Z",
+  "qualityScore": 52
 }

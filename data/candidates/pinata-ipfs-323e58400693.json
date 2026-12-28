@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://pinata.cloud"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-28T07:36:42.980Z",
-  "updatedAt": "2026-12-28T07:36:42.980Z"
+  "updatedAt": "2026-12-28T07:36:42.980Z",
+  "lastVerified": "2026-12-28T09:44:48.912Z",
+  "qualityScore": 52
 }

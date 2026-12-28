@@ -1,0 +1,22 @@
+{
+  "id": "sable-1c100b8acb1b",
+  "canonicalUrl": "https://sable.moe/",
+  "name": "Sable",
+  "description": "An almost stable Matrix client with end-to-end encryption, spaces, threads, multiple accounts, and voice and video calls. ([Source Code](https://git.sable.moe/SableClient/sable-next/)) `AGPL-3.0` `Rust/Docker/deb`",
+  "category": "free-tools",
+  "tags": [
+    "free-tools",
+    "awesome-selfhosted"
+  ],
+  "officialUrl": "https://sable.moe/",
+  "freeClassification": "unknown",
+  "freeTierLimitations": [],
+  "evidenceUrls": [
+    "https://sable.moe/"
+  ],
+  "status": "verified",
+  "discoveredAt": "2026-12-28T07:36:43.016Z",
+  "updatedAt": "2026-12-28T07:36:43.016Z",
+  "lastVerified": "2026-12-28T09:46:58.985Z",
+  "qualityScore": 52
+}

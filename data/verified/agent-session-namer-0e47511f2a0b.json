@@ -1,0 +1,33 @@
+{
+  "id": "agent-session-namer-0e47511f2a0b",
+  "canonicalUrl": "https://github.com/wujiawei981174888-blip/agent-session-namer",
+  "name": "agent-session-namer",
+  "description": "Configurable session titles for desktop AI coding assistants",
+  "category": "ai-coding",
+  "tags": [
+    "ai-agents",
+    "ai-coding",
+    "antigravity",
+    "claude-code",
+    "codex",
+    "developer-tools",
+    "nodejs",
+    "session-management"
+  ],
+  "repositoryUrl": "https://github.com/wujiawei981174888-blip/agent-session-namer",
+  "licenseSpdx": "GPL-3.0",
+  "licenseEvidenceUrl": "https://github.com/wujiawei981174888-blip/agent-session-namer/blob/main/LICENSE",
+  "freeClassification": "open_source",
+  "freeTierLimitations": [],
+  "githubStars": 1,
+  "githubForks": 1,
+  "lastRepositoryUpdate": "2026-12-25T04:27:28Z",
+  "evidenceUrls": [
+    "https://github.com/wujiawei981174888-blip/agent-session-namer"
+  ],
+  "status": "verified",
+  "discoveredAt": "2026-12-25T07:14:18.112Z",
+  "updatedAt": "2026-12-25T07:14:18.112Z",
+  "lastVerified": "2026-12-28T09:28:35.678Z",
+  "qualityScore": 78
+}

@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://github.com/eitchtee/WYGIWYH"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-28T07:36:43.022Z",
-  "updatedAt": "2026-12-28T07:36:43.022Z"
+  "updatedAt": "2026-12-28T07:36:43.022Z",
+  "lastVerified": "2026-12-28T09:53:01.699Z",
+  "qualityScore": 55
 }

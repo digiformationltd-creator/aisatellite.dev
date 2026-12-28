@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://fmd-foss.org"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-28T07:36:43.020Z",
-  "updatedAt": "2026-12-28T07:36:43.020Z"
+  "updatedAt": "2026-12-28T07:36:43.020Z",
+  "lastVerified": "2026-12-28T09:35:26.549Z",
+  "qualityScore": 52
 }

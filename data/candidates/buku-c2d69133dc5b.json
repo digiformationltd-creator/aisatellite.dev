@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://github.com/jarun/Buku"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-28T07:36:43.015Z",
-  "updatedAt": "2026-12-28T07:36:43.015Z"
+  "updatedAt": "2026-12-28T07:36:43.015Z",
+  "lastVerified": "2026-12-28T09:30:39.104Z",
+  "qualityScore": 55
 }

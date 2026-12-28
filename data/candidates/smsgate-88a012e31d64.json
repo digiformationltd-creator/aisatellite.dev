@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://sms-gate.app"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-28T07:36:42.975Z",
-  "updatedAt": "2026-12-28T07:36:42.975Z"
+  "updatedAt": "2026-12-28T07:36:42.975Z",
+  "lastVerified": "2026-12-28T09:48:48.468Z",
+  "qualityScore": 52
 }

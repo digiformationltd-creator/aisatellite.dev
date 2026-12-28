@@ -31,7 +31,9 @@
   "evidenceUrls": [
     "https://github.com/Kevalgor12/tok-proxy"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-25T07:14:18.112Z",
-  "updatedAt": "2026-12-25T07:14:18.112Z"
+  "updatedAt": "2026-12-25T07:14:18.112Z",
+  "lastVerified": "2026-12-28T09:50:52.391Z",
+  "qualityScore": 78
 }

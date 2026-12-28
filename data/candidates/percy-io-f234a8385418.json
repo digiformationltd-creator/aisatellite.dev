@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://percy.io"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-28T07:36:42.970Z",
-  "updatedAt": "2026-12-28T07:36:42.970Z"
+  "updatedAt": "2026-12-28T07:36:42.970Z",
+  "lastVerified": "2026-12-28T09:44:31.969Z",
+  "qualityScore": 52
 }

@@ -38,7 +38,9 @@
   "evidenceUrls": [
     "https://github.com/kanten2/OmegaHIP"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-24T06:55:16.550Z",
-  "updatedAt": "2026-12-24T06:55:16.550Z"
+  "updatedAt": "2026-12-24T06:55:16.550Z",
+  "lastVerified": "2026-12-28T09:43:07.645Z",
+  "qualityScore": 89
 }

@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://evernote.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-28T07:36:42.969Z",
-  "updatedAt": "2026-12-28T07:36:42.969Z"
+  "updatedAt": "2026-12-28T07:36:42.969Z",
+  "lastVerified": "2026-12-28T09:34:39.531Z",
+  "qualityScore": 52
 }

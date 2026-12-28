@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.typeform.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-28T07:36:42.978Z",
-  "updatedAt": "2026-12-28T07:36:42.978Z"
+  "updatedAt": "2026-12-28T07:36:42.978Z",
+  "lastVerified": "2026-12-28T09:51:26.058Z",
+  "qualityScore": 52
 }

@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://10minutemail.com"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-28T07:36:42.976Z",
-  "updatedAt": "2026-12-28T07:36:42.976Z"
+  "updatedAt": "2026-12-28T07:36:42.976Z",
+  "lastVerified": "2026-12-28T09:28:12.770Z",
+  "qualityScore": 52
 }

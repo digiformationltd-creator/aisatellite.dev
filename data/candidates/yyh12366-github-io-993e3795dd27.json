@@ -25,7 +25,9 @@
   "evidenceUrls": [
     "https://github.com/yyh12366/yyh12366.github.io"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-28T07:36:43.633Z",
-  "updatedAt": "2026-12-28T07:36:43.633Z"
+  "updatedAt": "2026-12-28T07:36:43.633Z",
+  "lastVerified": "2026-12-28T09:53:14.464Z",
+  "qualityScore": 75
 }

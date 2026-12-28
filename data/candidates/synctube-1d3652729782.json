@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://github.com/RblSb/SyncTube"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-28T07:36:43.021Z",
-  "updatedAt": "2026-12-28T07:36:43.021Z"
+  "updatedAt": "2026-12-28T07:36:43.021Z",
+  "lastVerified": "2026-12-28T09:50:07.872Z",
+  "qualityScore": 55
 }

@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://c2c.mirotalk.com"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-28T07:36:43.017Z",
-  "updatedAt": "2026-12-28T07:36:43.017Z"
+  "updatedAt": "2026-12-28T07:36:43.017Z",
+  "lastVerified": "2026-12-28T09:41:58.051Z",
+  "qualityScore": 52
 }

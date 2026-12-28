@@ -1,0 +1,22 @@
+{
+  "id": "hyjobs-2b5f2a67a041",
+  "canonicalUrl": "https://hyjobs.io/",
+  "name": "HyJobs",
+  "description": "European job postings API from 11 countries. Free plan 500 postings per month.",
+  "category": "free-tools",
+  "tags": [
+    "free-tools",
+    "free-for-dev"
+  ],
+  "officialUrl": "https://hyjobs.io",
+  "freeClassification": "unknown",
+  "freeTierLimitations": [],
+  "evidenceUrls": [
+    "https://hyjobs.io"
+  ],
+  "status": "verified",
+  "discoveredAt": "2026-12-28T07:36:42.968Z",
+  "updatedAt": "2026-12-28T07:36:42.968Z",
+  "lastVerified": "2026-12-28T09:38:04.918Z",
+  "qualityScore": 52
+}

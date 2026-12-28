@@ -27,7 +27,9 @@
   "evidenceUrls": [
     "https://github.com/vibeinging/mako"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-27T06:45:24.921Z",
-  "updatedAt": "2026-12-27T06:45:24.921Z"
+  "updatedAt": "2026-12-27T06:45:24.921Z",
+  "lastVerified": "2026-12-28T09:41:21.604Z",
+  "qualityScore": 78
 }

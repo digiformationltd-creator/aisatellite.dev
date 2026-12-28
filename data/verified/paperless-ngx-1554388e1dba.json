@@ -1,0 +1,22 @@
+{
+  "id": "paperless-ngx-1554388e1dba",
+  "canonicalUrl": "https://docs.paperless-ngx.com/",
+  "name": "Paperless-ngx",
+  "description": "Scan, index, and archive all of your paper documents with an improved interface (fork of Paperless). ([Demo](https://demo.paperless-ngx.com/), [Source Code](https://github.com/paperless-ngx/paperless-ngx)) `GPL-3.0` `Python/Docker`",
+  "category": "free-tools",
+  "tags": [
+    "free-tools",
+    "awesome-selfhosted"
+  ],
+  "officialUrl": "https://docs.paperless-ngx.com/",
+  "freeClassification": "unknown",
+  "freeTierLimitations": [],
+  "evidenceUrls": [
+    "https://docs.paperless-ngx.com/"
+  ],
+  "status": "verified",
+  "discoveredAt": "2026-12-28T07:36:43.018Z",
+  "updatedAt": "2026-12-28T07:36:43.018Z",
+  "lastVerified": "2026-12-28T09:44:18.146Z",
+  "qualityScore": 52
+}

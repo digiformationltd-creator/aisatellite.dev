@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://savannah.gnu.org/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-28T07:36:42.967Z",
-  "updatedAt": "2026-12-28T07:36:42.967Z"
+  "updatedAt": "2026-12-28T07:36:42.967Z",
+  "lastVerified": "2026-12-28T09:47:09.327Z",
+  "qualityScore": 52
 }

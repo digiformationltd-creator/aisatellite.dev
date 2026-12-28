@@ -33,7 +33,9 @@
   "evidenceUrls": [
     "https://github.com/harshal2007-tech/DeveloperAI-Stack"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-24T06:55:16.061Z",
-  "updatedAt": "2026-12-24T06:55:16.061Z"
+  "updatedAt": "2026-12-24T06:55:16.061Z",
+  "lastVerified": "2026-12-28T09:32:53.074Z",
+  "qualityScore": 75
 }

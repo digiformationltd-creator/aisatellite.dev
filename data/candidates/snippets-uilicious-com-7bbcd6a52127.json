@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://snippets.uilicious.com"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-28T07:36:42.971Z",
-  "updatedAt": "2026-12-28T07:36:42.971Z"
+  "updatedAt": "2026-12-28T07:36:42.971Z",
+  "lastVerified": "2026-12-28T09:48:59.575Z",
+  "qualityScore": 52
 }

@@ -27,7 +27,9 @@
   "evidenceUrls": [
     "https://github.com/NESHTAT/zun"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-28T07:36:44.022Z",
-  "updatedAt": "2026-12-28T07:36:44.022Z"
+  "updatedAt": "2026-12-28T07:36:44.022Z",
+  "lastVerified": "2026-12-28T09:53:32.663Z",
+  "qualityScore": 89
 }

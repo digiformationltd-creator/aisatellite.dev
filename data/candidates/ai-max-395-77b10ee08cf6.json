@@ -24,7 +24,9 @@
   "evidenceUrls": [
     "https://github.com/zhuxiangwei/AI-MAX-395"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-27T06:45:24.921Z",
-  "updatedAt": "2026-12-27T06:45:24.921Z"
+  "updatedAt": "2026-12-27T06:45:24.921Z",
+  "lastVerified": "2026-12-28T09:28:42.477Z",
+  "qualityScore": 78
 }

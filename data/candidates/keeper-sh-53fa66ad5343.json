@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.keeper.sh"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-28T07:36:42.983Z",
-  "updatedAt": "2026-12-28T07:36:42.983Z"
+  "updatedAt": "2026-12-28T07:36:42.983Z",
+  "lastVerified": "2026-12-28T09:39:24.614Z",
+  "qualityScore": 52
 }

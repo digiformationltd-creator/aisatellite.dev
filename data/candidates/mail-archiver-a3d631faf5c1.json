@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://github.com/s1t5/mail-archiver"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-28T07:36:43.015Z",
-  "updatedAt": "2026-12-28T07:36:43.015Z"
+  "updatedAt": "2026-12-28T07:36:43.015Z",
+  "lastVerified": "2026-12-28T09:41:10.830Z",
+  "qualityScore": 55
 }

@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://listmonk.app/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-28T07:36:43.016Z",
-  "updatedAt": "2026-12-28T07:36:43.016Z"
+  "updatedAt": "2026-12-28T07:36:43.016Z",
+  "lastVerified": "2026-12-28T09:40:23.968Z",
+  "qualityScore": 52
 }

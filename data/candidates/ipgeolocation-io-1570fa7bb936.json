@@ -14,8 +14,10 @@
   "evidenceUrls": [
     "https://ipgeolocation.io/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-28T07:36:42.981Z",
   "updatedAt": "2026-12-28T07:36:44.565Z",
-  "githubStars": 0
+  "githubStars": 0,
+  "lastVerified": "2026-12-28T09:38:48.755Z",
+  "qualityScore": 52
 }

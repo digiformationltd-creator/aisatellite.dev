@@ -39,7 +39,9 @@
   "evidenceUrls": [
     "https://github.com/lih496242/free-ai-tools-collection"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-28T07:36:43.634Z",
-  "updatedAt": "2026-12-28T07:36:43.634Z"
+  "updatedAt": "2026-12-28T07:36:43.634Z",
+  "lastVerified": "2026-12-28T09:35:48.167Z",
+  "qualityScore": 89
 }

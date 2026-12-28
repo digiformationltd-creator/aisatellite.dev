@@ -1,0 +1,22 @@
+{
+  "id": "zipline-ci-cd-31c87f53a5fc",
+  "canonicalUrl": "https://zipline.fast/",
+  "name": "Zipline CI/CD",
+  "description": "Ultra cheap ci runners, 5x cheaper then github with great performance. Free plan includes up to 12,000 vCPU-minutes every month (6,000 minutes on a 2 vCPU machine), no card needed.",
+  "category": "free-tools",
+  "tags": [
+    "free-tools",
+    "free-for-dev"
+  ],
+  "officialUrl": "https://zipline.fast",
+  "freeClassification": "unknown",
+  "freeTierLimitations": [],
+  "evidenceUrls": [
+    "https://zipline.fast"
+  ],
+  "status": "verified",
+  "discoveredAt": "2026-12-28T07:36:42.970Z",
+  "updatedAt": "2026-12-28T07:36:42.970Z",
+  "lastVerified": "2026-12-28T09:53:26.699Z",
+  "qualityScore": 52
+}

@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.exchangerate-api.com"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-28T07:36:42.982Z",
-  "updatedAt": "2026-12-28T07:36:42.982Z"
+  "updatedAt": "2026-12-28T07:36:42.982Z",
+  "lastVerified": "2026-12-28T09:34:48.711Z",
+  "qualityScore": 52
 }

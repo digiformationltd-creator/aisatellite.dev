@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://improvmx.com"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-28T07:36:42.977Z",
-  "updatedAt": "2026-12-28T07:36:42.977Z"
+  "updatedAt": "2026-12-28T07:36:42.977Z",
+  "lastVerified": "2026-12-28T09:38:19.500Z",
+  "qualityScore": 47
 }

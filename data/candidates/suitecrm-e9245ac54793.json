@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://suitecrm.com"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-28T07:36:43.018Z",
-  "updatedAt": "2026-12-28T07:36:43.018Z"
+  "updatedAt": "2026-12-28T07:36:43.018Z",
+  "lastVerified": "2026-12-28T09:49:41.270Z",
+  "qualityScore": 52
 }

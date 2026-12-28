@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://opensips.org/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-28T07:36:43.017Z",
-  "updatedAt": "2026-12-28T07:36:43.017Z"
+  "updatedAt": "2026-12-28T07:36:43.017Z",
+  "lastVerified": "2026-12-28T09:43:39.653Z",
+  "qualityScore": 52
 }

@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://docs.speedtest-tracker.dev/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-28T07:36:43.022Z",
-  "updatedAt": "2026-12-28T07:36:43.022Z"
+  "updatedAt": "2026-12-28T07:36:43.022Z",
+  "lastVerified": "2026-12-28T09:49:11.268Z",
+  "qualityScore": 52
 }

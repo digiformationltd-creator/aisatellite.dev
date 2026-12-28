@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.zentao.pm/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-28T07:36:43.024Z",
-  "updatedAt": "2026-12-28T07:36:43.024Z"
+  "updatedAt": "2026-12-28T07:36:43.024Z",
+  "lastVerified": "2026-12-28T09:53:19.242Z",
+  "qualityScore": 52
 }

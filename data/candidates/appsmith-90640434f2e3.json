@@ -15,8 +15,10 @@
   "evidenceUrls": [
     "https://www.appsmith.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-28T07:36:43.024Z",
   "updatedAt": "2026-12-28T07:36:44.567Z",
-  "githubStars": 0
+  "githubStars": 0,
+  "lastVerified": "2026-12-28T09:29:27.405Z",
+  "qualityScore": 52
 }

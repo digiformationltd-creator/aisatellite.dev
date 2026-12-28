@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://hoody.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-28T07:36:42.979Z",
-  "updatedAt": "2026-12-28T07:36:42.979Z"
+  "updatedAt": "2026-12-28T07:36:42.979Z",
+  "lastVerified": "2026-12-28T09:37:40.301Z",
+  "qualityScore": 52
 }

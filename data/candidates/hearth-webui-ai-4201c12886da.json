@@ -32,7 +32,9 @@
   "evidenceUrls": [
     "https://github.com/smasvel/hearth.webui.ai"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-25T07:14:17.666Z",
-  "updatedAt": "2026-12-25T07:14:17.666Z"
+  "updatedAt": "2026-12-25T07:14:17.666Z",
+  "lastVerified": "2026-12-28T09:37:18.964Z",
+  "qualityScore": 64
 }

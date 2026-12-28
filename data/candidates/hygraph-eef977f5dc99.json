@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://hygraph.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-28T07:36:42.970Z",
-  "updatedAt": "2026-12-28T07:36:42.970Z"
+  "updatedAt": "2026-12-28T07:36:42.970Z",
+  "lastVerified": "2026-12-28T09:38:04.060Z",
+  "qualityScore": 52
 }

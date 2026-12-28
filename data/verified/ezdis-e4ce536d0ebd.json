@@ -1,0 +1,22 @@
+{
+  "id": "ezdis-e4ce536d0ebd",
+  "canonicalUrl": "https://www.ezdis.net/en/free-mqtt-broker",
+  "name": "EzDIS",
+  "description": "Hosted Mosquitto MQTT broker (plus OCPP 1.6J/2.0.1 EV charger server and Traccar-compatible GPS server) with per-sensor credentials, 90-day history, and email alerts. Sensors included free forever (plus 1st EV charger, 1st GPS tracker, and 1st ZKTeco clock free, no credit card required).",
+  "category": "free-tools",
+  "tags": [
+    "free-tools",
+    "free-for-dev"
+  ],
+  "officialUrl": "https://www.ezdis.net/en/free-mqtt-broker",
+  "freeClassification": "unknown",
+  "freeTierLimitations": [],
+  "evidenceUrls": [
+    "https://www.ezdis.net/en/free-mqtt-broker"
+  ],
+  "status": "verified",
+  "discoveredAt": "2026-12-28T07:36:42.975Z",
+  "updatedAt": "2026-12-28T07:36:42.975Z",
+  "lastVerified": "2026-12-28T09:34:53.159Z",
+  "qualityScore": 52
+}

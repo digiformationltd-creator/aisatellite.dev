@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://meet.jit.si/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-28T07:36:42.969Z",
-  "updatedAt": "2026-12-28T07:36:42.969Z"
+  "updatedAt": "2026-12-28T07:36:42.969Z",
+  "lastVerified": "2026-12-28T09:41:39.161Z",
+  "qualityScore": 52
 }

@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://upstash.com/box"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-28T07:36:42.979Z",
-  "updatedAt": "2026-12-28T07:36:42.979Z"
+  "updatedAt": "2026-12-28T07:36:42.979Z",
+  "lastVerified": "2026-12-28T09:51:35.912Z",
+  "qualityScore": 52
 }

@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://github.com/jelmer/xandikos"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-28T07:36:43.016Z",
-  "updatedAt": "2026-12-28T07:36:43.016Z"
+  "updatedAt": "2026-12-28T07:36:43.016Z",
+  "lastVerified": "2026-12-28T09:53:02.217Z",
+  "qualityScore": 55
 }

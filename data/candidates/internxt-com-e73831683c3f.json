@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://internxt.com"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-28T07:36:42.980Z",
-  "updatedAt": "2026-12-28T07:36:42.980Z"
+  "updatedAt": "2026-12-28T07:36:42.980Z",
+  "lastVerified": "2026-12-28T09:38:30.725Z",
+  "qualityScore": 52
 }

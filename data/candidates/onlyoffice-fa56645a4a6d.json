@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://helpcenter.onlyoffice.com/faq/server-opensource.aspx"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-28T07:36:43.022Z",
-  "updatedAt": "2026-12-28T07:36:43.022Z"
+  "updatedAt": "2026-12-28T07:36:43.022Z",
+  "lastVerified": "2026-12-28T09:43:13.984Z",
+  "qualityScore": 52
 }

@@ -1,0 +1,33 @@
+{
+  "id": "promptkit-f7b08d3bb2c4",
+  "canonicalUrl": "https://github.com/HumeraShykh/promptkit",
+  "name": "promptkit",
+  "description": "Free, 100% local in-browser AI & LLM Developer Toolkit built with Astro — Token Counter, RAG Chunker, JSON Validator, CSV-to-JSONL, MCP Config Builder & Prompt Diff.",
+  "category": "free-ai-tools",
+  "tags": [
+    "agentic-ai",
+    "ai-tools",
+    "astro",
+    "developer-tools",
+    "llm",
+    "local-first",
+    "mcp",
+    "seo"
+  ],
+  "repositoryUrl": "https://github.com/HumeraShykh/promptkit",
+  "officialUrl": "https://promptkit-ten.vercel.app",
+  "documentationUrl": "https://promptkit-ten.vercel.app",
+  "freeClassification": "unknown",
+  "freeTierLimitations": [],
+  "githubStars": 0,
+  "githubForks": 0,
+  "lastRepositoryUpdate": "2026-12-27T16:28:16Z",
+  "evidenceUrls": [
+    "https://github.com/HumeraShykh/promptkit"
+  ],
+  "status": "verified",
+  "discoveredAt": "2026-12-28T07:36:43.633Z",
+  "updatedAt": "2026-12-28T07:36:43.633Z",
+  "lastVerified": "2026-12-28T09:45:28.743Z",
+  "qualityScore": 75
+}

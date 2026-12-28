@@ -37,7 +37,9 @@
   "evidenceUrls": [
     "https://github.com/MeetSolanki530/Lomodo"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-28T07:36:44.022Z",
-  "updatedAt": "2026-12-28T07:36:44.022Z"
+  "updatedAt": "2026-12-28T07:36:44.022Z",
+  "lastVerified": "2026-12-28T09:41:02.699Z",
+  "qualityScore": 78
 }

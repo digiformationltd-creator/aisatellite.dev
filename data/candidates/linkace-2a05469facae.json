@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.linkace.org/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-28T07:36:43.015Z",
-  "updatedAt": "2026-12-28T07:36:43.015Z"
+  "updatedAt": "2026-12-28T07:36:43.015Z",
+  "lastVerified": "2026-12-28T09:40:13.483Z",
+  "qualityScore": 52
 }

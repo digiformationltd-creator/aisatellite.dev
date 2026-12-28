@@ -1,0 +1,35 @@
+{
+  "id": "zun-f06b5752d91c",
+  "canonicalUrl": "https://github.com/NESHTAT/zun",
+  "name": "zun",
+  "description": "Run AI models offline on Apple Silicon and connect apps through a local API. · Запускайте модели ИИ без интернета на Mac с Apple Silicon и подключайте приложения через локальный API.",
+  "category": "local-llm",
+  "tags": [
+    "apple-silicon",
+    "llm-inference",
+    "local-ai",
+    "macos",
+    "metal",
+    "rust",
+    "safetensors",
+    "swift"
+  ],
+  "repositoryUrl": "https://github.com/NESHTAT/zun",
+  "officialUrl": "https://zun.neshtat.ru/",
+  "documentationUrl": "https://zun.neshtat.ru/",
+  "licenseSpdx": "Apache-2.0",
+  "licenseEvidenceUrl": "https://github.com/NESHTAT/zun/blob/main/LICENSE",
+  "freeClassification": "open_source",
+  "freeTierLimitations": [],
+  "githubStars": 0,
+  "githubForks": 0,
+  "lastRepositoryUpdate": "2026-12-28T07:31:25Z",
+  "evidenceUrls": [
+    "https://github.com/NESHTAT/zun"
+  ],
+  "status": "verified",
+  "discoveredAt": "2026-12-28T07:36:44.022Z",
+  "updatedAt": "2026-12-28T07:36:44.022Z",
+  "lastVerified": "2026-12-28T09:53:32.663Z",
+  "qualityScore": 89
+}

@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://bearblog.dev/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-28T07:36:42.982Z",
-  "updatedAt": "2026-12-28T07:36:42.982Z"
+  "updatedAt": "2026-12-28T07:36:42.982Z",
+  "lastVerified": "2026-12-28T09:30:07.930Z",
+  "qualityScore": 52
 }

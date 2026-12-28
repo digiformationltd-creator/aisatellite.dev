@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://ngircd.barton.de/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-28T07:36:43.016Z",
-  "updatedAt": "2026-12-28T07:36:43.016Z"
+  "updatedAt": "2026-12-28T07:36:43.016Z",
+  "lastVerified": "2026-12-28T09:42:44.954Z",
+  "qualityScore": 52
 }

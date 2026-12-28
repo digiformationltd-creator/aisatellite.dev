@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://trtc.io/solutions/knocket"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-28T07:36:42.969Z",
-  "updatedAt": "2026-12-28T07:36:42.969Z"
+  "updatedAt": "2026-12-28T07:36:42.969Z",
+  "lastVerified": "2026-12-28T09:39:33.376Z",
+  "qualityScore": 52
 }

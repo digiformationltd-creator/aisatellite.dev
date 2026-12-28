@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://mapricot.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-28T07:36:42.981Z",
-  "updatedAt": "2026-12-28T07:36:42.981Z"
+  "updatedAt": "2026-12-28T07:36:42.981Z",
+  "lastVerified": "2026-12-28T09:41:27.486Z",
+  "qualityScore": 52
 }

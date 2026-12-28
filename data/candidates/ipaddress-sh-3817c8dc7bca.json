@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://ipaddress.sh"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-28T07:36:42.968Z",
-  "updatedAt": "2026-12-28T07:36:42.968Z"
+  "updatedAt": "2026-12-28T07:36:42.968Z",
+  "lastVerified": "2026-12-28T09:38:47.142Z",
+  "qualityScore": 52
 }

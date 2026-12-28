@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://conversejs.org/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-28T07:36:43.017Z",
-  "updatedAt": "2026-12-28T07:36:43.017Z"
+  "updatedAt": "2026-12-28T07:36:43.017Z",
+  "lastVerified": "2026-12-28T09:32:00.586Z",
+  "qualityScore": 52
 }

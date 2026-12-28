@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://superfeedr.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-28T07:36:42.983Z",
-  "updatedAt": "2026-12-28T07:36:42.983Z"
+  "updatedAt": "2026-12-28T07:36:42.983Z",
+  "lastVerified": "2026-12-28T09:49:46.463Z",
+  "qualityScore": 52
 }

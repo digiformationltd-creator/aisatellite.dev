@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://github.com/tomershvueli/homepage"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-28T07:36:43.023Z",
-  "updatedAt": "2026-12-28T07:36:43.023Z"
+  "updatedAt": "2026-12-28T07:36:43.023Z",
+  "lastVerified": "2026-12-28T09:37:39.008Z",
+  "qualityScore": 55
 }

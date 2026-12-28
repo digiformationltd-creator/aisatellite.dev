@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://github.com/liketrek/TREK"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-28T07:36:43.025Z",
-  "updatedAt": "2026-12-28T07:36:43.025Z"
+  "updatedAt": "2026-12-28T07:36:43.025Z",
+  "lastVerified": "2026-12-28T09:51:12.392Z",
+  "qualityScore": 55
 }

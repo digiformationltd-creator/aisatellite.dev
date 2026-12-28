@@ -1,0 +1,33 @@
+{
+  "id": "alien-candle-demo-bb7b7b635091",
+  "canonicalUrl": "https://github.com/AIKitLLC/alien-candle-demo",
+  "name": "alien-candle-demo",
+  "description": "Browser LLM inference demo built with Alien and WebAssembly SIMD: local GGUF models, quantization, optional WebGPU and benchmark visualizations.",
+  "category": "local-llm",
+  "tags": [
+    "benchmark",
+    "browser-inference",
+    "gguf",
+    "llm-inference",
+    "local-llm",
+    "quantization",
+    "simd",
+    "wasm",
+    "webassembly",
+    "webgpu"
+  ],
+  "repositoryUrl": "https://github.com/AIKitLLC/alien-candle-demo",
+  "freeClassification": "unknown",
+  "freeTierLimitations": [],
+  "githubStars": 0,
+  "githubForks": 0,
+  "lastRepositoryUpdate": "2026-12-28T06:03:13Z",
+  "evidenceUrls": [
+    "https://github.com/AIKitLLC/alien-candle-demo"
+  ],
+  "status": "verified",
+  "discoveredAt": "2026-12-28T07:36:44.022Z",
+  "updatedAt": "2026-12-28T07:36:44.022Z",
+  "lastVerified": "2026-12-28T09:28:58.785Z",
+  "qualityScore": 64
+}

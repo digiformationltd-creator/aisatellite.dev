@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.limesurvey.org"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-28T07:36:43.023Z",
-  "updatedAt": "2026-12-28T07:36:43.023Z"
+  "updatedAt": "2026-12-28T07:36:43.023Z",
+  "lastVerified": "2026-12-28T09:40:09.794Z",
+  "qualityScore": 52
 }

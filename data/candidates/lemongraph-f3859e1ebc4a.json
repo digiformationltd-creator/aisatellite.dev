@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.lemongraph.dev/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-28T07:36:42.980Z",
-  "updatedAt": "2026-12-28T07:36:42.980Z"
+  "updatedAt": "2026-12-28T07:36:42.980Z",
+  "lastVerified": "2026-12-28T09:39:49.678Z",
+  "qualityScore": 52
 }

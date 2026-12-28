@@ -1,0 +1,38 @@
+{
+  "id": "fusion-mlx-c6dd498781e2",
+  "canonicalUrl": "https://github.com/dahai80/fusion-mlx",
+  "name": "fusion-mlx",
+  "description": "Apple Silicon-native AI inference engine on MLX. Drop-in Ollama/vLLM replacement with UMA Radix Cache, DFlash2 speculative decoding, 2-bit quant and 9 modalities. OpenAI-compatible local LLM server for macOS.",
+  "category": "local-llm",
+  "tags": [
+    "apple-silicon",
+    "fine-tuning",
+    "llm-inference",
+    "local-llm",
+    "macos",
+    "mlx",
+    "multimodal",
+    "openai-compatible",
+    "quantization",
+    "radix-cache",
+    "serving",
+    "speculative-decoding",
+    "vlm"
+  ],
+  "repositoryUrl": "https://github.com/dahai80/fusion-mlx",
+  "licenseSpdx": "Apache-2.0",
+  "licenseEvidenceUrl": "https://github.com/dahai80/fusion-mlx/blob/main/LICENSE",
+  "freeClassification": "open_source",
+  "freeTierLimitations": [],
+  "githubStars": 9,
+  "githubForks": 2,
+  "lastRepositoryUpdate": "2026-12-27T06:39:28Z",
+  "evidenceUrls": [
+    "https://github.com/dahai80/fusion-mlx"
+  ],
+  "status": "verified",
+  "discoveredAt": "2026-12-27T06:45:24.921Z",
+  "updatedAt": "2026-12-27T06:45:24.921Z",
+  "lastVerified": "2026-12-28T09:36:01.327Z",
+  "qualityScore": 78
+}

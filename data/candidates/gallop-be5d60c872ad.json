@@ -32,7 +32,9 @@
   "evidenceUrls": [
     "https://github.com/zh30/gallop"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-24T06:55:16.550Z",
-  "updatedAt": "2026-12-24T06:55:16.550Z"
+  "updatedAt": "2026-12-24T06:55:16.550Z",
+  "lastVerified": "2026-12-28T09:36:05.287Z",
+  "qualityScore": 78
 }

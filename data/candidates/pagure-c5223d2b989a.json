@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://forge.fedoraproject.org/apps/pagure"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-28T07:36:43.024Z",
-  "updatedAt": "2026-12-28T07:36:43.024Z"
+  "updatedAt": "2026-12-28T07:36:43.024Z",
+  "lastVerified": "2026-12-28T09:44:15.900Z",
+  "qualityScore": 52
 }

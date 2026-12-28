@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://cellarboss.org"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-28T07:36:43.020Z",
-  "updatedAt": "2026-12-28T07:36:43.020Z"
+  "updatedAt": "2026-12-28T07:36:43.020Z",
+  "lastVerified": "2026-12-28T09:30:56.654Z",
+  "qualityScore": 52
 }

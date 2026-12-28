@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://github.com/daya0576/beaverhabits"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-28T07:36:43.025Z",
-  "updatedAt": "2026-12-28T07:36:43.025Z"
+  "updatedAt": "2026-12-28T07:36:43.025Z",
+  "lastVerified": "2026-12-28T09:30:08.667Z",
+  "qualityScore": 55
 }

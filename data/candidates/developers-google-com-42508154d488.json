@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://developers.google.com/speed/libraries/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-28T07:36:42.978Z",
-  "updatedAt": "2026-12-28T07:36:42.978Z"
+  "updatedAt": "2026-12-28T07:36:42.978Z",
+  "lastVerified": "2026-12-28T09:32:54.638Z",
+  "qualityScore": 52
 }

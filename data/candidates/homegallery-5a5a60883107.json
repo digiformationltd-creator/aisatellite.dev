@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://home-gallery.org"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-28T07:36:43.023Z",
-  "updatedAt": "2026-12-28T07:36:43.023Z"
+  "updatedAt": "2026-12-28T07:36:43.023Z",
+  "lastVerified": "2026-12-28T09:37:37.717Z",
+  "qualityScore": 52
 }

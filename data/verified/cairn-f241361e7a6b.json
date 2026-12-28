@@ -1,0 +1,42 @@
+{
+  "id": "cairn-f241361e7a6b",
+  "canonicalUrl": "https://github.com/cairn-workspace/cairn",
+  "name": "cairn",
+  "description": "One assistant. All your agents. Talk to one assistant that runs your coding agents on the subscriptions and computers you already have. Open source and self-hosted.",
+  "category": "ai-coding",
+  "tags": [
+    "agent",
+    "ai-agents",
+    "ai-coding",
+    "claude-code",
+    "coding-agent",
+    "developer-tools",
+    "hono",
+    "llm",
+    "mcp",
+    "multi-agent",
+    "self-hosted",
+    "sqlite",
+    "task-management",
+    "typescript",
+    "workspace"
+  ],
+  "repositoryUrl": "https://github.com/cairn-workspace/cairn",
+  "officialUrl": "https://cairne.org",
+  "documentationUrl": "https://cairne.org",
+  "licenseSpdx": "Apache-2.0",
+  "licenseEvidenceUrl": "https://github.com/cairn-workspace/cairn/blob/main/LICENSE",
+  "freeClassification": "open_source",
+  "freeTierLimitations": [],
+  "githubStars": 7,
+  "githubForks": 1,
+  "lastRepositoryUpdate": "2026-12-28T07:36:11Z",
+  "evidenceUrls": [
+    "https://github.com/cairn-workspace/cairn"
+  ],
+  "status": "verified",
+  "discoveredAt": "2026-12-28T07:36:44.563Z",
+  "updatedAt": "2026-12-28T07:36:44.563Z",
+  "lastVerified": "2026-12-28T09:30:45.538Z",
+  "qualityScore": 89
+}

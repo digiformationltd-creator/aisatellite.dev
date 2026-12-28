@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://ntfy.sh/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-28T07:36:43.016Z",
-  "updatedAt": "2026-12-28T07:36:43.016Z"
+  "updatedAt": "2026-12-28T07:36:43.016Z",
+  "lastVerified": "2026-12-28T09:42:57.613Z",
+  "qualityScore": 52
 }

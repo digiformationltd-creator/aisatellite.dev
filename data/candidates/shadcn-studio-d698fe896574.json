@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://shadcnstudio.com/theme-editor"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-28T07:36:42.981Z",
-  "updatedAt": "2026-12-28T07:36:42.981Z"
+  "updatedAt": "2026-12-28T07:36:42.981Z",
+  "lastVerified": "2026-12-28T09:48:03.917Z",
+  "qualityScore": 52
 }

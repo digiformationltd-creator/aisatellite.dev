@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://snapotter.com"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-28T07:36:43.018Z",
-  "updatedAt": "2026-12-28T07:36:43.018Z"
+  "updatedAt": "2026-12-28T07:36:43.018Z",
+  "lastVerified": "2026-12-28T09:48:57.397Z",
+  "qualityScore": 52
 }

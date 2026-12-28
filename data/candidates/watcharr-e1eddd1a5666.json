@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://github.com/sbondCo/Watcharr"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-28T07:36:43.021Z",
-  "updatedAt": "2026-12-28T07:36:43.021Z"
+  "updatedAt": "2026-12-28T07:36:43.021Z",
+  "lastVerified": "2026-12-28T09:52:17.487Z",
+  "qualityScore": 55
 }

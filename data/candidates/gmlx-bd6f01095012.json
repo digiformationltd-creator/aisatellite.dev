@@ -38,7 +38,9 @@
   "evidenceUrls": [
     "https://github.com/asher/gmlx"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-24T06:55:16.550Z",
-  "updatedAt": "2026-12-24T06:55:16.550Z"
+  "updatedAt": "2026-12-24T06:55:16.550Z",
+  "lastVerified": "2026-12-28T09:36:38.824Z",
+  "qualityScore": 91
 }

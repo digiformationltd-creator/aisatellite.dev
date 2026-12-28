@@ -1,0 +1,36 @@
+{
+  "id": "ds4-m1-0f10a898ce33",
+  "canonicalUrl": "https://github.com/ivp5/ds4-m1",
+  "name": "ds4-m1",
+  "description": "DeepSeek V4.1 Flash 1214 as a coding agent and a local server on one 64 GB M1 Max: 544 billion expert weights at 2 bits, streamed from the SSD. Endless repetition ends by itself (16 of 16 recorded loops). Writing 37 to 46 tok/s (3.4 to 4.2 per 100 MHz), reading 335 to 443 tok/s in long pieces.",
+  "category": "local-llm",
+  "tags": [
+    "apple-silicon",
+    "coding-agent",
+    "deepseek",
+    "llm-inference",
+    "local-llm",
+    "metal",
+    "mixture-of-experts",
+    "neural-engine",
+    "quantization"
+  ],
+  "repositoryUrl": "https://github.com/ivp5/ds4-m1",
+  "officialUrl": "https://huggingface.co/ivp5/DeepSeek-V4.1-Flash-1214-ds4m1",
+  "documentationUrl": "https://huggingface.co/ivp5/DeepSeek-V4.1-Flash-1214-ds4m1",
+  "licenseSpdx": "MIT",
+  "licenseEvidenceUrl": "https://github.com/ivp5/ds4-m1/blob/main/LICENSE",
+  "freeClassification": "open_source",
+  "freeTierLimitations": [],
+  "githubStars": 6,
+  "githubForks": 1,
+  "lastRepositoryUpdate": "2026-12-28T07:31:02Z",
+  "evidenceUrls": [
+    "https://github.com/ivp5/ds4-m1"
+  ],
+  "status": "verified",
+  "discoveredAt": "2026-12-28T07:36:44.022Z",
+  "updatedAt": "2026-12-28T07:36:44.022Z",
+  "lastVerified": "2026-12-28T09:33:51.003Z",
+  "qualityScore": 89
+}

@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://DjangoCRM.github.io/info/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-28T07:36:43.018Z",
-  "updatedAt": "2026-12-28T07:36:43.018Z"
+  "updatedAt": "2026-12-28T07:36:43.018Z",
+  "lastVerified": "2026-12-28T09:33:20.282Z",
+  "qualityScore": 52
 }

@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://cnc.js.org/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-28T07:36:43.020Z",
-  "updatedAt": "2026-12-28T07:36:43.020Z"
+  "updatedAt": "2026-12-28T07:36:43.020Z",
+  "lastVerified": "2026-12-28T09:31:32.154Z",
+  "qualityScore": 52
 }

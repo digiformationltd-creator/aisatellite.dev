@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.emailjs.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-28T07:36:42.976Z",
-  "updatedAt": "2026-12-28T07:36:42.976Z"
+  "updatedAt": "2026-12-28T07:36:42.976Z",
+  "lastVerified": "2026-12-28T09:34:07.222Z",
+  "qualityScore": 52
 }

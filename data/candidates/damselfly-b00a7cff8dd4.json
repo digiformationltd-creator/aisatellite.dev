@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://damselfly.info"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-28T07:36:43.023Z",
-  "updatedAt": "2026-12-28T07:36:43.023Z"
+  "updatedAt": "2026-12-28T07:36:43.023Z",
+  "lastVerified": "2026-12-28T09:32:26.093Z",
+  "qualityScore": 52
 }

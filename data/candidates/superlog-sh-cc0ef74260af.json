@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://superlog.sh/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-28T07:36:42.976Z",
-  "updatedAt": "2026-12-28T07:36:42.976Z"
+  "updatedAt": "2026-12-28T07:36:42.976Z",
+  "lastVerified": "2026-12-28T09:49:47.005Z",
+  "qualityScore": 52
 }
