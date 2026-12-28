@@ -1,0 +1,20 @@
+{
+  "id": "prontaro-e4a57b01062d",
+  "canonicalUrl": "https://prontaro.com/",
+  "name": "Prontaro",
+  "description": "Expose local services to public URL. Free HTTPS tunnels, MCP, inspector, OAuth with persistent URL. 2 tunnels / 40k requests/mo for free.",
+  "category": "free-tools",
+  "tags": [
+    "free-tools",
+    "free-for-dev"
+  ],
+  "officialUrl": "https://prontaro.com",
+  "freeClassification": "unknown",
+  "freeTierLimitations": [],
+  "evidenceUrls": [
+    "https://prontaro.com"
+  ],
+  "status": "discovered",
+  "discoveredAt": "2026-12-28T07:36:42.979Z",
+  "updatedAt": "2026-12-28T07:36:42.979Z"
+}

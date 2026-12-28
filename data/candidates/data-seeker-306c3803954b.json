@@ -1,0 +1,42 @@
+{
+  "id": "data-seeker-306c3803954b",
+  "canonicalUrl": "https://github.com/MeSooHonie/data-seeker",
+  "name": "data-seeker",
+  "description": "Will your local LLM fit in 128 GB? Compare 49 hardware profiles, including NVIDIA DGX Spark, ASUS GX10 and AMD Ryzen AI Max. Estimate RAM, NAS transfer times and energy use, simulate expert caching, and search files with citations and optional Ollama integration.",
+  "category": "local-llm",
+  "tags": [
+    "dgx-spark",
+    "full-text-search",
+    "gb10",
+    "information-retrieval",
+    "llm",
+    "llm-inference",
+    "local-ai",
+    "local-llm",
+    "memory-optimization",
+    "mixture-of-experts",
+    "model-offloading",
+    "nas",
+    "ollama",
+    "python",
+    "rag",
+    "ryzen-ai",
+    "safetensors",
+    "sqlite",
+    "unified-memory"
+  ],
+  "repositoryUrl": "https://github.com/MeSooHonie/data-seeker",
+  "officialUrl": "https://mesoohonie.github.io/data-seeker/",
+  "documentationUrl": "https://mesoohonie.github.io/data-seeker/",
+  "freeClassification": "unknown",
+  "freeTierLimitations": [],
+  "githubStars": 0,
+  "githubForks": 0,
+  "lastRepositoryUpdate": "2026-12-28T05:59:16Z",
+  "evidenceUrls": [
+    "https://github.com/MeSooHonie/data-seeker"
+  ],
+  "status": "discovered",
+  "discoveredAt": "2026-12-28T07:36:44.022Z",
+  "updatedAt": "2026-12-28T07:36:44.022Z"
+}

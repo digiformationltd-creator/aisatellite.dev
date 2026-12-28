@@ -1,0 +1,20 @@
+{
+  "id": "aceituno-2436517f73d8",
+  "canonicalUrl": "https://aceituno.io/",
+  "name": "Aceituno",
+  "description": "European webhook gateway: avoid losing your webhooks. It has a dashboard with all your events, retries, replay, filters and rate limits. Comes with its own API and Terraform provider. The free account includes up to 10,000 events a month and 7 days of retention, no credit card needed.",
+  "category": "free-tools",
+  "tags": [
+    "free-tools",
+    "free-for-dev"
+  ],
+  "officialUrl": "https://aceituno.io",
+  "freeClassification": "unknown",
+  "freeTierLimitations": [],
+  "evidenceUrls": [
+    "https://aceituno.io"
+  ],
+  "status": "discovered",
+  "discoveredAt": "2026-12-28T07:36:42.967Z",
+  "updatedAt": "2026-12-28T07:36:42.967Z"
+}

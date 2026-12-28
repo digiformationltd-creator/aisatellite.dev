@@ -1,0 +1,20 @@
+{
+  "id": "vetter-773b2aa03088",
+  "canonicalUrl": "https://vetter.sh/",
+  "name": "Vetter",
+  "description": "Hourly IP blocklists of addresses caught attacking web servers, logins and ports, plus an IP lookup and AI Shield. Free for the 10,000 strongest attacker IPs, no signup needed.",
+  "category": "free-tools",
+  "tags": [
+    "free-tools",
+    "free-for-dev"
+  ],
+  "officialUrl": "https://vetter.sh/",
+  "freeClassification": "unknown",
+  "freeTierLimitations": [],
+  "evidenceUrls": [
+    "https://vetter.sh/"
+  ],
+  "status": "discovered",
+  "discoveredAt": "2026-12-28T07:36:42.974Z",
+  "updatedAt": "2026-12-28T07:36:42.974Z"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "redbit-ssl-f6c59ba579c9",
+  "canonicalUrl": "https://ssl.redbit.net/",
+  "name": "RedBit SSL",
+  "description": "SSL certificate issuance, management, and automation with guides for common services.  One domain certificate and its \"www\" subdomain are free for as long as you use the service.",
+  "category": "free-tools",
+  "tags": [
+    "free-tools",
+    "free-for-dev"
+  ],
+  "officialUrl": "https://ssl.redbit.net/",
+  "freeClassification": "unknown",
+  "freeTierLimitations": [],
+  "evidenceUrls": [
+    "https://ssl.redbit.net/"
+  ],
+  "status": "discovered",
+  "discoveredAt": "2026-12-28T07:36:42.971Z",
+  "updatedAt": "2026-12-28T07:36:42.971Z"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "mockapi-com-4eed4ca3065d",
+  "canonicalUrl": "https://mockapi.com/",
+  "name": "MockAPI.com",
+  "description": "Create and host mock REST and GraphQL APIs with realistic data, stateful CRUD, simulated latency, rate limits, and error scenarios. Supports OpenAPI and Postman imports, and MCP integration for AI agents. Free forever with 3 projects, 25 endpoints per project, and 2,000 requests per month per project.",
+  "category": "free-tools",
+  "tags": [
+    "free-tools",
+    "free-for-dev"
+  ],
+  "officialUrl": "https://mockapi.com/",
+  "freeClassification": "unknown",
+  "freeTierLimitations": [],
+  "evidenceUrls": [
+    "https://mockapi.com/"
+  ],
+  "status": "discovered",
+  "discoveredAt": "2026-12-28T07:36:42.968Z",
+  "updatedAt": "2026-12-28T07:36:42.968Z"
+}

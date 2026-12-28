@@ -1,0 +1,20 @@
+{
+  "id": "cinny-3809fde6615a",
+  "canonicalUrl": "https://cinny.in/",
+  "name": "Cinny",
+  "description": "Matrix client focusing primarily on simple, elegant and secure interface. ([Source Code](https://github.com/cinnyapp/cinny)) `AGPL-3.0` `Docker/Nodejs`",
+  "category": "free-tools",
+  "tags": [
+    "free-tools",
+    "awesome-selfhosted"
+  ],
+  "officialUrl": "https://cinny.in/",
+  "freeClassification": "unknown",
+  "freeTierLimitations": [],
+  "evidenceUrls": [
+    "https://cinny.in/"
+  ],
+  "status": "discovered",
+  "discoveredAt": "2026-12-28T07:36:43.016Z",
+  "updatedAt": "2026-12-28T07:36:43.016Z"
+}

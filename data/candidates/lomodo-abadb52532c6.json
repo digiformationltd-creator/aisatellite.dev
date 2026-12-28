@@ -1,0 +1,43 @@
+{
+  "id": "lomodo-abadb52532c6",
+  "canonicalUrl": "https://github.com/MeetSolanki530/Lomodo",
+  "name": "Lomodo",
+  "description": "Run local LLMs on Windows. Desktop app for GGUF models with chat, model downloads and an OpenAI and Anthropic compatible API. Uses llama.cpp with CUDA.",
+  "category": "local-llm",
+  "tags": [
+    "anthropic-api",
+    "cuda",
+    "desktop-app",
+    "embeddings",
+    "gemma",
+    "gguf",
+    "huggingface",
+    "llama-cpp",
+    "llamacpp",
+    "llm",
+    "llm-inference",
+    "local-ai",
+    "local-llm",
+    "nvidia",
+    "openai-api",
+    "self-hosted",
+    "speech-to-text",
+    "svelte",
+    "tauri",
+    "windows"
+  ],
+  "repositoryUrl": "https://github.com/MeetSolanki530/Lomodo",
+  "licenseSpdx": "MIT",
+  "licenseEvidenceUrl": "https://github.com/MeetSolanki530/Lomodo/blob/main/LICENSE",
+  "freeClassification": "open_source",
+  "freeTierLimitations": [],
+  "githubStars": 0,
+  "githubForks": 0,
+  "lastRepositoryUpdate": "2026-12-28T06:52:53Z",
+  "evidenceUrls": [
+    "https://github.com/MeetSolanki530/Lomodo"
+  ],
+  "status": "discovered",
+  "discoveredAt": "2026-12-28T07:36:44.022Z",
+  "updatedAt": "2026-12-28T07:36:44.022Z"
+}

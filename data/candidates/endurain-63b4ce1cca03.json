@@ -1,0 +1,20 @@
+{
+  "id": "endurain-63b4ce1cca03",
+  "canonicalUrl": "https://endurain.com/",
+  "name": "Endurain",
+  "description": "Fitness tracking service designed to give users full control over their data and hosting environment. ([Source Code](https://github.com/endurain-project/endurain)) `AGPL-3.0` `Docker`",
+  "category": "free-tools",
+  "tags": [
+    "free-tools",
+    "awesome-selfhosted"
+  ],
+  "officialUrl": "https://endurain.com",
+  "freeClassification": "unknown",
+  "freeTierLimitations": [],
+  "evidenceUrls": [
+    "https://endurain.com"
+  ],
+  "status": "discovered",
+  "discoveredAt": "2026-12-28T07:36:43.020Z",
+  "updatedAt": "2026-12-28T07:36:43.020Z"
+}

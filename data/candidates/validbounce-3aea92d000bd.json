@@ -1,0 +1,20 @@
+{
+  "id": "validbounce-3aea92d000bd",
+  "canonicalUrl": "https://validbounce.io/",
+  "name": "ValidBounce",
+  "description": "Email verification by web app, bulk upload and REST API. It checks syntax, MX and SMTP, includes specialist AOL and Yahoo mailbox validation, and flags disposable, role-based and catch-all addresses. Free tier: 100 free credits after email confirmation, then 100 more renewed automatically each month, no credit card required, plus 5 single checks per 24 hours without an account.",
+  "category": "free-tools",
+  "tags": [
+    "free-tools",
+    "free-for-dev"
+  ],
+  "officialUrl": "https://validbounce.io/",
+  "freeClassification": "unknown",
+  "freeTierLimitations": [],
+  "evidenceUrls": [
+    "https://validbounce.io/"
+  ],
+  "status": "discovered",
+  "discoveredAt": "2026-12-28T07:36:42.977Z",
+  "updatedAt": "2026-12-28T07:36:42.977Z"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "flashprove-serve-95559e1a2687",
+  "canonicalUrl": "https://github.com/s-JoL/FlashProve-Serve",
+  "name": "FlashProve-Serve",
+  "description": "Verifiable inference infrastructure for LLM APIs. One audit protocol across model profiles, with signed vLLM deliveries, customer-selected audits and local verification.",
+  "category": "local-llm",
+  "tags": [
+    "flashprove",
+    "inference-serving",
+    "lean4",
+    "llm-inference",
+    "verifiable-inference",
+    "vllm",
+    "zero-knowledge-proofs"
+  ],
+  "repositoryUrl": "https://github.com/s-JoL/FlashProve-Serve",
+  "officialUrl": "https://s-jol.github.io/FlashProve-Serve/",
+  "documentationUrl": "https://s-jol.github.io/FlashProve-Serve/",
+  "licenseSpdx": "Apache-2.0",
+  "licenseEvidenceUrl": "https://github.com/s-JoL/FlashProve-Serve/blob/main/LICENSE",
+  "freeClassification": "open_source",
+  "freeTierLimitations": [],
+  "githubStars": 0,
+  "githubForks": 0,
+  "lastRepositoryUpdate": "2026-12-28T07:36:33Z",
+  "evidenceUrls": [
+    "https://github.com/s-JoL/FlashProve-Serve"
+  ],
+  "status": "discovered",
+  "discoveredAt": "2026-12-28T07:36:44.022Z",
+  "updatedAt": "2026-12-28T07:36:44.022Z"
+}

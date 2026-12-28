@@ -33,15 +33,13 @@
   "licenseEvidenceUrl": "https://github.com/hasso5703/alzeo/blob/main/LICENSE",
   "freeClassification": "open_source",
   "freeTierLimitations": [],
-  "githubStars": 304,
-  "githubForks": 28,
-  "lastRepositoryUpdate": "2026-12-21T06:21:47Z",
+  "githubStars": 309,
+  "githubForks": 30,
+  "lastRepositoryUpdate": "2026-12-28T07:11:20Z",
   "evidenceUrls": [
     "https://github.com/hasso5703/alzeo"
   ],
-  "status": "verified",
-  "discoveredAt": "2026-12-21T06:39:56.137Z",
-  "updatedAt": "2026-12-21T06:39:56.137Z",
-  "lastVerified": "2026-12-22T08:35:08.616Z",
-  "qualityScore": 92
+  "status": "discovered",
+  "discoveredAt": "2026-12-28T07:36:44.022Z",
+  "updatedAt": "2026-12-28T07:36:44.022Z"
 }

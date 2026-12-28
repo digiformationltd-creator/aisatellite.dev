@@ -1,0 +1,20 @@
+{
+  "id": "peekgate-cc035de33efb",
+  "canonicalUrl": "https://peekgate.com/",
+  "name": "Peekgate",
+  "description": "Test websites in live, cloud-hosted Chromium and Firefox browsers. Free 5-minute sessions, up to 5 sessions per day per IP. No signup required.",
+  "category": "free-tools",
+  "tags": [
+    "free-tools",
+    "free-for-dev"
+  ],
+  "officialUrl": "https://peekgate.com/",
+  "freeClassification": "unknown",
+  "freeTierLimitations": [],
+  "evidenceUrls": [
+    "https://peekgate.com/"
+  ],
+  "status": "discovered",
+  "discoveredAt": "2026-12-28T07:36:42.970Z",
+  "updatedAt": "2026-12-28T07:36:42.970Z"
+}
