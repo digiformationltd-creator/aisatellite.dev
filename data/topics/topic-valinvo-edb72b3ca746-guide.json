@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-valinvo-edb72b3ca746-guide",
+  "title": "How to Deploy Valinvo in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-valinvo-production",
+  "category": "free-tools",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for Valinvo.",
+  "targetKeywords": [
+    "Valinvo",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://valinvo.bmk-hub.com"
+  ],
+  "priorityScore": 62,
+  "contentGapRationale": "High developer demand for self-hosting Valinvo with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2026-12-28T12:51:18.443Z"
+}

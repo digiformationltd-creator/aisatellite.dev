@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-turbollm-eac5b2f3a914-guide",
+  "title": "How to Deploy TurboLLM in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-turbollm-production",
+  "category": "local-llm",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for TurboLLM.",
+  "targetKeywords": [
+    "TurboLLM",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://github.com/mohitsoni48/TurboLLM"
+  ],
+  "priorityScore": 88,
+  "contentGapRationale": "High developer demand for self-hosting TurboLLM with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2026-12-28T12:51:18.443Z"
+}

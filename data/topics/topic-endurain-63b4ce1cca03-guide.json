@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-endurain-63b4ce1cca03-guide",
+  "title": "How to Deploy Endurain in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-endurain-production",
+  "category": "free-tools",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for Endurain.",
+  "targetKeywords": [
+    "Endurain",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://endurain.com"
+  ],
+  "priorityScore": 62,
+  "contentGapRationale": "High developer demand for self-hosting Endurain with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2026-12-28T12:51:18.439Z"
+}

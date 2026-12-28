@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-quiltmesh-b1ae7520630a-guide",
+  "title": "How to Deploy quiltmesh in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-quiltmesh-production",
+  "category": "local-llm",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for quiltmesh.",
+  "targetKeywords": [
+    "quiltmesh",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://github.com/kdsmith18542/quiltmesh"
+  ],
+  "priorityScore": 95,
+  "contentGapRationale": "High developer demand for self-hosting quiltmesh with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2026-12-28T12:51:18.441Z"
+}

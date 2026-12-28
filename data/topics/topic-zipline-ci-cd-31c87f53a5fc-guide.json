@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-zipline-ci-cd-31c87f53a5fc-guide",
+  "title": "How to Deploy Zipline CI/CD in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-zipline-ci-cd-production",
+  "category": "free-tools",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for Zipline CI/CD.",
+  "targetKeywords": [
+    "Zipline CI/CD",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://zipline.fast"
+  ],
+  "priorityScore": 62,
+  "contentGapRationale": "High developer demand for self-hosting Zipline CI/CD with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2026-12-28T12:51:18.444Z"
+}

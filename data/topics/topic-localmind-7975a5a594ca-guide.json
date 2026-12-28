@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-localmind-7975a5a594ca-guide",
+  "title": "How to Deploy LocalMind in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-localmind-production",
+  "category": "local-llm",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for LocalMind.",
+  "targetKeywords": [
+    "LocalMind",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://github.com/BareNative/LocalMind"
+  ],
+  "priorityScore": 74,
+  "contentGapRationale": "High developer demand for self-hosting LocalMind with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2026-12-28T12:51:18.440Z"
+}

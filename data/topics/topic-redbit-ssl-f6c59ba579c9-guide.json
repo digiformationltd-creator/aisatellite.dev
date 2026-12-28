@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-redbit-ssl-f6c59ba579c9-guide",
+  "title": "How to Deploy RedBit SSL in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-redbit-ssl-production",
+  "category": "free-tools",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for RedBit SSL.",
+  "targetKeywords": [
+    "RedBit SSL",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://ssl.redbit.net/"
+  ],
+  "priorityScore": 62,
+  "contentGapRationale": "High developer demand for self-hosting RedBit SSL with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2026-12-28T12:51:18.441Z"
+}
