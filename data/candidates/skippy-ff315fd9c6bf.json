@@ -1,0 +1,31 @@
+{
+  "id": "skippy-ff315fd9c6bf",
+  "canonicalUrl": "https://github.com/Mesh-LLM/skippy",
+  "name": "skippy",
+  "description": "Skippy is an AI inference engine that powers Mesh LLM, for distributed and local workloads",
+  "category": "local-llm",
+  "tags": [
+    "apple-silicon",
+    "cuda",
+    "distributed-ai",
+    "llm-inference",
+    "metal",
+    "rocm"
+  ],
+  "repositoryUrl": "https://github.com/Mesh-LLM/skippy",
+  "officialUrl": "https://meshllm.cloud",
+  "documentationUrl": "https://meshllm.cloud",
+  "licenseSpdx": "Apache-2.0",
+  "licenseEvidenceUrl": "https://github.com/Mesh-LLM/skippy/blob/main/LICENSE",
+  "freeClassification": "open_source",
+  "freeTierLimitations": [],
+  "githubStars": 11,
+  "githubForks": 17,
+  "lastRepositoryUpdate": "2026-12-29T07:05:41Z",
+  "evidenceUrls": [
+    "https://github.com/Mesh-LLM/skippy"
+  ],
+  "status": "discovered",
+  "discoveredAt": "2026-12-29T07:49:41.483Z",
+  "updatedAt": "2026-12-29T07:49:41.483Z"
+}

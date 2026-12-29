@@ -14,8 +14,7 @@
   "evidenceUrls": [
     "https://codeberg.org/stv0g/gose"
   ],
-  "status": "rejected",
-  "discoveredAt": "2026-12-28T07:36:43.019Z",
-  "updatedAt": "2026-12-28T07:36:43.019Z",
-  "rejectionReason": "Canonical link unreachable; No license information provided. Public availability does not imply open source.; Ineligible classification: unknown"
+  "status": "discovered",
+  "discoveredAt": "2026-12-29T07:49:40.424Z",
+  "updatedAt": "2026-12-29T07:49:40.424Z"
 }

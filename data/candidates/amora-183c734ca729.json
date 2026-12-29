@@ -1,0 +1,30 @@
+{
+  "id": "amora-183c734ca729",
+  "canonicalUrl": "https://github.com/crisbraatz/amora",
+  "name": "amora",
+  "description": "Build real software with any AI assistant, in any technology — without losing your progress, cluttering your project, or settling for generic results.",
+  "category": "ai-coding",
+  "tags": [
+    "agent-skills",
+    "ai-coding",
+    "antigravity",
+    "claude-code",
+    "codex",
+    "developer-tools",
+    "software-engineering"
+  ],
+  "repositoryUrl": "https://github.com/crisbraatz/amora",
+  "licenseSpdx": "MIT",
+  "licenseEvidenceUrl": "https://github.com/crisbraatz/amora/blob/main/LICENSE",
+  "freeClassification": "open_source",
+  "freeTierLimitations": [],
+  "githubStars": 0,
+  "githubForks": 0,
+  "lastRepositoryUpdate": "2026-12-29T04:48:39Z",
+  "evidenceUrls": [
+    "https://github.com/crisbraatz/amora"
+  ],
+  "status": "discovered",
+  "discoveredAt": "2026-12-29T07:49:41.842Z",
+  "updatedAt": "2026-12-29T07:49:41.842Z"
+}

@@ -31,15 +31,13 @@
   "documentationUrl": "https://loopforge.cn",
   "freeClassification": "unknown",
   "freeTierLimitations": [],
-  "githubStars": 7204,
-  "githubForks": 1041,
-  "lastRepositoryUpdate": "2026-12-28T07:05:16Z",
+  "githubStars": 7271,
+  "githubForks": 1052,
+  "lastRepositoryUpdate": "2026-12-29T07:11:49Z",
   "evidenceUrls": [
     "https://github.com/Tencent/LoopForge"
   ],
-  "status": "verified",
-  "discoveredAt": "2026-12-28T07:36:44.563Z",
-  "updatedAt": "2026-12-28T07:36:44.563Z",
-  "lastVerified": "2026-12-28T09:41:04.147Z",
-  "qualityScore": 80
+  "status": "discovered",
+  "discoveredAt": "2026-12-29T07:49:41.842Z",
+  "updatedAt": "2026-12-29T07:49:41.842Z"
 }

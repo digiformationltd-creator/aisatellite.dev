@@ -14,9 +14,7 @@
   "evidenceUrls": [
     "https://github.com/coder/code-server"
   ],
-  "status": "verified",
-  "discoveredAt": "2026-12-28T07:36:43.024Z",
-  "updatedAt": "2026-12-28T07:36:43.024Z",
-  "lastVerified": "2026-12-28T09:31:36.008Z",
-  "qualityScore": 55
+  "status": "discovered",
+  "discoveredAt": "2026-12-29T07:49:40.426Z",
+  "updatedAt": "2026-12-29T07:49:40.426Z"
 }

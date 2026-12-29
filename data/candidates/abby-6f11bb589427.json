@@ -14,8 +14,7 @@
   "evidenceUrls": [
     "https://www.tryabby.com"
   ],
-  "status": "rejected",
-  "discoveredAt": "2026-12-28T07:36:42.977Z",
-  "updatedAt": "2026-12-28T07:36:42.977Z",
-  "rejectionReason": "Canonical link unreachable; No license information provided. Public availability does not imply open source.; Ineligible classification: unknown"
+  "status": "discovered",
+  "discoveredAt": "2026-12-29T07:49:40.334Z",
+  "updatedAt": "2026-12-29T07:49:40.334Z"
 }

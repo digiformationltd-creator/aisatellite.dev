@@ -14,9 +14,7 @@
   "evidenceUrls": [
     "https://technitium.com/dns/"
   ],
-  "status": "verified",
-  "discoveredAt": "2026-12-28T07:36:43.018Z",
-  "updatedAt": "2026-12-28T07:36:43.018Z",
-  "lastVerified": "2026-12-28T09:50:21.983Z",
-  "qualityScore": 52
+  "status": "discovered",
+  "discoveredAt": "2026-12-29T07:49:40.423Z",
+  "updatedAt": "2026-12-29T07:49:40.423Z"
 }

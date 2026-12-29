@@ -2,7 +2,7 @@
   "id": "meshcentral-69c00e37ae55",
   "canonicalUrl": "https://meshcentral.com/",
   "name": "MeshCentral",
-  "description": "Run your own web server to remotely manage and control computers on a local network or anywhere on the internet. ([Source Code](https://github.com/Ylianst/MeshCentral)) `Apache-2.0` `Nodejs`",
+  "description": "Run your own web server to remotely manage and control computers on a local network or anywhere on the internet. ([Source Code](https://github.com/MeshCentral-org/MeshCentral)) `Apache-2.0` `Nodejs`",
   "category": "free-tools",
   "tags": [
     "free-tools",
@@ -14,9 +14,7 @@
   "evidenceUrls": [
     "https://meshcentral.com/"
   ],
-  "status": "verified",
-  "discoveredAt": "2026-12-28T07:36:43.023Z",
-  "updatedAt": "2026-12-28T07:36:43.023Z",
-  "lastVerified": "2026-12-28T09:41:43.782Z",
-  "qualityScore": 52
+  "status": "discovered",
+  "discoveredAt": "2026-12-29T07:49:40.426Z",
+  "updatedAt": "2026-12-29T07:49:40.426Z"
 }

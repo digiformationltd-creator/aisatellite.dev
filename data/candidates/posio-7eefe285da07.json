@@ -14,9 +14,7 @@
   "evidenceUrls": [
     "https://github.com/abrenaut/posio"
   ],
-  "status": "verified",
-  "discoveredAt": "2026-12-28T07:36:43.019Z",
-  "updatedAt": "2026-12-28T07:36:43.019Z",
-  "lastVerified": "2026-12-28T09:45:11.470Z",
-  "qualityScore": 55
+  "status": "discovered",
+  "discoveredAt": "2026-12-29T07:49:40.424Z",
+  "updatedAt": "2026-12-29T07:49:40.424Z"
 }
