@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-zexahosting-2ea2978f5a62-guide",
+  "title": "How to Deploy ZexaHosting in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-zexahosting-production",
+  "category": "free-tools",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for ZexaHosting.",
+  "targetKeywords": [
+    "ZexaHosting",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://zexahost.org"
+  ],
+  "priorityScore": 62,
+  "contentGapRationale": "High developer demand for self-hosting ZexaHosting with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2026-12-29T12:03:57.593Z"
+}

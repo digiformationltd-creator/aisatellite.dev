@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-agent-kanban-dbe9fc771b1e-guide",
+  "title": "How to Deploy agent-kanban in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-agent-kanban-production",
+  "category": "ai-coding",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for agent-kanban.",
+  "targetKeywords": [
+    "agent-kanban",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://github.com/nickfast2025/agent-kanban"
+  ],
+  "priorityScore": 85,
+  "contentGapRationale": "High developer demand for self-hosting agent-kanban with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2026-12-29T12:03:57.587Z"
+}

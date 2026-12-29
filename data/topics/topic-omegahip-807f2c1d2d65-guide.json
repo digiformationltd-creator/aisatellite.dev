@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-omegahip-807f2c1d2d65-guide",
+  "title": "How to Deploy OmegaHIP in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-omegahip-production",
+  "category": "local-llm",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for OmegaHIP.",
+  "targetKeywords": [
+    "OmegaHIP",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://github.com/kanten2/OmegaHIP"
+  ],
+  "priorityScore": 95,
+  "contentGapRationale": "High developer demand for self-hosting OmegaHIP with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2026-12-29T12:03:57.590Z"
+}

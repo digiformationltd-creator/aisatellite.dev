@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-promptkit-f7b08d3bb2c4-guide",
+  "title": "How to Deploy promptkit in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-promptkit-production",
+  "category": "free-ai-tools",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for promptkit.",
+  "targetKeywords": [
+    "promptkit",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://github.com/HumeraShykh/promptkit"
+  ],
+  "priorityScore": 85,
+  "contentGapRationale": "High developer demand for self-hosting promptkit with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2026-12-29T12:03:57.590Z"
+}

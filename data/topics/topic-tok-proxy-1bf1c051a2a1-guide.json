@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-tok-proxy-1bf1c051a2a1-guide",
+  "title": "How to Deploy tok-proxy in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-tok-proxy-production",
+  "category": "ai-coding",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for tok-proxy.",
+  "targetKeywords": [
+    "tok-proxy",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://github.com/Kevalgor12/tok-proxy"
+  ],
+  "priorityScore": 88,
+  "contentGapRationale": "High developer demand for self-hosting tok-proxy with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2026-12-29T12:03:57.592Z"
+}
