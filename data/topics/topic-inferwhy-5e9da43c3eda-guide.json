@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-inferwhy-5e9da43c3eda-guide",
+  "title": "How to Deploy inferwhy in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-inferwhy-production",
+  "category": "local-llm",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for inferwhy.",
+  "targetKeywords": [
+    "inferwhy",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://github.com/mqasimca/inferwhy"
+  ],
+  "priorityScore": 74,
+  "contentGapRationale": "High developer demand for self-hosting inferwhy with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2026-12-30T11:37:12.792Z"
+}

@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-flashprove-serve-95559e1a2687-guide",
+  "title": "How to Deploy FlashProve-Serve in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-flashprove-serve-production",
+  "category": "local-llm",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for FlashProve-Serve.",
+  "targetKeywords": [
+    "FlashProve-Serve",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://github.com/s-JoL/FlashProve-Serve"
+  ],
+  "priorityScore": 95,
+  "contentGapRationale": "High developer demand for self-hosting FlashProve-Serve with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2026-12-30T11:37:12.791Z"
+}

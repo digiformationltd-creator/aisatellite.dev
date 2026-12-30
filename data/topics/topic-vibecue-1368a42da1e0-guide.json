@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-vibecue-1368a42da1e0-guide",
+  "title": "How to Deploy vibecue in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-vibecue-production",
+  "category": "ai-coding",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for vibecue.",
+  "targetKeywords": [
+    "vibecue",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://github.com/Iphsiibl/vibecue"
+  ],
+  "priorityScore": 85,
+  "contentGapRationale": "High developer demand for self-hosting vibecue with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2026-12-30T11:37:12.797Z"
+}
