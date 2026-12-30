@@ -1,0 +1,39 @@
+{
+  "id": "codexpilot-658052fca836",
+  "canonicalUrl": "https://github.com/zaxx2006/CodexPilot",
+  "name": "CodexPilot",
+  "description": "Lightweight Windows desktop assistant for OpenAI Codex: real-time 5h/weekly quota monitor, auto-resume on usageLimitExceeded, new-chat scheduler with project & file attachments, wake lock, and dual-account relay. | OpenAI Codex 5小时额度监控与自动续跑桌面助手",
+  "category": "ai-coding",
+  "tags": [
+    "ai-coding",
+    "auto-resume",
+    "automation",
+    "codex",
+    "codex-app-server",
+    "codex-cli",
+    "coding-agent",
+    "csharp",
+    "developer-tools",
+    "multi-account",
+    "openai-codex",
+    "productivity",
+    "quota-monitor",
+    "rate-limit",
+    "windows-desktop",
+    "wpf"
+  ],
+  "repositoryUrl": "https://github.com/zaxx2006/CodexPilot",
+  "licenseSpdx": "MIT",
+  "licenseEvidenceUrl": "https://github.com/zaxx2006/CodexPilot/blob/main/LICENSE",
+  "freeClassification": "open_source",
+  "freeTierLimitations": [],
+  "githubStars": 1,
+  "githubForks": 0,
+  "lastRepositoryUpdate": "2026-12-30T05:17:36Z",
+  "evidenceUrls": [
+    "https://github.com/zaxx2006/CodexPilot"
+  ],
+  "status": "discovered",
+  "discoveredAt": "2026-12-30T07:29:54.114Z",
+  "updatedAt": "2026-12-30T07:29:54.114Z"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "fecode-37ae157475fa",
+  "canonicalUrl": "https://github.com/Abhijat05/FeCode",
+  "name": "FeCode",
+  "description": "A safety-first, plan-driven terminal coding assistant for developers.",
+  "category": "ai-coding",
+  "tags": [
+    "ai-coding",
+    "ai-coding-assistant",
+    "automation",
+    "claude",
+    "cli",
+    "gemini",
+    "interactive",
+    "llm",
+    "ollama",
+    "openai",
+    "safety-first",
+    "terminal-ui",
+    "typescript"
+  ],
+  "repositoryUrl": "https://github.com/Abhijat05/FeCode",
+  "officialUrl": "https://github.com/Abhijat05/FeCode/blob/master/README.md",
+  "documentationUrl": "https://github.com/Abhijat05/FeCode/blob/master/README.md",
+  "licenseSpdx": "MIT",
+  "licenseEvidenceUrl": "https://github.com/Abhijat05/FeCode/blob/main/LICENSE",
+  "freeClassification": "open_source",
+  "freeTierLimitations": [],
+  "githubStars": 2,
+  "githubForks": 1,
+  "lastRepositoryUpdate": "2026-12-30T06:53:52Z",
+  "evidenceUrls": [
+    "https://github.com/Abhijat05/FeCode"
+  ],
+  "status": "discovered",
+  "discoveredAt": "2026-12-30T07:29:54.114Z",
+  "updatedAt": "2026-12-30T07:29:54.114Z"
+}

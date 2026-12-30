@@ -1,0 +1,33 @@
+{
+  "id": "swarm-matrix-clean-a3dc626a49eb",
+  "canonicalUrl": "https://github.com/keepdevops/swarm-matrix-clean",
+  "name": "swarm-matrix-clean",
+  "description": "matrix-safe: air-gapped multi-engine inference scaffolding for local LLMs, with one Python control plane over interchangeable backends.",
+  "category": "local-llm",
+  "tags": [
+    "airgap",
+    "llama-cpp",
+    "llm-inference",
+    "local-llm",
+    "multi-agent",
+    "python",
+    "typescript",
+    "vllm"
+  ],
+  "repositoryUrl": "https://github.com/keepdevops/swarm-matrix-clean",
+  "officialUrl": "https://keepdevops.github.io/swarm-matrix-clean/",
+  "documentationUrl": "https://keepdevops.github.io/swarm-matrix-clean/",
+  "licenseSpdx": "Apache-2.0",
+  "licenseEvidenceUrl": "https://github.com/keepdevops/swarm-matrix-clean/blob/main/LICENSE",
+  "freeClassification": "open_source",
+  "freeTierLimitations": [],
+  "githubStars": 0,
+  "githubForks": 0,
+  "lastRepositoryUpdate": "2026-12-30T07:17:38Z",
+  "evidenceUrls": [
+    "https://github.com/keepdevops/swarm-matrix-clean"
+  ],
+  "status": "discovered",
+  "discoveredAt": "2026-12-30T07:29:53.626Z",
+  "updatedAt": "2026-12-30T07:29:53.626Z"
+}

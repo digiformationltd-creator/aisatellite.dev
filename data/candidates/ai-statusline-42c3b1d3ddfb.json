@@ -25,13 +25,11 @@
   "freeTierLimitations": [],
   "githubStars": 0,
   "githubForks": 0,
-  "lastRepositoryUpdate": "2026-12-15T17:00:44Z",
+  "lastRepositoryUpdate": "2026-12-30T05:36:10Z",
   "evidenceUrls": [
     "https://github.com/mstuart/ai-statusline"
   ],
-  "status": "verified",
-  "discoveredAt": "2026-12-15T19:55:42.342Z",
-  "updatedAt": "2026-12-15T19:55:42.342Z",
-  "lastVerified": "2026-12-28T09:28:43.307Z",
-  "qualityScore": 78
+  "status": "discovered",
+  "discoveredAt": "2026-12-30T07:29:54.114Z",
+  "updatedAt": "2026-12-30T07:29:54.114Z"
 }

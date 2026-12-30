@@ -1,0 +1,41 @@
+{
+  "id": "local-llm-coding-bakeoff-e1ba6b6ad6f6",
+  "canonicalUrl": "https://github.com/LeoStehlik/local-llm-coding-bakeoff",
+  "name": "local-llm-coding-bakeoff",
+  "description": "How well do local LLMs actually code? Real engineering tasks, blind PR reviews, executable tests, reasoning efficiency and time to a working solution. Reproducible experiments on AMD Strix Halo.",
+  "category": "local-llm",
+  "tags": [
+    "code-review",
+    "coding-agents",
+    "flash-next",
+    "glm-5",
+    "llm-benchmark",
+    "llm-evaluation",
+    "llm-inference",
+    "local-inference",
+    "local-llm",
+    "loop-adapter",
+    "muse-glimmer",
+    "opencode",
+    "qwen",
+    "qwen3-8",
+    "qwen4",
+    "reproducible-research",
+    "skeptikal-techie",
+    "sqlite",
+    "strix-halo",
+    "wrenlore"
+  ],
+  "repositoryUrl": "https://github.com/LeoStehlik/local-llm-coding-bakeoff",
+  "freeClassification": "unknown",
+  "freeTierLimitations": [],
+  "githubStars": 0,
+  "githubForks": 0,
+  "lastRepositoryUpdate": "2026-12-30T07:14:16Z",
+  "evidenceUrls": [
+    "https://github.com/LeoStehlik/local-llm-coding-bakeoff"
+  ],
+  "status": "discovered",
+  "discoveredAt": "2026-12-30T07:29:53.626Z",
+  "updatedAt": "2026-12-30T07:29:53.626Z"
+}

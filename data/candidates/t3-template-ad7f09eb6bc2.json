@@ -1,0 +1,33 @@
+{
+  "id": "t3-template-ad7f09eb6bc2",
+  "canonicalUrl": "https://github.com/mengleangyoeun/T3-Template",
+  "name": "T3-Template",
+  "description": "Build, test, and review software with one AI assistant or a team of agents in T3 Code.",
+  "category": "ai-coding",
+  "tags": [
+    "agent-orchestration",
+    "ai-agents",
+    "ai-coding",
+    "claude-code",
+    "codex",
+    "developer-tools",
+    "gemini",
+    "multi-agent",
+    "project-template",
+    "t3-code"
+  ],
+  "repositoryUrl": "https://github.com/mengleangyoeun/T3-Template",
+  "licenseSpdx": "MIT",
+  "licenseEvidenceUrl": "https://github.com/mengleangyoeun/T3-Template/blob/main/LICENSE",
+  "freeClassification": "open_source",
+  "freeTierLimitations": [],
+  "githubStars": 0,
+  "githubForks": 0,
+  "lastRepositoryUpdate": "2026-12-30T06:31:47Z",
+  "evidenceUrls": [
+    "https://github.com/mengleangyoeun/T3-Template"
+  ],
+  "status": "discovered",
+  "discoveredAt": "2026-12-30T07:29:54.114Z",
+  "updatedAt": "2026-12-30T07:29:54.114Z"
+}

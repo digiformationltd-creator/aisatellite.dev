@@ -1,0 +1,37 @@
+{
+  "id": "llmrig-0001cc3a7615",
+  "canonicalUrl": "https://github.com/sunilteja93/llmrig",
+  "name": "llmrig",
+  "description": "Know what your rig can run. Open compatibility and performance intelligence for local AI.",
+  "category": "local-llm",
+  "tags": [
+    "apple-silicon",
+    "benchmarking",
+    "hardware-compatibility",
+    "llama-cpp",
+    "llm",
+    "llm-inference",
+    "local-ai",
+    "local-llm",
+    "mlx-lm",
+    "ollama",
+    "python",
+    "qwen"
+  ],
+  "repositoryUrl": "https://github.com/sunilteja93/llmrig",
+  "officialUrl": "https://pypi.org/project/llmrig/",
+  "documentationUrl": "https://pypi.org/project/llmrig/",
+  "licenseSpdx": "MIT",
+  "licenseEvidenceUrl": "https://github.com/sunilteja93/llmrig/blob/main/LICENSE",
+  "freeClassification": "open_source",
+  "freeTierLimitations": [],
+  "githubStars": 3,
+  "githubForks": 0,
+  "lastRepositoryUpdate": "2026-12-30T07:01:59Z",
+  "evidenceUrls": [
+    "https://github.com/sunilteja93/llmrig"
+  ],
+  "status": "discovered",
+  "discoveredAt": "2026-12-30T07:29:53.626Z",
+  "updatedAt": "2026-12-30T07:29:53.626Z"
+}

@@ -2,10 +2,12 @@
   "id": "xylonpu-7f25993e3287",
   "canonicalUrl": "https://github.com/XylolabsInc/xyloNPU",
   "name": "xyloNPU",
-  "description": "LLM runtime with backends for DEEPX DX-M1, Mobilint ARIES, Tenstorrent Tensix and QCS6490 DragonWing NPUs. Rust core, Python CLI and a local chat server.",
+  "description": "LLM runtime for Apple Neural Engine, DEEPX DX-M1, Mobilint ARIES, Tenstorrent Tensix and QCS6490 DragonWing. Rust core, Python CLI and a local chat server.",
   "category": "local-llm",
   "tags": [
+    "apple-neural-engine",
     "aries",
+    "coreml",
     "deepx",
     "deepx-npu",
     "dx-m1",
@@ -31,13 +33,11 @@
   "freeTierLimitations": [],
   "githubStars": 0,
   "githubForks": 0,
-  "lastRepositoryUpdate": "2026-12-25T06:46:46Z",
+  "lastRepositoryUpdate": "2026-12-30T07:27:59Z",
   "evidenceUrls": [
     "https://github.com/XylolabsInc/xyloNPU"
   ],
-  "status": "verified",
-  "discoveredAt": "2026-12-25T07:14:17.666Z",
-  "updatedAt": "2026-12-25T07:14:17.666Z",
-  "lastVerified": "2026-12-28T09:53:06.836Z",
-  "qualityScore": 89
+  "status": "discovered",
+  "discoveredAt": "2026-12-30T07:29:53.626Z",
+  "updatedAt": "2026-12-30T07:29:53.626Z"
 }

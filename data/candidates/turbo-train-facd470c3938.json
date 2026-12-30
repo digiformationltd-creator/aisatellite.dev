@@ -1,0 +1,31 @@
+{
+  "id": "turbo-train-facd470c3938",
+  "canonicalUrl": "https://github.com/HUR-ALI-110/turbo-train",
+  "name": "turbo-train",
+  "description": "Keeps your AI coding assistant on the agreed scope: one open task, requests placed before they are built, proof before done. For Claude Code, Codex and Cursor.",
+  "category": "ai-coding",
+  "tags": [
+    "agent-skills",
+    "ai-coding",
+    "claude-code",
+    "codex",
+    "cursor",
+    "developer-tools"
+  ],
+  "repositoryUrl": "https://github.com/HUR-ALI-110/turbo-train",
+  "officialUrl": "https://hur-ali-110.github.io/turbo-train/",
+  "documentationUrl": "https://hur-ali-110.github.io/turbo-train/",
+  "licenseSpdx": "MIT",
+  "licenseEvidenceUrl": "https://github.com/HUR-ALI-110/turbo-train/blob/main/LICENSE",
+  "freeClassification": "open_source",
+  "freeTierLimitations": [],
+  "githubStars": 1,
+  "githubForks": 0,
+  "lastRepositoryUpdate": "2026-12-30T06:17:31Z",
+  "evidenceUrls": [
+    "https://github.com/HUR-ALI-110/turbo-train"
+  ],
+  "status": "discovered",
+  "discoveredAt": "2026-12-30T07:29:54.114Z",
+  "updatedAt": "2026-12-30T07:29:54.114Z"
+}

@@ -22,13 +22,11 @@
   "freeTierLimitations": [],
   "githubStars": 4,
   "githubForks": 0,
-  "lastRepositoryUpdate": "2026-12-28T05:29:04Z",
+  "lastRepositoryUpdate": "2026-12-30T05:26:13Z",
   "evidenceUrls": [
     "https://github.com/zatxm/sshsail"
   ],
-  "status": "verified",
-  "discoveredAt": "2026-12-28T07:36:44.563Z",
-  "updatedAt": "2026-12-28T07:36:44.563Z",
-  "lastVerified": "2026-12-28T09:49:20.869Z",
-  "qualityScore": 64
+  "status": "discovered",
+  "discoveredAt": "2026-12-30T07:29:54.114Z",
+  "updatedAt": "2026-12-30T07:29:54.114Z"
 }
