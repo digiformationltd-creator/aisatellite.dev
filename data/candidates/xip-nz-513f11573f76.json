@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://xip.nz/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-31T07:34:15.218Z",
-  "updatedAt": "2026-12-31T07:34:15.218Z"
+  "updatedAt": "2026-12-31T07:34:15.218Z",
+  "lastVerified": "2026-12-31T09:27:09.502Z",
+  "qualityScore": 52
 }

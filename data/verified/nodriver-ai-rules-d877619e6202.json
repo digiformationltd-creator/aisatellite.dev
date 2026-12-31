@@ -1,0 +1,33 @@
+{
+  "id": "nodriver-ai-rules-d877619e6202",
+  "canonicalUrl": "https://github.com/YasakaH/nodriver-ai-rules",
+  "name": "nodriver-ai-rules",
+  "description": "Instruction files that help AI coding assistants write correct async nodriver code: AGENTS.md, Cursor rules, CLAUDE.md, Copilot instructions, plus a tested starter",
+  "category": "ai-coding",
+  "tags": [
+    "agents-md",
+    "ai-coding",
+    "browser-automation",
+    "cursor-rules",
+    "nodriver",
+    "python",
+    "selenium",
+    "web-scraping"
+  ],
+  "repositoryUrl": "https://github.com/YasakaH/nodriver-ai-rules",
+  "licenseSpdx": "MIT",
+  "licenseEvidenceUrl": "https://github.com/YasakaH/nodriver-ai-rules/blob/main/LICENSE",
+  "freeClassification": "open_source",
+  "freeTierLimitations": [],
+  "githubStars": 0,
+  "githubForks": 0,
+  "lastRepositoryUpdate": "2026-12-31T07:25:41Z",
+  "evidenceUrls": [
+    "https://github.com/YasakaH/nodriver-ai-rules"
+  ],
+  "status": "verified",
+  "discoveredAt": "2026-12-31T07:34:16.915Z",
+  "updatedAt": "2026-12-31T07:34:16.915Z",
+  "lastVerified": "2026-12-31T09:16:27.599Z",
+  "qualityScore": 78
+}

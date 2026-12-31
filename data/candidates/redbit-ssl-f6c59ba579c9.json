@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://ssl.redbit.net/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-31T07:34:15.211Z",
-  "updatedAt": "2026-12-31T07:34:15.211Z"
+  "updatedAt": "2026-12-31T07:34:15.211Z",
+  "lastVerified": "2026-12-31T09:19:58.338Z",
+  "qualityScore": 52
 }

@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://ralue.app"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-31T07:34:15.215Z",
-  "updatedAt": "2026-12-31T07:34:15.215Z"
+  "updatedAt": "2026-12-31T07:34:15.215Z",
+  "lastVerified": "2026-12-31T09:19:47.453Z",
+  "qualityScore": 52
 }

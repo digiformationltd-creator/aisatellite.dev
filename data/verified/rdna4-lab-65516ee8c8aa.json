@@ -1,0 +1,38 @@
+{
+  "id": "rdna4-lab-65516ee8c8aa",
+  "canonicalUrl": "https://github.com/parth-thakre/rdna4-lab",
+  "name": "rdna4-lab",
+  "description": "Local AI for 9070 XT",
+  "category": "local-llm",
+  "tags": [
+    "amd",
+    "exl3",
+    "exllamav3",
+    "inkling",
+    "llm",
+    "llm-inference",
+    "local-llm",
+    "muse-glimmer",
+    "omarchy",
+    "qwen",
+    "radeon",
+    "rdna4",
+    "rocm",
+    "speculative-decoding",
+    "tabbyapi"
+  ],
+  "repositoryUrl": "https://github.com/parth-thakre/rdna4-lab",
+  "freeClassification": "unknown",
+  "freeTierLimitations": [],
+  "githubStars": 44,
+  "githubForks": 5,
+  "lastRepositoryUpdate": "2026-12-29T06:36:44Z",
+  "evidenceUrls": [
+    "https://github.com/parth-thakre/rdna4-lab"
+  ],
+  "status": "verified",
+  "discoveredAt": "2026-12-29T07:49:41.483Z",
+  "updatedAt": "2026-12-29T07:49:41.483Z",
+  "lastVerified": "2026-12-31T09:19:49.620Z",
+  "qualityScore": 61
+}

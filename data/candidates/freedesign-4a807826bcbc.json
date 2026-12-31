@@ -29,7 +29,9 @@
   "evidenceUrls": [
     "https://github.com/AIPMAndy/FreeDesign"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-30T07:29:53.242Z",
-  "updatedAt": "2026-12-30T07:29:53.242Z"
+  "updatedAt": "2026-12-30T07:29:53.242Z",
+  "lastVerified": "2026-12-31T09:09:29.640Z",
+  "qualityScore": 91
 }

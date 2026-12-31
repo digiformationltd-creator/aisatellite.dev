@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://a7s.ai/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-31T07:34:15.229Z",
-  "updatedAt": "2026-12-31T07:34:15.229Z"
+  "updatedAt": "2026-12-31T07:34:15.229Z",
+  "lastVerified": "2026-12-31T09:02:20.697Z",
+  "qualityScore": 52
 }

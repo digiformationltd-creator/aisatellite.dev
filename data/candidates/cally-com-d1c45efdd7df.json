@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://cally.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-31T07:34:15.207Z",
-  "updatedAt": "2026-12-31T07:34:15.207Z"
+  "updatedAt": "2026-12-31T07:34:15.207Z",
+  "lastVerified": "2026-12-31T09:04:51.520Z",
+  "qualityScore": 52
 }

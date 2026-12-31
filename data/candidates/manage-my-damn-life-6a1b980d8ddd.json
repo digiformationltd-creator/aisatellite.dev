@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://intri.in/manage-my-damn-life/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-31T07:34:15.336Z",
-  "updatedAt": "2026-12-31T07:34:15.336Z"
+  "updatedAt": "2026-12-31T07:34:15.336Z",
+  "lastVerified": "2026-12-31T09:14:59.822Z",
+  "qualityScore": 52
 }

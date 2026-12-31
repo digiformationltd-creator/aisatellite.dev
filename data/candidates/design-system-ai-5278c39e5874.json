@@ -32,7 +32,9 @@
   "evidenceUrls": [
     "https://github.com/federicovecce/design-system-ai"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-31T07:34:16.915Z",
-  "updatedAt": "2026-12-31T07:34:16.915Z"
+  "updatedAt": "2026-12-31T07:34:16.915Z",
+  "lastVerified": "2026-12-31T09:06:46.108Z",
+  "qualityScore": 78
 }

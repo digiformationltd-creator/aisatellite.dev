@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://github.com/blackcandy-org/blackcandy"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-31T07:34:15.339Z",
-  "updatedAt": "2026-12-31T07:34:15.339Z"
+  "updatedAt": "2026-12-31T07:34:15.339Z",
+  "lastVerified": "2026-12-31T09:04:24.866Z",
+  "qualityScore": 55
 }

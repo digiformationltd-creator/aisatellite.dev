@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://zoho.com/campaigns"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-31T07:34:15.204Z",
-  "updatedAt": "2026-12-31T07:34:15.204Z"
+  "updatedAt": "2026-12-31T07:34:15.204Z",
+  "lastVerified": "2026-12-31T09:04:51.682Z",
+  "qualityScore": 47
 }

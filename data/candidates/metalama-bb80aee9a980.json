@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.postsharp.net/metalama"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-31T07:34:15.209Z",
-  "updatedAt": "2026-12-31T07:34:15.209Z"
+  "updatedAt": "2026-12-31T07:34:15.209Z",
+  "lastVerified": "2026-12-31T09:15:23.823Z",
+  "qualityScore": 52
 }

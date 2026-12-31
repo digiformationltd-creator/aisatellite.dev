@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.traccar.org/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-31T07:34:15.339Z",
-  "updatedAt": "2026-12-31T07:34:15.339Z"
+  "updatedAt": "2026-12-31T07:34:15.339Z",
+  "lastVerified": "2026-12-31T09:25:11.937Z",
+  "qualityScore": 52
 }

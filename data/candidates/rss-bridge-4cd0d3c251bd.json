@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://github.com/RSS-Bridge/rss-bridge"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-31T07:34:15.338Z",
-  "updatedAt": "2026-12-31T07:34:15.338Z"
+  "updatedAt": "2026-12-31T07:34:15.338Z",
+  "lastVerified": "2026-12-31T09:20:35.912Z",
+  "qualityScore": 55
 }

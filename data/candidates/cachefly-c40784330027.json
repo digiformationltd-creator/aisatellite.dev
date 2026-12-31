@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://portal.cachefly.com/signup/free2023"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-31T07:34:15.217Z",
-  "updatedAt": "2026-12-31T07:34:15.217Z"
+  "updatedAt": "2026-12-31T07:34:15.217Z",
+  "lastVerified": "2026-12-31T09:04:47.207Z",
+  "qualityScore": 52
 }

@@ -25,7 +25,9 @@
   "evidenceUrls": [
     "https://github.com/HUR-ALI-110/turbo-train"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-30T07:29:54.114Z",
-  "updatedAt": "2026-12-30T07:29:54.114Z"
+  "updatedAt": "2026-12-30T07:29:54.114Z",
+  "lastVerified": "2026-12-31T09:25:31.778Z",
+  "qualityScore": 89
 }

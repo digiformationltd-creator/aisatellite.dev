@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://wrapapi.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-31T07:34:15.207Z",
-  "updatedAt": "2026-12-31T07:34:15.207Z"
+  "updatedAt": "2026-12-31T07:34:15.207Z",
+  "lastVerified": "2026-12-31T09:27:05.312Z",
+  "qualityScore": 52
 }

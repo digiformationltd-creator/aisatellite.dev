@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://airflow.apache.org/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-31T07:34:15.336Z",
-  "updatedAt": "2026-12-31T07:34:15.336Z"
+  "updatedAt": "2026-12-31T07:34:15.336Z",
+  "lastVerified": "2026-12-31T09:03:20.322Z",
+  "qualityScore": 52
 }

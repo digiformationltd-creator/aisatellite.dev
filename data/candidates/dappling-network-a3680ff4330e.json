@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.dappling.network/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-31T07:34:15.218Z",
-  "updatedAt": "2026-12-31T07:34:15.218Z"
+  "updatedAt": "2026-12-31T07:34:15.218Z",
+  "lastVerified": "2026-12-31T09:06:21.747Z",
+  "qualityScore": 52
 }

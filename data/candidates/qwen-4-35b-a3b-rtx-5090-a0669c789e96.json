@@ -32,7 +32,9 @@
   "evidenceUrls": [
     "https://github.com/celesrenata/qwen-4-35b-a3b-rtx-5090"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-31T07:34:16.444Z",
-  "updatedAt": "2026-12-31T07:34:16.444Z"
+  "updatedAt": "2026-12-31T07:34:16.444Z",
+  "lastVerified": "2026-12-31T09:19:40.361Z",
+  "qualityScore": 78
 }

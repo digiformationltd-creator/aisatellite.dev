@@ -37,7 +37,9 @@
   "evidenceUrls": [
     "https://github.com/arunniperk/radeon-foundry"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-31T07:34:16.444Z",
-  "updatedAt": "2026-12-31T07:34:16.444Z"
+  "updatedAt": "2026-12-31T07:34:16.444Z",
+  "lastVerified": "2026-12-31T09:19:44.236Z",
+  "qualityScore": 75
 }

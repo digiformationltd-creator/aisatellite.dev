@@ -35,7 +35,9 @@
   "evidenceUrls": [
     "https://github.com/LeoStehlik/local-llm-coding-bakeoff"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-30T07:29:53.626Z",
-  "updatedAt": "2026-12-30T07:29:53.626Z"
+  "updatedAt": "2026-12-30T07:29:53.626Z",
+  "lastVerified": "2026-12-31T09:14:10.494Z",
+  "qualityScore": 64
 }

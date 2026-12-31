@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://intensedebate.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-31T07:34:15.230Z",
-  "updatedAt": "2026-12-31T07:34:15.230Z"
+  "updatedAt": "2026-12-31T07:34:15.230Z",
+  "lastVerified": "2026-12-31T09:12:15.636Z",
+  "qualityScore": 52
 }

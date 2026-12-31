@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://developer.android.com/studio"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-31T07:34:15.225Z",
-  "updatedAt": "2026-12-31T07:34:15.225Z"
+  "updatedAt": "2026-12-31T07:34:15.225Z",
+  "lastVerified": "2026-12-31T09:03:11.500Z",
+  "qualityScore": 52
 }

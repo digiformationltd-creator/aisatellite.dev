@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://wiki.list.org/HyperKitty"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-31T07:34:15.337Z",
-  "updatedAt": "2026-12-31T07:34:15.337Z"
+  "updatedAt": "2026-12-31T07:34:15.337Z",
+  "lastVerified": "2026-12-31T09:11:51.024Z",
+  "qualityScore": 52
 }

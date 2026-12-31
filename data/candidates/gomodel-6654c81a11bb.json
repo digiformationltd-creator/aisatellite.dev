@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://gomodel.enterpilot.io/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-31T07:34:15.339Z",
-  "updatedAt": "2026-12-31T07:34:15.339Z"
+  "updatedAt": "2026-12-31T07:34:15.339Z",
+  "lastVerified": "2026-12-31T09:10:34.971Z",
+  "qualityScore": 52
 }

@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "http://sane-project.org/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-31T07:34:15.340Z",
-  "updatedAt": "2026-12-31T07:34:15.340Z"
+  "updatedAt": "2026-12-31T07:34:15.340Z",
+  "lastVerified": "2026-12-31T09:20:55.382Z",
+  "qualityScore": 52
 }

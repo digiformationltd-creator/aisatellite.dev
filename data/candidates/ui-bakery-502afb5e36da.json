@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://uibakery.io"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-31T07:34:15.217Z",
-  "updatedAt": "2026-12-31T07:34:15.217Z"
+  "updatedAt": "2026-12-31T07:34:15.217Z",
+  "lastVerified": "2026-12-31T09:25:40.758Z",
+  "qualityScore": 52
 }

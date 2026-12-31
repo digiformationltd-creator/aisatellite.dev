@@ -1,0 +1,38 @@
+{
+  "id": "open-9dfe1d694d0d",
+  "canonicalUrl": "https://github.com/ffillouxdev/open",
+  "name": "open",
+  "description": "See how fast your computer runs local AI models. Same test for everyone, using the Ollama you already have. Sends nothing.",
+  "category": "local-llm",
+  "tags": [
+    "benchmark",
+    "cli",
+    "golang",
+    "gpu",
+    "homelab",
+    "llm",
+    "llm-benchmark",
+    "llm-inference",
+    "local-ia",
+    "local-llm",
+    "ollama",
+    "privacy",
+    "self-hosted"
+  ],
+  "repositoryUrl": "https://github.com/ffillouxdev/open",
+  "licenseSpdx": "MIT",
+  "licenseEvidenceUrl": "https://github.com/ffillouxdev/open/blob/main/LICENSE",
+  "freeClassification": "open_source",
+  "freeTierLimitations": [],
+  "githubStars": 0,
+  "githubForks": 0,
+  "lastRepositoryUpdate": "2026-12-31T07:06:44Z",
+  "evidenceUrls": [
+    "https://github.com/ffillouxdev/open"
+  ],
+  "status": "verified",
+  "discoveredAt": "2026-12-31T07:34:16.444Z",
+  "updatedAt": "2026-12-31T07:34:16.444Z",
+  "lastVerified": "2026-12-31T09:16:54.449Z",
+  "qualityScore": 78
+}

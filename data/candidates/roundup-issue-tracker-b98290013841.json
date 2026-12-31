@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.roundup-tracker.org/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-31T07:34:15.342Z",
-  "updatedAt": "2026-12-31T07:34:15.342Z"
+  "updatedAt": "2026-12-31T07:34:15.342Z",
+  "lastVerified": "2026-12-31T09:20:30.544Z",
+  "qualityScore": 52
 }

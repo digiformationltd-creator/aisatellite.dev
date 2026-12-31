@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://algernon.roboticoverlords.org/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-31T07:34:15.342Z",
-  "updatedAt": "2026-12-31T07:34:15.342Z"
+  "updatedAt": "2026-12-31T07:34:15.342Z",
+  "lastVerified": "2026-12-31T09:02:56.832Z",
+  "qualityScore": 52
 }

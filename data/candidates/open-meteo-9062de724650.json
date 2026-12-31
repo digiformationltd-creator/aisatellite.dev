@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://open-meteo.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-31T07:34:15.340Z",
-  "updatedAt": "2026-12-31T07:34:15.340Z"
+  "updatedAt": "2026-12-31T07:34:15.340Z",
+  "lastVerified": "2026-12-31T09:16:58.919Z",
+  "qualityScore": 52
 }

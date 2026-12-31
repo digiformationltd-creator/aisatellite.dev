@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://wespeakenglish.github.io/polluSensWeb/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-31T07:34:15.339Z",
-  "updatedAt": "2026-12-31T07:34:15.339Z"
+  "updatedAt": "2026-12-31T07:34:15.339Z",
+  "lastVerified": "2026-12-31T09:18:52.632Z",
+  "qualityScore": 52
 }

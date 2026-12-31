@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://tuta.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-31T07:34:15.216Z",
-  "updatedAt": "2026-12-31T07:34:15.216Z"
+  "updatedAt": "2026-12-31T07:34:15.216Z",
+  "lastVerified": "2026-12-31T09:25:35.605Z",
+  "qualityScore": 52
 }

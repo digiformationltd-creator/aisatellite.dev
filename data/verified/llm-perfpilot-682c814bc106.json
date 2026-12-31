@@ -1,0 +1,37 @@
+{
+  "id": "llm-perfpilot-682c814bc106",
+  "canonicalUrl": "https://github.com/XQS154921/LLM-PerfPilot",
+  "name": "LLM-PerfPilot",
+  "description": "A bilingual guide and agent skill for tuning local LLM inference. Benchmark settings, check quality and preserve context length. | 本地大模型推理优化指南与 Agent 技能，实测对比参数，核验回答质量，保留上下文长度。",
+  "category": "local-llm",
+  "tags": [
+    "agent-skills",
+    "benchmarking",
+    "inference-optimization",
+    "kv-cache",
+    "llm",
+    "llm-inference",
+    "local-llm",
+    "mixture-of-experts",
+    "performance-tuning",
+    "speculative-decoding"
+  ],
+  "repositoryUrl": "https://github.com/XQS154921/LLM-PerfPilot",
+  "officialUrl": "https://github.com/XQS154921/LLM-PerfPilot/blob/main/skills/llm-perfpilot/references/guide.md",
+  "documentationUrl": "https://github.com/XQS154921/LLM-PerfPilot/blob/main/skills/llm-perfpilot/references/guide.md",
+  "licenseSpdx": "MIT",
+  "licenseEvidenceUrl": "https://github.com/XQS154921/LLM-PerfPilot/blob/main/LICENSE",
+  "freeClassification": "open_source",
+  "freeTierLimitations": [],
+  "githubStars": 0,
+  "githubForks": 0,
+  "lastRepositoryUpdate": "2026-12-29T07:22:20Z",
+  "evidenceUrls": [
+    "https://github.com/XQS154921/LLM-PerfPilot"
+  ],
+  "status": "verified",
+  "discoveredAt": "2026-12-29T07:49:41.483Z",
+  "updatedAt": "2026-12-29T07:49:41.483Z",
+  "lastVerified": "2026-12-31T09:13:58.014Z",
+  "qualityScore": 89
+}

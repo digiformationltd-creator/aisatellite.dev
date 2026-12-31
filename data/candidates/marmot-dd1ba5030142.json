@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://marmotdata.io"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-31T07:34:15.339Z",
-  "updatedAt": "2026-12-31T07:34:15.339Z"
+  "updatedAt": "2026-12-31T07:34:15.339Z",
+  "lastVerified": "2026-12-31T09:15:05.643Z",
+  "qualityScore": 52
 }

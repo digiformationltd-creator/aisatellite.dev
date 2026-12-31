@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.comet.com/site/products/opik/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-31T07:34:15.217Z",
-  "updatedAt": "2026-12-31T07:34:15.217Z"
+  "updatedAt": "2026-12-31T07:34:15.217Z",
+  "lastVerified": "2026-12-31T09:05:46.791Z",
+  "qualityScore": 52
 }

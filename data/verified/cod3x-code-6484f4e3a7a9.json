@@ -1,0 +1,37 @@
+{
+  "id": "cod3x-code-6484f4e3a7a9",
+  "canonicalUrl": "https://github.com/codexhaven/cod3x-code",
+  "name": "cod3x-code",
+  "description": "Experimental AI-built terminal coding assistant for Termux/Linux/macOS/Windows: 66 tools, 14 specialist agents, multi-agent swarm dispatch, MCP. Built by prompting Claude + Codex — rough, honest experiment, feedback wanted.",
+  "category": "ai-coding",
+  "tags": [
+    "ai-agent",
+    "ai-coding",
+    "claude-code",
+    "coding-assistant",
+    "developer-tools",
+    "llm",
+    "mcp",
+    "terminal",
+    "termux",
+    "typescript"
+  ],
+  "repositoryUrl": "https://github.com/codexhaven/cod3x-code",
+  "officialUrl": "https://github.com/codexhaven/cod3x-code",
+  "documentationUrl": "https://github.com/codexhaven/cod3x-code",
+  "licenseSpdx": "MIT",
+  "licenseEvidenceUrl": "https://github.com/codexhaven/cod3x-code/blob/main/LICENSE",
+  "freeClassification": "open_source",
+  "freeTierLimitations": [],
+  "githubStars": 2,
+  "githubForks": 1,
+  "lastRepositoryUpdate": "2026-12-29T04:50:39Z",
+  "evidenceUrls": [
+    "https://github.com/codexhaven/cod3x-code"
+  ],
+  "status": "verified",
+  "discoveredAt": "2026-12-29T07:49:41.842Z",
+  "updatedAt": "2026-12-29T07:49:41.842Z",
+  "lastVerified": "2026-12-31T09:05:35.772Z",
+  "qualityScore": 89
+}

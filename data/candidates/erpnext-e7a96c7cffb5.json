@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://frappe.io/erpnext"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-31T07:34:15.341Z",
-  "updatedAt": "2026-12-31T07:34:15.341Z"
+  "updatedAt": "2026-12-31T07:34:15.341Z",
+  "lastVerified": "2026-12-31T09:08:17.792Z",
+  "qualityScore": 52
 }

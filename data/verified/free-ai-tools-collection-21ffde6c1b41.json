@@ -2,7 +2,7 @@
   "id": "free-ai-tools-collection-21ffde6c1b41",
   "canonicalUrl": "https://github.com/lih496242/free-ai-tools-collection",
   "name": "free-ai-tools-collection",
-  "description": "22 runnable developer tools with live demos: MCP permission guard, secret scanner, webhook/queue idempotency, ledger reconcile, JWT rotation, revocation delay and more. 371 tests, all passing.",
+  "description": "38 runnable developer tools with live demos: MCP permission guard, secret scanner, webhook/queue idempotency, ledger reconcile, JWT rotation, revocation delay and more. 632 tests, all passing.",
   "category": "free-ai-tools",
   "tags": [
     "ai-tools",
@@ -40,8 +40,8 @@
     "https://github.com/lih496242/free-ai-tools-collection"
   ],
   "status": "verified",
-  "discoveredAt": "2026-12-28T07:36:43.634Z",
-  "updatedAt": "2026-12-28T07:36:43.634Z",
-  "lastVerified": "2026-12-28T09:35:48.167Z",
+  "discoveredAt": "2026-12-30T07:29:53.242Z",
+  "updatedAt": "2026-12-30T07:29:53.242Z",
+  "lastVerified": "2026-12-31T09:09:26.773Z",
   "qualityScore": 89
 }

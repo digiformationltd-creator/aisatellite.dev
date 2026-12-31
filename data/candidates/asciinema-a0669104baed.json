@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://asciinema.org/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-31T07:34:15.340Z",
-  "updatedAt": "2026-12-31T07:34:15.340Z"
+  "updatedAt": "2026-12-31T07:34:15.340Z",
+  "lastVerified": "2026-12-31T09:03:33.369Z",
+  "qualityScore": 52
 }

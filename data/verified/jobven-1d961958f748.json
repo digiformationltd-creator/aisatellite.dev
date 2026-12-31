@@ -1,0 +1,22 @@
+{
+  "id": "jobven-1d961958f748",
+  "canonicalUrl": "https://jobven.com/",
+  "name": "Jobven",
+  "description": "JSON API for jobs read directly from employers' own careers sites and applicant tracking systems. Covers over 50 Major ATS platforms such as Workday, Greenhouse, Lever, Ashby, SmartRecruiters and more. Get jobs via a Search API and webhooks, plus a MCP server.  Free plan: 300 jobs a month, plus 2,500 in the first 7 days.",
+  "category": "free-tools",
+  "tags": [
+    "free-tools",
+    "free-for-dev"
+  ],
+  "officialUrl": "https://jobven.com",
+  "freeClassification": "unknown",
+  "freeTierLimitations": [],
+  "evidenceUrls": [
+    "https://jobven.com"
+  ],
+  "status": "verified",
+  "discoveredAt": "2026-12-31T07:34:15.206Z",
+  "updatedAt": "2026-12-31T07:34:15.206Z",
+  "lastVerified": "2026-12-31T09:12:49.049Z",
+  "qualityScore": 52
+}

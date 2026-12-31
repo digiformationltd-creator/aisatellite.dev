@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://ckan.org"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-31T07:34:15.336Z",
-  "updatedAt": "2026-12-31T07:34:15.336Z"
+  "updatedAt": "2026-12-31T07:34:15.336Z",
+  "lastVerified": "2026-12-31T09:05:14.065Z",
+  "qualityScore": 52
 }

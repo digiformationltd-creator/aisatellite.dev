@@ -1,0 +1,43 @@
+{
+  "id": "rigbase-data-6cb177ffde0e",
+  "canonicalUrl": "https://github.com/getrigbase/rigbase-data",
+  "name": "rigbase-data",
+  "description": "Measured local-LLM tok/s on home hardware (CC BY 4.0) - from getrigbase.com",
+  "category": "local-llm",
+  "tags": [
+    "ai-hardware",
+    "apple-silicon",
+    "benchmark",
+    "dataset",
+    "dgx-spark",
+    "gguf",
+    "gpu",
+    "homelab",
+    "llama-cpp",
+    "llm-benchmark",
+    "llm-inference",
+    "local-llm",
+    "mlx",
+    "open-data",
+    "rtx-3090",
+    "vllm"
+  ],
+  "repositoryUrl": "https://github.com/getrigbase/rigbase-data",
+  "officialUrl": "https://getrigbase.com",
+  "documentationUrl": "https://getrigbase.com",
+  "licenseSpdx": "CC-BY-4.0",
+  "licenseEvidenceUrl": "https://github.com/getrigbase/rigbase-data/blob/main/LICENSE",
+  "freeClassification": "unknown",
+  "freeTierLimitations": [],
+  "githubStars": 0,
+  "githubForks": 0,
+  "lastRepositoryUpdate": "2026-12-31T06:51:33Z",
+  "evidenceUrls": [
+    "https://github.com/getrigbase/rigbase-data"
+  ],
+  "status": "verified",
+  "discoveredAt": "2026-12-31T07:34:16.444Z",
+  "updatedAt": "2026-12-31T07:34:16.444Z",
+  "lastVerified": "2026-12-31T09:20:23.798Z",
+  "qualityScore": 75
+}

@@ -39,7 +39,9 @@
   "evidenceUrls": [
     "https://github.com/zbrdc/fifi"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-31T07:34:16.444Z",
-  "updatedAt": "2026-12-31T07:34:16.444Z"
+  "updatedAt": "2026-12-31T07:34:16.444Z",
+  "lastVerified": "2026-12-31T09:08:43.966Z",
+  "qualityScore": 89
 }

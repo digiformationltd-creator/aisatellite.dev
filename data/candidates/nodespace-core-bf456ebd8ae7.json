@@ -33,7 +33,9 @@
   "evidenceUrls": [
     "https://github.com/NodeSpaceAI/nodespace-core"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-29T07:49:41.842Z",
-  "updatedAt": "2026-12-29T07:49:41.842Z"
+  "updatedAt": "2026-12-29T07:49:41.842Z",
+  "lastVerified": "2026-12-31T09:16:27.228Z",
+  "qualityScore": 75
 }

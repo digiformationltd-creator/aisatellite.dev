@@ -39,7 +39,9 @@
   "evidenceUrls": [
     "https://github.com/michielhdoteth/awesome-ai-agent-tools"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-31T07:34:16.915Z",
-  "updatedAt": "2026-12-31T07:34:16.915Z"
+  "updatedAt": "2026-12-31T07:34:16.915Z",
+  "lastVerified": "2026-12-31T09:03:48.921Z",
+  "qualityScore": 92
 }

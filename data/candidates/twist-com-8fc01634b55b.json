@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://twist.com"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-31T07:34:15.208Z",
-  "updatedAt": "2026-12-31T07:34:15.208Z"
+  "updatedAt": "2026-12-31T07:34:15.208Z",
+  "lastVerified": "2026-12-31T09:25:37.761Z",
+  "qualityScore": 52
 }

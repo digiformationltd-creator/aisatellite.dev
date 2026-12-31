@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://bubble.io/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-31T07:34:15.218Z",
-  "updatedAt": "2026-12-31T07:34:15.218Z"
+  "updatedAt": "2026-12-31T07:34:15.218Z",
+  "lastVerified": "2026-12-31T09:04:35.357Z",
+  "qualityScore": 52
 }

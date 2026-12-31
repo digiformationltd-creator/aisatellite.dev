@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://mantledb.sh"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-31T07:34:15.223Z",
-  "updatedAt": "2026-12-31T07:34:15.223Z"
+  "updatedAt": "2026-12-31T07:34:15.223Z",
+  "lastVerified": "2026-12-31T09:15:02.408Z",
+  "qualityScore": 52
 }

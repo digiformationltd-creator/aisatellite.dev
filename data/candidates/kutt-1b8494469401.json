@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://kutt.to"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-31T07:34:15.342Z",
-  "updatedAt": "2026-12-31T07:34:15.342Z"
+  "updatedAt": "2026-12-31T07:34:15.342Z",
+  "lastVerified": "2026-12-31T09:13:22.643Z",
+  "qualityScore": 52
 }

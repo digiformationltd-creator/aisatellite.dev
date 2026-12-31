@@ -1,0 +1,37 @@
+{
+  "id": "infern-50e7c11deb3f",
+  "canonicalUrl": "https://github.com/jhaji2911/inferN",
+  "name": "inferN",
+  "description": "One mesh of AI across every device: laptops, phones and tablets share local LLMs, route around failures, and keep data where you say. Rust + Tauri + Ollama.",
+  "category": "local-llm",
+  "tags": [
+    "edge-ai",
+    "llm-inference",
+    "local-llm",
+    "mcp",
+    "mesh-network",
+    "ollama",
+    "privacy",
+    "rust",
+    "self-hosted",
+    "tauri"
+  ],
+  "repositoryUrl": "https://github.com/jhaji2911/inferN",
+  "officialUrl": "https://infern.pune411.workers.dev",
+  "documentationUrl": "https://infern.pune411.workers.dev",
+  "licenseSpdx": "Apache-2.0",
+  "licenseEvidenceUrl": "https://github.com/jhaji2911/inferN/blob/main/LICENSE",
+  "freeClassification": "open_source",
+  "freeTierLimitations": [],
+  "githubStars": 0,
+  "githubForks": 0,
+  "lastRepositoryUpdate": "2026-12-30T07:19:07Z",
+  "evidenceUrls": [
+    "https://github.com/jhaji2911/inferN"
+  ],
+  "status": "verified",
+  "discoveredAt": "2026-12-30T07:29:53.626Z",
+  "updatedAt": "2026-12-30T07:29:53.626Z",
+  "lastVerified": "2026-12-31T09:12:10.081Z",
+  "qualityScore": 89
+}

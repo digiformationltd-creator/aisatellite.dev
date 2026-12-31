@@ -30,7 +30,9 @@
   "evidenceUrls": [
     "https://github.com/ffillouxdev/open"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-31T07:34:16.444Z",
-  "updatedAt": "2026-12-31T07:34:16.444Z"
+  "updatedAt": "2026-12-31T07:34:16.444Z",
+  "lastVerified": "2026-12-31T09:16:54.449Z",
+  "qualityScore": 78
 }

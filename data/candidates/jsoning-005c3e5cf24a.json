@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://jsoning.com/api/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-31T07:34:15.206Z",
-  "updatedAt": "2026-12-31T07:34:15.206Z"
+  "updatedAt": "2026-12-31T07:34:15.206Z",
+  "lastVerified": "2026-12-31T09:12:53.574Z",
+  "qualityScore": 52
 }

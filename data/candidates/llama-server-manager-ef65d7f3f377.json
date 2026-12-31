@@ -34,7 +34,9 @@
   "evidenceUrls": [
     "https://github.com/jerrydong1988/llama-server-manager"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-30T07:29:53.626Z",
-  "updatedAt": "2026-12-30T07:29:53.626Z"
+  "updatedAt": "2026-12-30T07:29:53.626Z",
+  "lastVerified": "2026-12-31T09:13:55.295Z",
+  "qualityScore": 75
 }

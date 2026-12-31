@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://kardinal.ai/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-31T07:34:15.206Z",
-  "updatedAt": "2026-12-31T07:34:15.206Z"
+  "updatedAt": "2026-12-31T07:34:15.206Z",
+  "lastVerified": "2026-12-31T09:13:04.298Z",
+  "qualityScore": 52
 }

@@ -1,0 +1,42 @@
+{
+  "id": "llama-server-manager-ef65d7f3f377",
+  "canonicalUrl": "https://github.com/jerrydong1988/llama-server-manager",
+  "name": "llama-server-manager",
+  "description": "llama.cpp GUI and llama-server manager for Windows, macOS and Linux. Windows supports four native engines including llama.cpp, Gufo, FastFlowLM and Qwenox. Manage local LLMs and GGUF models, route OpenAI- and Anthropic-compatible requests, and monitor inference. | 本地大模型管理器，原生支持四种推理引擎，提供模型下载、多实例管理、API 路由与性能监控。",
+  "category": "local-llm",
+  "tags": [
+    "anthropic-api",
+    "fastflowlm",
+    "gguf",
+    "gufo",
+    "llama-cpp",
+    "llama-cpp-gui",
+    "llama-server",
+    "llamacpp",
+    "llm-inference",
+    "llm-server",
+    "local-llm",
+    "model-manager",
+    "openai-compatible",
+    "qwenox",
+    "rocm",
+    "tauri",
+    "vulkan"
+  ],
+  "repositoryUrl": "https://github.com/jerrydong1988/llama-server-manager",
+  "officialUrl": "https://docs.cnzone.net/",
+  "documentationUrl": "https://docs.cnzone.net/",
+  "freeClassification": "unknown",
+  "freeTierLimitations": [],
+  "githubStars": 9,
+  "githubForks": 0,
+  "lastRepositoryUpdate": "2026-12-30T05:56:46Z",
+  "evidenceUrls": [
+    "https://github.com/jerrydong1988/llama-server-manager"
+  ],
+  "status": "verified",
+  "discoveredAt": "2026-12-30T07:29:53.626Z",
+  "updatedAt": "2026-12-30T07:29:53.626Z",
+  "lastVerified": "2026-12-31T09:13:55.295Z",
+  "qualityScore": 75
+}

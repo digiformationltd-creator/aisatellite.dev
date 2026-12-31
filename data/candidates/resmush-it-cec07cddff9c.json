@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://resmush.it"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-31T07:34:15.224Z",
-  "updatedAt": "2026-12-31T07:34:15.224Z"
+  "updatedAt": "2026-12-31T07:34:15.224Z",
+  "lastVerified": "2026-12-31T09:20:15.404Z",
+  "qualityScore": 52
 }

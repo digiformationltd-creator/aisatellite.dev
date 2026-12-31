@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://pdfbolt.com"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-31T07:34:15.207Z",
-  "updatedAt": "2026-12-31T07:34:15.207Z"
+  "updatedAt": "2026-12-31T07:34:15.207Z",
+  "lastVerified": "2026-12-31T09:18:02.954Z",
+  "qualityScore": 52
 }

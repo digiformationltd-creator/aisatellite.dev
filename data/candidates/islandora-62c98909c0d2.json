@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.islandora.ca/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-31T07:34:15.338Z",
-  "updatedAt": "2026-12-31T07:34:15.338Z"
+  "updatedAt": "2026-12-31T07:34:15.338Z",
+  "lastVerified": "2026-12-31T09:12:39.491Z",
+  "qualityScore": 52
 }

@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://anyhook.net"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-31T07:34:15.205Z",
-  "updatedAt": "2026-12-31T07:34:15.205Z"
+  "updatedAt": "2026-12-31T07:34:15.205Z",
+  "lastVerified": "2026-12-31T09:03:19.689Z",
+  "qualityScore": 52
 }

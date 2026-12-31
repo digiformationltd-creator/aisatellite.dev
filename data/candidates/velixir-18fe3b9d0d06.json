@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://velixir.net/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-31T07:34:15.217Z",
-  "updatedAt": "2026-12-31T07:34:15.217Z"
+  "updatedAt": "2026-12-31T07:34:15.217Z",
+  "lastVerified": "2026-12-31T09:26:05.914Z",
+  "qualityScore": 52
 }

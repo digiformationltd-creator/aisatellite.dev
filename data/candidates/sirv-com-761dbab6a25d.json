@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://sirv.com/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-31T07:34:15.224Z",
-  "updatedAt": "2026-12-31T07:34:15.224Z"
+  "updatedAt": "2026-12-31T07:34:15.224Z",
+  "lastVerified": "2026-12-31T09:22:16.324Z",
+  "qualityScore": 52
 }

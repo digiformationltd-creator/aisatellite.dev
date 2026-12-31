@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://github.com/georgemandis/bubo-rss"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-31T07:34:15.338Z",
-  "updatedAt": "2026-12-31T07:34:15.338Z"
+  "updatedAt": "2026-12-31T07:34:15.338Z",
+  "lastVerified": "2026-12-31T09:04:35.900Z",
+  "qualityScore": 55
 }

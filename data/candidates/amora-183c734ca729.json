@@ -24,7 +24,9 @@
   "evidenceUrls": [
     "https://github.com/crisbraatz/amora"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-29T07:49:41.842Z",
-  "updatedAt": "2026-12-29T07:49:41.842Z"
+  "updatedAt": "2026-12-29T07:49:41.842Z",
+  "lastVerified": "2026-12-31T09:03:07.952Z",
+  "qualityScore": 78
 }

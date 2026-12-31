@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://zube.io"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-31T07:34:15.223Z",
-  "updatedAt": "2026-12-31T07:34:15.223Z"
+  "updatedAt": "2026-12-31T07:34:15.223Z",
+  "lastVerified": "2026-12-31T09:27:42.640Z",
+  "qualityScore": 52
 }

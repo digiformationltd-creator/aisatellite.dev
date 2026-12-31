@@ -36,7 +36,9 @@
   "evidenceUrls": [
     "https://github.com/tianemon/EasyMint"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-31T07:34:16.915Z",
-  "updatedAt": "2026-12-31T07:34:16.915Z"
+  "updatedAt": "2026-12-31T07:34:16.915Z",
+  "lastVerified": "2026-12-31T09:07:46.466Z",
+  "qualityScore": 92
 }

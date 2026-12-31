@@ -25,7 +25,9 @@
   "evidenceUrls": [
     "https://github.com/bytebuddy-dev/bytebuddydev.com"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-31T07:34:15.933Z",
-  "updatedAt": "2026-12-31T07:34:15.933Z"
+  "updatedAt": "2026-12-31T07:34:15.933Z",
+  "lastVerified": "2026-12-31T09:04:46.147Z",
+  "qualityScore": 75
 }

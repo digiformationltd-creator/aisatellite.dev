@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://datarhei.github.io/restreamer/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-31T07:34:15.340Z",
-  "updatedAt": "2026-12-31T07:34:15.340Z"
+  "updatedAt": "2026-12-31T07:34:15.340Z",
+  "lastVerified": "2026-12-31T09:20:17.383Z",
+  "qualityScore": 52
 }

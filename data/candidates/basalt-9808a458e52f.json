@@ -25,7 +25,9 @@
   "evidenceUrls": [
     "https://github.com/jesdga95/basalt"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-31T07:34:16.444Z",
-  "updatedAt": "2026-12-31T07:34:16.444Z"
+  "updatedAt": "2026-12-31T07:34:16.444Z",
+  "lastVerified": "2026-12-31T09:04:06.272Z",
+  "qualityScore": 95
 }

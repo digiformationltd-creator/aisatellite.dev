@@ -33,7 +33,9 @@
   "evidenceUrls": [
     "https://github.com/harshal2007-tech/Developer-Stack"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-30T07:29:53.242Z",
-  "updatedAt": "2026-12-30T07:29:53.242Z"
+  "updatedAt": "2026-12-30T07:29:53.242Z",
+  "lastVerified": "2026-12-31T09:06:47.637Z",
+  "qualityScore": 75
 }

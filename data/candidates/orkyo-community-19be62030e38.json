@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://orkyo.com"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-31T07:34:15.339Z",
-  "updatedAt": "2026-12-31T07:34:15.339Z"
+  "updatedAt": "2026-12-31T07:34:15.339Z",
+  "lastVerified": "2026-12-31T09:17:31.938Z",
+  "qualityScore": 52
 }

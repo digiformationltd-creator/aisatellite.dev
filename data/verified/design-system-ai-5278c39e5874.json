@@ -1,0 +1,40 @@
+{
+  "id": "design-system-ai-5278c39e5874",
+  "canonicalUrl": "https://github.com/federicovecce/design-system-ai",
+  "name": "design-system-ai",
+  "description": "Libro e repository di esempio in italiano: token, componenti React, Storybook, temi, formati e regole per un design system che guida l'assistente AI (CLAUDE.md, controlli automatici). Free Italian book on building a design system that guides AI coding assistants.",
+  "category": "ai-coding",
+  "tags": [
+    "accessibility",
+    "ai-assistants",
+    "ai-coding",
+    "claude-code",
+    "claude-md",
+    "design-system",
+    "design-tokens",
+    "dtcg",
+    "i18n",
+    "italian",
+    "llm",
+    "react",
+    "storybook",
+    "tailwindcss",
+    "typescript"
+  ],
+  "repositoryUrl": "https://github.com/federicovecce/design-system-ai",
+  "licenseSpdx": "GPL-3.0",
+  "licenseEvidenceUrl": "https://github.com/federicovecce/design-system-ai/blob/main/LICENSE",
+  "freeClassification": "open_source",
+  "freeTierLimitations": [],
+  "githubStars": 0,
+  "githubForks": 0,
+  "lastRepositoryUpdate": "2026-12-31T07:32:28Z",
+  "evidenceUrls": [
+    "https://github.com/federicovecce/design-system-ai"
+  ],
+  "status": "verified",
+  "discoveredAt": "2026-12-31T07:34:16.915Z",
+  "updatedAt": "2026-12-31T07:34:16.915Z",
+  "lastVerified": "2026-12-31T09:06:46.108Z",
+  "qualityScore": 78
+}

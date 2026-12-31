@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.photopea.com"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-31T07:34:15.225Z",
-  "updatedAt": "2026-12-31T07:34:15.225Z"
+  "updatedAt": "2026-12-31T07:34:15.225Z",
+  "lastVerified": "2026-12-31T09:18:12.763Z",
+  "qualityScore": 52
 }

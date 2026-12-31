@@ -29,7 +29,9 @@
   "evidenceUrls": [
     "https://github.com/jhaji2911/inferN"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-30T07:29:53.626Z",
-  "updatedAt": "2026-12-30T07:29:53.626Z"
+  "updatedAt": "2026-12-30T07:29:53.626Z",
+  "lastVerified": "2026-12-31T09:12:10.081Z",
+  "qualityScore": 89
 }

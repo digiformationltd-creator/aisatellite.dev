@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://alias.email"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-31T07:34:15.215Z",
-  "updatedAt": "2026-12-31T07:34:15.215Z"
+  "updatedAt": "2026-12-31T07:34:15.215Z",
+  "lastVerified": "2026-12-31T09:02:59.324Z",
+  "qualityScore": 52
 }

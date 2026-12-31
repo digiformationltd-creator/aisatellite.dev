@@ -37,7 +37,9 @@
   "evidenceUrls": [
     "https://github.com/XylolabsInc/xyloNPU"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-30T07:29:53.626Z",
-  "updatedAt": "2026-12-30T07:29:53.626Z"
+  "updatedAt": "2026-12-30T07:29:53.626Z",
+  "lastVerified": "2026-12-31T09:27:12.639Z",
+  "qualityScore": 89
 }

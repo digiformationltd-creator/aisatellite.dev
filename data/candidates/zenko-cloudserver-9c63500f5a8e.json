@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.zenko.io/cloudserver"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-31T07:34:15.338Z",
-  "updatedAt": "2026-12-31T07:34:15.338Z"
+  "updatedAt": "2026-12-31T07:34:15.338Z",
+  "lastVerified": "2026-12-31T09:27:24.013Z",
+  "qualityScore": 52
 }

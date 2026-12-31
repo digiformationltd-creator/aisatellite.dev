@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://otobo.io/en/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-31T07:34:15.342Z",
-  "updatedAt": "2026-12-31T07:34:15.342Z"
+  "updatedAt": "2026-12-31T07:34:15.342Z",
+  "lastVerified": "2026-12-31T09:17:36.457Z",
+  "qualityScore": 52
 }

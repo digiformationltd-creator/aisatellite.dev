@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://github.com/bluecherrydvr/bluecherry-apps"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-31T07:34:15.342Z",
-  "updatedAt": "2026-12-31T07:34:15.342Z"
+  "updatedAt": "2026-12-31T07:34:15.342Z",
+  "lastVerified": "2026-12-31T09:04:27.919Z",
+  "qualityScore": 55
 }

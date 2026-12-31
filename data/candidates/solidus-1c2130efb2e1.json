@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://solidus.io/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-31T07:34:15.338Z",
-  "updatedAt": "2026-12-31T07:34:15.338Z"
+  "updatedAt": "2026-12-31T07:34:15.338Z",
+  "lastVerified": "2026-12-31T09:22:49.113Z",
+  "qualityScore": 52
 }

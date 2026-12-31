@@ -31,7 +31,9 @@
   "evidenceUrls": [
     "https://github.com/gpustack/genie"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-31T07:34:16.444Z",
-  "updatedAt": "2026-12-31T07:34:16.444Z"
+  "updatedAt": "2026-12-31T07:34:16.444Z",
+  "lastVerified": "2026-12-31T09:09:56.017Z",
+  "qualityScore": 80
 }

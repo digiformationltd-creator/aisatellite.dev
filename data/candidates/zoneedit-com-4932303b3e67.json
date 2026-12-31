@@ -14,7 +14,9 @@
   "evidenceUrls": [
     "https://www.zoneedit.com/free-dns/"
   ],
-  "status": "discovered",
+  "status": "verified",
   "discoveredAt": "2026-12-31T07:34:15.218Z",
-  "updatedAt": "2026-12-31T07:34:15.218Z"
+  "updatedAt": "2026-12-31T07:34:15.218Z",
+  "lastVerified": "2026-12-31T09:27:41.169Z",
+  "qualityScore": 52
 }
