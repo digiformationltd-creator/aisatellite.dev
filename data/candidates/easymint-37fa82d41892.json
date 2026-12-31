@@ -15,11 +15,13 @@
     "electron",
     "harness",
     "llm",
+    "personal-agent",
     "pi",
     "pi-agent",
     "pi-coding-agent",
     "piagent",
-    "productivity"
+    "productivity",
+    "super-agent"
   ],
   "repositoryUrl": "https://github.com/tianemon/EasyMint",
   "officialUrl": "https://tianemon.github.io/EasyMint/",
@@ -28,15 +30,13 @@
   "licenseEvidenceUrl": "https://github.com/tianemon/EasyMint/blob/main/LICENSE",
   "freeClassification": "open_source",
   "freeTierLimitations": [],
-  "githubStars": 109,
-  "githubForks": 6,
-  "lastRepositoryUpdate": "2026-12-15T16:17:28Z",
+  "githubStars": 111,
+  "githubForks": 5,
+  "lastRepositoryUpdate": "2026-12-31T04:05:07Z",
   "evidenceUrls": [
     "https://github.com/tianemon/EasyMint"
   ],
-  "status": "verified",
-  "discoveredAt": "2026-12-15T19:55:42.342Z",
-  "updatedAt": "2026-12-15T19:55:42.342Z",
-  "lastVerified": "2026-12-28T09:33:56.494Z",
-  "qualityScore": 92
+  "status": "discovered",
+  "discoveredAt": "2026-12-31T07:34:16.915Z",
+  "updatedAt": "2026-12-31T07:34:16.915Z"
 }
