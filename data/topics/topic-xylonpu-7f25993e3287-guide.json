@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-xylonpu-7f25993e3287-guide",
+  "title": "How to Deploy xyloNPU in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-xylonpu-production",
+  "category": "local-llm",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for xyloNPU.",
+  "targetKeywords": [
+    "xyloNPU",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://github.com/XylolabsInc/xyloNPU"
+  ],
+  "priorityScore": 95,
+  "contentGapRationale": "High developer demand for self-hosting xyloNPU with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2026-12-31T11:58:07.493Z"
+}

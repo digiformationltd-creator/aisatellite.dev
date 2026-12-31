@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-llama-server-manager-ef65d7f3f377-guide",
+  "title": "How to Deploy llama-server-manager in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-llama-server-manager-production",
+  "category": "local-llm",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for llama-server-manager.",
+  "targetKeywords": [
+    "llama-server-manager",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://github.com/jerrydong1988/llama-server-manager"
+  ],
+  "priorityScore": 85,
+  "contentGapRationale": "High developer demand for self-hosting llama-server-manager with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2026-12-31T11:58:07.490Z"
+}

@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-gainflow-cfbb50075eef-guide",
+  "title": "How to Deploy Gainflow in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-gainflow-production",
+  "category": "free-tools",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for Gainflow.",
+  "targetKeywords": [
+    "Gainflow",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://gainflow.ai/"
+  ],
+  "priorityScore": 62,
+  "contentGapRationale": "High developer demand for self-hosting Gainflow with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2026-12-31T11:58:07.490Z"
+}

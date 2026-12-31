@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-vetter-773b2aa03088-guide",
+  "title": "How to Deploy Vetter in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-vetter-production",
+  "category": "free-tools",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for Vetter.",
+  "targetKeywords": [
+    "Vetter",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://vetter.sh/"
+  ],
+  "priorityScore": 62,
+  "contentGapRationale": "High developer demand for self-hosting Vetter with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2026-12-31T11:58:07.493Z"
+}

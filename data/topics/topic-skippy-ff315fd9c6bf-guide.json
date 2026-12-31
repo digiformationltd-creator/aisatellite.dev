@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-skippy-ff315fd9c6bf-guide",
+  "title": "How to Deploy skippy in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-skippy-production",
+  "category": "local-llm",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for skippy.",
+  "targetKeywords": [
+    "skippy",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://github.com/Mesh-LLM/skippy"
+  ],
+  "priorityScore": 95,
+  "contentGapRationale": "High developer demand for self-hosting skippy with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2026-12-31T11:58:07.493Z"
+}

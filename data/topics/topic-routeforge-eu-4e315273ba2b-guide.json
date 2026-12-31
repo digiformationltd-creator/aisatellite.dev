@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-routeforge-eu-4e315273ba2b-guide",
+  "title": "How to Deploy routeforge.eu in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-routeforge-eu-production",
+  "category": "free-tools",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for routeforge.eu.",
+  "targetKeywords": [
+    "routeforge.eu",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://routeforge.eu/"
+  ],
+  "priorityScore": 62,
+  "contentGapRationale": "High developer demand for self-hosting routeforge.eu with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2026-12-31T11:58:07.492Z"
+}

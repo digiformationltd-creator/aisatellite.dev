@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-data-seeker-306c3803954b-guide",
+  "title": "How to Deploy data-seeker in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-data-seeker-production",
+  "category": "local-llm",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for data-seeker.",
+  "targetKeywords": [
+    "data-seeker",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://github.com/MeSooHonie/data-seeker"
+  ],
+  "priorityScore": 85,
+  "contentGapRationale": "High developer demand for self-hosting data-seeker with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2026-12-31T11:58:07.489Z"
+}

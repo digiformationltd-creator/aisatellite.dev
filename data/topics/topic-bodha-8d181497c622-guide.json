@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-bodha-8d181497c622-guide",
+  "title": "How to Deploy bodha in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-bodha-production",
+  "category": "ai-coding",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for bodha.",
+  "targetKeywords": [
+    "bodha",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://github.com/AletheiaBB/bodha"
+  ],
+  "priorityScore": 88,
+  "contentGapRationale": "High developer demand for self-hosting bodha with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2026-12-31T11:58:07.489Z"
+}

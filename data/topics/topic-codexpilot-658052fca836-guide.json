@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-codexpilot-658052fca836-guide",
+  "title": "How to Deploy CodexPilot in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-codexpilot-production",
+  "category": "ai-coding",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for CodexPilot.",
+  "targetKeywords": [
+    "CodexPilot",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://github.com/zaxx2006/CodexPilot"
+  ],
+  "priorityScore": 88,
+  "contentGapRationale": "High developer demand for self-hosting CodexPilot with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2026-12-31T11:58:07.489Z"
+}

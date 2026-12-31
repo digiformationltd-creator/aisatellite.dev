@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-t3-template-ad7f09eb6bc2-guide",
+  "title": "How to Deploy T3-Template in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-t3-template-production",
+  "category": "ai-coding",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for T3-Template.",
+  "targetKeywords": [
+    "T3-Template",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://github.com/mengleangyoeun/T3-Template"
+  ],
+  "priorityScore": 88,
+  "contentGapRationale": "High developer demand for self-hosting T3-Template with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2026-12-31T11:58:07.493Z"
+}

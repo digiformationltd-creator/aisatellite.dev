@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-mockapi-com-4eed4ca3065d-guide",
+  "title": "How to Deploy MockAPI.com in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-mockapi-com-production",
+  "category": "free-tools",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for MockAPI.com.",
+  "targetKeywords": [
+    "MockAPI.com",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://mockapi.com/"
+  ],
+  "priorityScore": 62,
+  "contentGapRationale": "High developer demand for self-hosting MockAPI.com with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2026-12-31T11:58:07.491Z"
+}

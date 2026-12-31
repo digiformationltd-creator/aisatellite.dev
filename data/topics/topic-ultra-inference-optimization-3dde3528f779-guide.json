@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-ultra-inference-optimization-3dde3528f779-guide",
+  "title": "How to Deploy ultra-inference-optimization in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-ultra-inference-optimization-production",
+  "category": "local-llm",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for ultra-inference-optimization.",
+  "targetKeywords": [
+    "ultra-inference-optimization",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://github.com/michael-berardi/ultra-inference-optimization"
+  ],
+  "priorityScore": 95,
+  "contentGapRationale": "High developer demand for self-hosting ultra-inference-optimization with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2026-12-31T11:58:07.493Z"
+}
