@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-nodriver-ai-rules-d877619e6202-guide",
+  "title": "How to Deploy nodriver-ai-rules in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-nodriver-ai-rules-production",
+  "category": "ai-coding",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for nodriver-ai-rules.",
+  "targetKeywords": [
+    "nodriver-ai-rules",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://github.com/YasakaH/nodriver-ai-rules"
+  ],
+  "priorityScore": 88,
+  "contentGapRationale": "High developer demand for self-hosting nodriver-ai-rules with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2027-01-01T12:15:55.085Z"
+}

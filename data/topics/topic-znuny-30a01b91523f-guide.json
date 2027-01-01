@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-znuny-30a01b91523f-guide",
+  "title": "How to Deploy Znuny in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-znuny-production",
+  "category": "free-tools",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for Znuny.",
+  "targetKeywords": [
+    "Znuny",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://www.znuny.org/"
+  ],
+  "priorityScore": 62,
+  "contentGapRationale": "High developer demand for self-hosting Znuny with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2027-01-01T12:15:55.088Z"
+}

@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-paperless-ngx-1554388e1dba-guide",
+  "title": "How to Deploy Paperless-ngx in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-paperless-ngx-production",
+  "category": "free-tools",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for Paperless-ngx.",
+  "targetKeywords": [
+    "Paperless-ngx",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://docs.paperless-ngx.com/"
+  ],
+  "priorityScore": 62,
+  "contentGapRationale": "High developer demand for self-hosting Paperless-ngx with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2027-01-01T12:15:55.085Z"
+}

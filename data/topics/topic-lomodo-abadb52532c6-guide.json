@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-lomodo-abadb52532c6-guide",
+  "title": "How to Deploy Lomodo in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-lomodo-production",
+  "category": "local-llm",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for Lomodo.",
+  "targetKeywords": [
+    "Lomodo",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://github.com/MeetSolanki530/Lomodo"
+  ],
+  "priorityScore": 88,
+  "contentGapRationale": "High developer demand for self-hosting Lomodo with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2027-01-01T12:15:55.084Z"
+}

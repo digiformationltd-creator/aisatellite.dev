@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-prontaro-e4a57b01062d-guide",
+  "title": "How to Deploy Prontaro in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-prontaro-production",
+  "category": "free-tools",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for Prontaro.",
+  "targetKeywords": [
+    "Prontaro",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://prontaro.com"
+  ],
+  "priorityScore": 62,
+  "contentGapRationale": "High developer demand for self-hosting Prontaro with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2027-01-01T12:15:55.086Z"
+}

@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-amora-183c734ca729-guide",
+  "title": "How to Deploy amora in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-amora-production",
+  "category": "ai-coding",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for amora.",
+  "targetKeywords": [
+    "amora",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://github.com/crisbraatz/amora"
+  ],
+  "priorityScore": 88,
+  "contentGapRationale": "High developer demand for self-hosting amora with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2027-01-01T12:15:55.082Z"
+}

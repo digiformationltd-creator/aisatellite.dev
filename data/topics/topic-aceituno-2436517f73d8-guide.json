@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-aceituno-2436517f73d8-guide",
+  "title": "How to Deploy Aceituno in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-aceituno-production",
+  "category": "free-tools",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for Aceituno.",
+  "targetKeywords": [
+    "Aceituno",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://aceituno.io"
+  ],
+  "priorityScore": 62,
+  "contentGapRationale": "High developer demand for self-hosting Aceituno with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2027-01-01T12:15:55.082Z"
+}

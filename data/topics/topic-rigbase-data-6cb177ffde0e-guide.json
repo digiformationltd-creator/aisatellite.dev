@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-rigbase-data-6cb177ffde0e-guide",
+  "title": "How to Deploy rigbase-data in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-rigbase-data-production",
+  "category": "local-llm",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for rigbase-data.",
+  "targetKeywords": [
+    "rigbase-data",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://github.com/getrigbase/rigbase-data"
+  ],
+  "priorityScore": 85,
+  "contentGapRationale": "High developer demand for self-hosting rigbase-data with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2027-01-01T12:15:55.086Z"
+}

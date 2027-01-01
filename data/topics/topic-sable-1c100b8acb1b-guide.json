@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-sable-1c100b8acb1b-guide",
+  "title": "How to Deploy Sable in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-sable-production",
+  "category": "free-tools",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for Sable.",
+  "targetKeywords": [
+    "Sable",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://sable.moe/"
+  ],
+  "priorityScore": 62,
+  "contentGapRationale": "High developer demand for self-hosting Sable with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2027-01-01T12:15:55.086Z"
+}

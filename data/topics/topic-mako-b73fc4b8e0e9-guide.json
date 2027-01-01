@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-mako-b73fc4b8e0e9-guide",
+  "title": "How to Deploy mako in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-mako-production",
+  "category": "local-llm",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for mako.",
+  "targetKeywords": [
+    "mako",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://github.com/vibeinging/mako"
+  ],
+  "priorityScore": 88,
+  "contentGapRationale": "High developer demand for self-hosting mako with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2027-01-01T12:15:55.084Z"
+}

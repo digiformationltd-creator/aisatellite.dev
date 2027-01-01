@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-ezdis-e4ce536d0ebd-guide",
+  "title": "How to Deploy EzDIS in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-ezdis-production",
+  "category": "free-tools",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for EzDIS.",
+  "targetKeywords": [
+    "EzDIS",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://www.ezdis.net/en/free-mqtt-broker"
+  ],
+  "priorityScore": 62,
+  "contentGapRationale": "High developer demand for self-hosting EzDIS with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2027-01-01T12:15:55.083Z"
+}

@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-local-llm-coding-bakeoff-e1ba6b6ad6f6-guide",
+  "title": "How to Deploy local-llm-coding-bakeoff in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-local-llm-coding-bakeoff-production",
+  "category": "local-llm",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for local-llm-coding-bakeoff.",
+  "targetKeywords": [
+    "local-llm-coding-bakeoff",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://github.com/LeoStehlik/local-llm-coding-bakeoff"
+  ],
+  "priorityScore": 74,
+  "contentGapRationale": "High developer demand for self-hosting local-llm-coding-bakeoff with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2027-01-01T12:15:55.084Z"
+}
