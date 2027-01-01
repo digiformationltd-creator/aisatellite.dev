@@ -27,17 +27,15 @@
   "documentationUrl": "https://getrigbase.com",
   "licenseSpdx": "CC-BY-4.0",
   "licenseEvidenceUrl": "https://github.com/getrigbase/rigbase-data/blob/main/LICENSE",
-  "freeClassification": "unknown",
+  "freeClassification": "open_source",
   "freeTierLimitations": [],
   "githubStars": 0,
   "githubForks": 0,
-  "lastRepositoryUpdate": "2026-12-31T06:51:33Z",
+  "lastRepositoryUpdate": "2027-01-01T06:59:45Z",
   "evidenceUrls": [
     "https://github.com/getrigbase/rigbase-data"
   ],
-  "status": "verified",
-  "discoveredAt": "2026-12-31T07:34:16.444Z",
-  "updatedAt": "2026-12-31T07:34:16.444Z",
-  "lastVerified": "2026-12-31T09:20:23.798Z",
-  "qualityScore": 75
+  "status": "discovered",
+  "discoveredAt": "2027-01-01T07:47:28.848Z",
+  "updatedAt": "2027-01-01T07:47:28.848Z"
 }

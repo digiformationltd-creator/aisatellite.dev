@@ -33,13 +33,11 @@
   "freeTierLimitations": [],
   "githubStars": 2,
   "githubForks": 0,
-  "lastRepositoryUpdate": "2026-12-31T04:38:28Z",
+  "lastRepositoryUpdate": "2027-01-01T04:36:50Z",
   "evidenceUrls": [
     "https://github.com/ragnarwestad/aide"
   ],
-  "status": "verified",
-  "discoveredAt": "2026-12-31T07:34:16.915Z",
-  "updatedAt": "2026-12-31T07:34:16.915Z",
-  "lastVerified": "2026-12-31T09:02:48.790Z",
-  "qualityScore": 78
+  "status": "discovered",
+  "discoveredAt": "2027-01-01T07:47:29.270Z",
+  "updatedAt": "2027-01-01T07:47:29.270Z"
 }

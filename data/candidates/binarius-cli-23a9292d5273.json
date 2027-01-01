@@ -1,0 +1,33 @@
+{
+  "id": "binarius-cli-23a9292d5273",
+  "canonicalUrl": "https://github.com/LastRemix/binarius-cli",
+  "name": "binarius-cli",
+  "description": "MIT-licensed C++17 command-line clients for Binarius Inferer on Linux and Windows x64. Check GGUF headers and launch a local LLM server.",
+  "category": "local-llm",
+  "tags": [
+    "binarius",
+    "cli",
+    "cmake",
+    "command-line",
+    "cpp17",
+    "gguf",
+    "linux",
+    "llm-inference",
+    "local-llm",
+    "windows"
+  ],
+  "repositoryUrl": "https://github.com/LastRemix/binarius-cli",
+  "licenseSpdx": "MIT",
+  "licenseEvidenceUrl": "https://github.com/LastRemix/binarius-cli/blob/main/LICENSE",
+  "freeClassification": "open_source",
+  "freeTierLimitations": [],
+  "githubStars": 0,
+  "githubForks": 0,
+  "lastRepositoryUpdate": "2027-01-01T07:03:03Z",
+  "evidenceUrls": [
+    "https://github.com/LastRemix/binarius-cli"
+  ],
+  "status": "discovered",
+  "discoveredAt": "2027-01-01T07:47:28.848Z",
+  "updatedAt": "2027-01-01T07:47:28.848Z"
+}

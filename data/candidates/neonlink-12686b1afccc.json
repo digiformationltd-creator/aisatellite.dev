@@ -14,9 +14,7 @@
   "evidenceUrls": [
     "https://github.com/AlexSciFier/neonlink"
   ],
-  "status": "verified",
-  "discoveredAt": "2026-12-31T07:34:15.336Z",
-  "updatedAt": "2026-12-31T07:34:15.336Z",
-  "lastVerified": "2026-12-31T09:16:14.383Z",
-  "qualityScore": 55
+  "status": "discovered",
+  "discoveredAt": "2027-01-01T07:47:27.787Z",
+  "updatedAt": "2027-01-01T07:47:27.787Z"
 }

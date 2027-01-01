@@ -1,0 +1,40 @@
+{
+  "id": "blink-blood-6181f799af5d",
+  "canonicalUrl": "https://github.com/hellokaton/blink.blood",
+  "name": "blink.blood",
+  "description": "Sub-second local System-1 decision engine — single 647–789 KB binary, 0 network symbols on Linux/macOS, calibrated probabilities, $0 API fees.",
+  "category": "local-llm",
+  "tags": [
+    "ai-agents",
+    "apple-metal",
+    "apple-silicon",
+    "blood",
+    "classification",
+    "conformal-prediction",
+    "decision-engine",
+    "gguf",
+    "inference",
+    "llm",
+    "llm-inference",
+    "local-ai",
+    "metal",
+    "simd",
+    "single-binary"
+  ],
+  "repositoryUrl": "https://github.com/hellokaton/blink.blood",
+  "officialUrl": "https://blink.hellokaton.me",
+  "documentationUrl": "https://blink.hellokaton.me",
+  "licenseSpdx": "Apache-2.0",
+  "licenseEvidenceUrl": "https://github.com/hellokaton/blink.blood/blob/main/LICENSE",
+  "freeClassification": "open_source",
+  "freeTierLimitations": [],
+  "githubStars": 0,
+  "githubForks": 0,
+  "lastRepositoryUpdate": "2027-01-01T07:25:36Z",
+  "evidenceUrls": [
+    "https://github.com/hellokaton/blink.blood"
+  ],
+  "status": "discovered",
+  "discoveredAt": "2027-01-01T07:47:28.848Z",
+  "updatedAt": "2027-01-01T07:47:28.848Z"
+}

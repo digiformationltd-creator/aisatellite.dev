@@ -1,0 +1,32 @@
+{
+  "id": "binarius-c61ca860dd05",
+  "canonicalUrl": "https://github.com/LastRemix/binarius",
+  "name": "binarius",
+  "description": "Local LLM inference on Linux with NVIDIA CUDA. Run GGUF models from the terminal or serve a streaming chat API. Tested on RTX 5090.",
+  "category": "local-llm",
+  "tags": [
+    "chat-completions",
+    "cuda",
+    "gguf",
+    "inference-engine",
+    "inference-server",
+    "linux",
+    "llm-inference",
+    "local-llm",
+    "nvidia",
+    "rtx-5090",
+    "streaming"
+  ],
+  "repositoryUrl": "https://github.com/LastRemix/binarius",
+  "freeClassification": "unknown",
+  "freeTierLimitations": [],
+  "githubStars": 0,
+  "githubForks": 0,
+  "lastRepositoryUpdate": "2027-01-01T07:03:06Z",
+  "evidenceUrls": [
+    "https://github.com/LastRemix/binarius"
+  ],
+  "status": "discovered",
+  "discoveredAt": "2027-01-01T07:47:28.848Z",
+  "updatedAt": "2027-01-01T07:47:28.848Z"
+}

@@ -14,9 +14,7 @@
   "evidenceUrls": [
     "https://aws.amazon.com/sns/"
   ],
-  "status": "verified",
-  "discoveredAt": "2026-12-31T07:34:15.204Z",
-  "updatedAt": "2026-12-31T07:34:15.204Z",
-  "lastVerified": "2026-12-31T09:22:45.614Z",
-  "qualityScore": 47
+  "status": "discovered",
+  "discoveredAt": "2027-01-01T07:47:27.660Z",
+  "updatedAt": "2027-01-01T07:47:27.660Z"
 }

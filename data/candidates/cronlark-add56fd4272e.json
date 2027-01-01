@@ -1,0 +1,20 @@
+{
+  "id": "cronlark-add56fd4272e",
+  "canonicalUrl": "https://cronlark.com/",
+  "name": "Cronlark",
+  "description": "Heartbeat monitoring for cron jobs and scheduled tasks. Alerts you when a job is late, missing or reports a failure, then again on return to success. Free for personal projects, up to 20 monitors.",
+  "category": "free-tools",
+  "tags": [
+    "free-tools",
+    "free-for-dev"
+  ],
+  "officialUrl": "https://cronlark.com",
+  "freeClassification": "unknown",
+  "freeTierLimitations": [],
+  "evidenceUrls": [
+    "https://cronlark.com"
+  ],
+  "status": "discovered",
+  "discoveredAt": "2027-01-01T07:47:27.669Z",
+  "updatedAt": "2027-01-01T07:47:27.669Z"
+}

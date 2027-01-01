@@ -1,0 +1,40 @@
+{
+  "id": "llamaffm-311ccde7c0df",
+  "canonicalUrl": "https://github.com/Utilitron/LlamaFFM",
+  "name": "LlamaFFM",
+  "description": "Run local LLMs from plain Java with llama.cpp. No JNI, no server. Uses the Foreign Function & Memory API (Project Panama).",
+  "category": "local-llm",
+  "tags": [
+    "ai",
+    "embeddings",
+    "ffm-api",
+    "ggml",
+    "gguf",
+    "gguf-models",
+    "huggingface",
+    "java",
+    "llama-cpp",
+    "llamacpp",
+    "llm",
+    "llm-inference",
+    "local-llm",
+    "panama",
+    "panama-ffm",
+    "project-panama",
+    "spring-ai"
+  ],
+  "repositoryUrl": "https://github.com/Utilitron/LlamaFFM",
+  "licenseSpdx": "MIT",
+  "licenseEvidenceUrl": "https://github.com/Utilitron/LlamaFFM/blob/main/LICENSE",
+  "freeClassification": "open_source",
+  "freeTierLimitations": [],
+  "githubStars": 5,
+  "githubForks": 0,
+  "lastRepositoryUpdate": "2027-01-01T07:03:38Z",
+  "evidenceUrls": [
+    "https://github.com/Utilitron/LlamaFFM"
+  ],
+  "status": "discovered",
+  "discoveredAt": "2027-01-01T07:47:28.848Z",
+  "updatedAt": "2027-01-01T07:47:28.848Z"
+}

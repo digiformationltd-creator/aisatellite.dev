@@ -14,8 +14,7 @@
   "evidenceUrls": [
     "https://deepscan.io"
   ],
-  "status": "rejected",
-  "discoveredAt": "2026-12-31T07:34:15.209Z",
-  "updatedAt": "2026-12-31T07:34:15.209Z",
-  "rejectionReason": "Canonical link unreachable; No license information provided. Public availability does not imply open source.; Ineligible classification: unknown"
+  "status": "discovered",
+  "discoveredAt": "2027-01-01T07:47:27.664Z",
+  "updatedAt": "2027-01-01T07:47:27.664Z"
 }
