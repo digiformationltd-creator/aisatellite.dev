@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-turbo-train-facd470c3938-guide",
+  "title": "How to Deploy turbo-train in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-turbo-train-production",
+  "category": "ai-coding",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for turbo-train.",
+  "targetKeywords": [
+    "turbo-train",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://github.com/HUR-ALI-110/turbo-train"
+  ],
+  "priorityScore": 95,
+  "contentGapRationale": "High developer demand for self-hosting turbo-train with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2027-01-02T11:08:52.309Z"
+}

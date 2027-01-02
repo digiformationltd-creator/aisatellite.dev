@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-qwen-jitrl-ae572c4c5802-guide",
+  "title": "How to Deploy Qwen-JitRL in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-qwen-jitrl-production",
+  "category": "local-llm",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for Qwen-JitRL.",
+  "targetKeywords": [
+    "Qwen-JitRL",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://github.com/LaBravel/Qwen-JitRL"
+  ],
+  "priorityScore": 88,
+  "contentGapRationale": "High developer demand for self-hosting Qwen-JitRL with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2027-01-02T11:08:52.308Z"
+}

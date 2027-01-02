@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-ai-max-395-77b10ee08cf6-guide",
+  "title": "How to Deploy AI-MAX-395 in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-ai-max-395-production",
+  "category": "local-llm",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for AI-MAX-395.",
+  "targetKeywords": [
+    "AI-MAX-395",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://github.com/zhuxiangwei/AI-MAX-395"
+  ],
+  "priorityScore": 88,
+  "contentGapRationale": "High developer demand for self-hosting AI-MAX-395 with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2027-01-02T11:08:52.302Z"
+}

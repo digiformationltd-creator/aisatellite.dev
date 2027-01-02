@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-pcore-infer-ce8e52900b33-guide",
+  "title": "How to Deploy pcore-infer in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-pcore-infer-production",
+  "category": "local-llm",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for pcore-infer.",
+  "targetKeywords": [
+    "pcore-infer",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://github.com/Burimuri/pcore-infer"
+  ],
+  "priorityScore": 88,
+  "contentGapRationale": "High developer demand for self-hosting pcore-infer with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2027-01-02T11:08:52.306Z"
+}

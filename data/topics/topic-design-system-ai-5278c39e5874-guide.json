@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-design-system-ai-5278c39e5874-guide",
+  "title": "How to Deploy design-system-ai in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-design-system-ai-production",
+  "category": "ai-coding",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for design-system-ai.",
+  "targetKeywords": [
+    "design-system-ai",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://github.com/federicovecce/design-system-ai"
+  ],
+  "priorityScore": 88,
+  "contentGapRationale": "High developer demand for self-hosting design-system-ai with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2027-01-02T11:08:52.303Z"
+}

@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-fusion-mlx-c6dd498781e2-guide",
+  "title": "How to Deploy fusion-mlx in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-fusion-mlx-production",
+  "category": "local-llm",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for fusion-mlx.",
+  "targetKeywords": [
+    "fusion-mlx",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://github.com/dahai80/fusion-mlx"
+  ],
+  "priorityScore": 88,
+  "contentGapRationale": "High developer demand for self-hosting fusion-mlx with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2027-01-02T11:08:52.304Z"
+}

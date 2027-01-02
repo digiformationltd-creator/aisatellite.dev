@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-rdna4-lab-65516ee8c8aa-guide",
+  "title": "How to Deploy rdna4-lab in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-rdna4-lab-production",
+  "category": "local-llm",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for rdna4-lab.",
+  "targetKeywords": [
+    "rdna4-lab",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://github.com/parth-thakre/rdna4-lab"
+  ],
+  "priorityScore": 71,
+  "contentGapRationale": "High developer demand for self-hosting rdna4-lab with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2027-01-02T11:08:52.308Z"
+}

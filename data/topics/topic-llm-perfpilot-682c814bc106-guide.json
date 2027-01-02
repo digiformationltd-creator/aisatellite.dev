@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-llm-perfpilot-682c814bc106-guide",
+  "title": "How to Deploy LLM-PerfPilot in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-llm-perfpilot-production",
+  "category": "local-llm",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for LLM-PerfPilot.",
+  "targetKeywords": [
+    "LLM-PerfPilot",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://github.com/XQS154921/LLM-PerfPilot"
+  ],
+  "priorityScore": 95,
+  "contentGapRationale": "High developer demand for self-hosting LLM-PerfPilot with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2027-01-02T11:08:52.305Z"
+}

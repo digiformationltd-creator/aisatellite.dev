@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-netforge-5dd7a49a7d9f-guide",
+  "title": "How to Deploy NetForge in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-netforge-production",
+  "category": "ai-coding",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for NetForge.",
+  "targetKeywords": [
+    "NetForge",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://github.com/emonney/NetForge"
+  ],
+  "priorityScore": 95,
+  "contentGapRationale": "High developer demand for self-hosting NetForge with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2027-01-02T11:08:52.305Z"
+}

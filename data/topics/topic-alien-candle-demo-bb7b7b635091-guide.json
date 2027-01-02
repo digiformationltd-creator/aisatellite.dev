@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-alien-candle-demo-bb7b7b635091-guide",
+  "title": "How to Deploy alien-candle-demo in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-alien-candle-demo-production",
+  "category": "local-llm",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for alien-candle-demo.",
+  "targetKeywords": [
+    "alien-candle-demo",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://github.com/AIKitLLC/alien-candle-demo"
+  ],
+  "priorityScore": 74,
+  "contentGapRationale": "High developer demand for self-hosting alien-candle-demo with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2027-01-02T11:08:52.302Z"
+}

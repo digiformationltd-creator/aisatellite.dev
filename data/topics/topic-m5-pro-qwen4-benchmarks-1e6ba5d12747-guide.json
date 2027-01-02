@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-m5-pro-qwen4-benchmarks-1e6ba5d12747-guide",
+  "title": "How to Deploy m5-pro-qwen4-benchmarks in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-m5-pro-qwen4-benchmarks-production",
+  "category": "local-llm",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for m5-pro-qwen4-benchmarks.",
+  "targetKeywords": [
+    "m5-pro-qwen4-benchmarks",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://github.com/tamirlevin/m5-pro-qwen4-benchmarks"
+  ],
+  "priorityScore": 95,
+  "contentGapRationale": "High developer demand for self-hosting m5-pro-qwen4-benchmarks with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2027-01-02T11:08:52.305Z"
+}

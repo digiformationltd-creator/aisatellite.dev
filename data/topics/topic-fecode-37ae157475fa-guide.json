@@ -1,0 +1,21 @@
+{
+  "topicId": "topic-fecode-37ae157475fa-guide",
+  "title": "How to Deploy FeCode in Production: Self-Hosting & Configuration Playbook",
+  "slug": "how-to-deploy-fecode-production",
+  "category": "ai-coding",
+  "searchIntent": "Comprehensive production self-hosting and architecture guide for FeCode.",
+  "targetKeywords": [
+    "FeCode",
+    "self-hosted",
+    "production architecture",
+    "open-source"
+  ],
+  "evidenceReferences": [
+    "https://github.com/Abhijat05/FeCode"
+  ],
+  "priorityScore": 95,
+  "contentGapRationale": "High developer demand for self-hosting FeCode with verified license details.",
+  "recommendedPartner": "none",
+  "approvedForDrafting": false,
+  "proposedAt": "2027-01-02T11:08:52.304Z"
+}
