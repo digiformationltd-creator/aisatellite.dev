@@ -1,0 +1,38 @@
+{
+  "id": "xdna-first-gen-is-alive-927a25525247",
+  "canonicalUrl": "https://github.com/MirakSalama/xdna-first-gen-is-alive",
+  "name": "xdna-first-gen-is-alive",
+  "description": "AMD XDNA 1 NPU benchmarks and experiments on Ryzen AI laptops. Explore local LLM speed, memory bandwidth and all 20 AI Engine tiles on Windows.",
+  "category": "local-llm",
+  "tags": [
+    "amd",
+    "amd-ryzen-ai",
+    "amd-xdna",
+    "benchmarks",
+    "hawk-point",
+    "llm-inference",
+    "local-ai",
+    "memory-bandwidth",
+    "mlir-aie",
+    "npu",
+    "ryzen-ai",
+    "windows",
+    "xdna",
+    "xdna1",
+    "xrt"
+  ],
+  "repositoryUrl": "https://github.com/MirakSalama/xdna-first-gen-is-alive",
+  "officialUrl": "https://miraksalama.github.io/xdna-first-gen-is-alive/",
+  "documentationUrl": "https://miraksalama.github.io/xdna-first-gen-is-alive/",
+  "freeClassification": "unknown",
+  "freeTierLimitations": [],
+  "githubStars": 3,
+  "githubForks": 1,
+  "lastRepositoryUpdate": "2027-01-02T06:20:02Z",
+  "evidenceUrls": [
+    "https://github.com/MirakSalama/xdna-first-gen-is-alive"
+  ],
+  "status": "discovered",
+  "discoveredAt": "2027-01-02T07:23:16.091Z",
+  "updatedAt": "2027-01-02T07:23:16.092Z"
+}

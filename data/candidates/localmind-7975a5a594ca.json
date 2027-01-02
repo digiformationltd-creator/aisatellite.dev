@@ -29,17 +29,15 @@
   "repositoryUrl": "https://github.com/BareNative/LocalMind",
   "licenseSpdx": "EUPL-1.2",
   "licenseEvidenceUrl": "https://github.com/BareNative/LocalMind/blob/main/LICENSE",
-  "freeClassification": "unknown",
+  "freeClassification": "open_source",
   "freeTierLimitations": [],
-  "githubStars": 1,
-  "githubForks": 0,
-  "lastRepositoryUpdate": "2026-12-23T06:32:36Z",
+  "githubStars": 4,
+  "githubForks": 1,
+  "lastRepositoryUpdate": "2027-01-02T06:58:41Z",
   "evidenceUrls": [
     "https://github.com/BareNative/LocalMind"
   ],
-  "status": "verified",
-  "discoveredAt": "2026-12-23T06:46:54.411Z",
-  "updatedAt": "2026-12-23T06:46:54.411Z",
-  "lastVerified": "2026-12-31T09:14:23.413Z",
-  "qualityScore": 64
+  "status": "discovered",
+  "discoveredAt": "2027-01-02T07:23:16.091Z",
+  "updatedAt": "2027-01-02T07:23:16.091Z"
 }

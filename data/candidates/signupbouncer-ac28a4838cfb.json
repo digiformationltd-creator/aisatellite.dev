@@ -1,0 +1,20 @@
+{
+  "id": "signupbouncer-ac28a4838cfb",
+  "canonicalUrl": "https://signupbouncer.com/",
+  "name": "SignupBouncer",
+  "description": "API that checks signups for disposable emails, Gmail aliases, and repeat accounts. Free tier includes 1 app, 1,000 checks/month, no credit card.",
+  "category": "free-tools",
+  "tags": [
+    "free-tools",
+    "free-for-dev"
+  ],
+  "officialUrl": "https://signupbouncer.com",
+  "freeClassification": "unknown",
+  "freeTierLimitations": [],
+  "evidenceUrls": [
+    "https://signupbouncer.com"
+  ],
+  "status": "discovered",
+  "discoveredAt": "2027-01-02T07:23:15.246Z",
+  "updatedAt": "2027-01-02T07:23:15.246Z"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "hemogoblin-4390d77268c6",
+  "canonicalUrl": "https://github.com/jesposito/hemogoblin",
+  "name": "hemogoblin",
+  "description": "Run local GGUF models and switch between them on one GPU. A small OpenAI-compatible server written in Blood, with streaming, tool calls and shared prompts for coding agents. No Python or CUDA toolkit at runtime.",
+  "category": "local-llm",
+  "tags": [
+    "blood-lang",
+    "coding-agents",
+    "cuda",
+    "gemma",
+    "gguf",
+    "gpu",
+    "inference",
+    "llama-cpp",
+    "llama-swap",
+    "llm",
+    "llm-inference",
+    "local-ai",
+    "local-llm",
+    "model-server",
+    "model-swap",
+    "nvidia",
+    "openai-api",
+    "qwen",
+    "rtx-3090",
+    "self-hosted"
+  ],
+  "repositoryUrl": "https://github.com/jesposito/hemogoblin",
+  "licenseSpdx": "MIT",
+  "licenseEvidenceUrl": "https://github.com/jesposito/hemogoblin/blob/main/LICENSE",
+  "freeClassification": "open_source",
+  "freeTierLimitations": [],
+  "githubStars": 0,
+  "githubForks": 0,
+  "lastRepositoryUpdate": "2027-01-02T06:19:02Z",
+  "evidenceUrls": [
+    "https://github.com/jesposito/hemogoblin"
+  ],
+  "status": "discovered",
+  "discoveredAt": "2027-01-02T07:23:16.092Z",
+  "updatedAt": "2027-01-02T07:23:16.092Z"
+}

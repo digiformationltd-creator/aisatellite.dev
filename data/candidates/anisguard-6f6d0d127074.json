@@ -1,0 +1,43 @@
+{
+  "id": "anisguard-6f6d0d127074",
+  "canonicalUrl": "https://github.com/PatonDynamics/AnisGuard",
+  "name": "AnisGuard",
+  "description": "AnisGuard is a local-first adaptive learning engine for AI coding assistants. It pairs persistent project memory with intelligent code search and context control.",
+  "category": "ai-coding",
+  "tags": [
+    "ai-agents",
+    "ai-coding",
+    "bm25",
+    "claude-code",
+    "code-search",
+    "codex",
+    "coding-assistant",
+    "context-management",
+    "cpp17",
+    "developer-tools",
+    "github-copilot",
+    "llm-memory",
+    "local-first",
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "project-memory",
+    "python",
+    "rag",
+    "vscode"
+  ],
+  "repositoryUrl": "https://github.com/PatonDynamics/AnisGuard",
+  "licenseSpdx": "Apache-2.0",
+  "licenseEvidenceUrl": "https://github.com/PatonDynamics/AnisGuard/blob/main/LICENSE",
+  "freeClassification": "open_source",
+  "freeTierLimitations": [],
+  "githubStars": 1,
+  "githubForks": 0,
+  "lastRepositoryUpdate": "2027-01-02T04:58:05Z",
+  "evidenceUrls": [
+    "https://github.com/PatonDynamics/AnisGuard"
+  ],
+  "status": "discovered",
+  "discoveredAt": "2027-01-02T07:23:16.437Z",
+  "updatedAt": "2027-01-02T07:23:16.437Z"
+}

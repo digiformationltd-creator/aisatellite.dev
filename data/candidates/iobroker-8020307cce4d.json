@@ -1,0 +1,20 @@
+{
+  "id": "iobroker-8020307cce4d",
+  "canonicalUrl": "https://www.iobroker.com/",
+  "name": "ioBroker",
+  "description": "Integration platform for the Internet of Things, focused on building automation, smart metering, ambient assisted living, process automation, visualization and data logging. ([Demo](https://iobroker.click), [Source Code](https://github.com/ioBroker/ioBroker)) `MIT` `Nodejs/Docker`",
+  "category": "free-tools",
+  "tags": [
+    "free-tools",
+    "awesome-selfhosted"
+  ],
+  "officialUrl": "https://www.iobroker.com/",
+  "freeClassification": "unknown",
+  "freeTierLimitations": [],
+  "evidenceUrls": [
+    "https://www.iobroker.com/"
+  ],
+  "status": "discovered",
+  "discoveredAt": "2027-01-02T07:23:15.293Z",
+  "updatedAt": "2027-01-02T07:23:15.293Z"
+}

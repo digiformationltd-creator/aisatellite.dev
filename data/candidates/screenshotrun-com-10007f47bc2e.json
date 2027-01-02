@@ -1,0 +1,20 @@
+{
+  "id": "screenshotrun-com-10007f47bc2e",
+  "canonicalUrl": "https://screenshotrun.com/",
+  "name": "ScreenshotRun.com",
+  "description": "An API for taking screenshots that lets you convert any web page into images in several formats. You can also take screenshots for AI agents using access via the MCP server. The service provides 200 free screenshots each month.",
+  "category": "free-tools",
+  "tags": [
+    "free-tools",
+    "free-for-dev"
+  ],
+  "officialUrl": "https://screenshotrun.com",
+  "freeClassification": "unknown",
+  "freeTierLimitations": [],
+  "evidenceUrls": [
+    "https://screenshotrun.com"
+  ],
+  "status": "discovered",
+  "discoveredAt": "2027-01-02T07:23:15.254Z",
+  "updatedAt": "2027-01-02T07:23:15.254Z"
+}

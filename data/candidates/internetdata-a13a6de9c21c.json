@@ -1,0 +1,20 @@
+{
+  "id": "internetdata-a13a6de9c21c",
+  "canonicalUrl": "https://internetdata.io/",
+  "name": "InternetData",
+  "description": "Trusted IP data and domain intelligence. Free 50k requests per month, offering geolocation, anonymity, ownership, network, services and domain data.",
+  "category": "free-tools",
+  "tags": [
+    "free-tools",
+    "free-for-dev"
+  ],
+  "officialUrl": "https://internetdata.io",
+  "freeClassification": "unknown",
+  "freeTierLimitations": [],
+  "evidenceUrls": [
+    "https://internetdata.io"
+  ],
+  "status": "discovered",
+  "discoveredAt": "2027-01-02T07:23:15.235Z",
+  "updatedAt": "2027-01-02T07:23:15.235Z"
+}
